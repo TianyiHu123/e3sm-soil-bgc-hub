@@ -86,6 +86,8 @@ Keep this source reference once. Each retained product records the collection/ve
 
 ## 6. NCAR–NEON evaluation data — v4
 
+**December 21, 2026 payload inspection:** [NCAR–NEON v4 evaluation data](ncar_neon_v4/README.md) included in this record. Nine hourly NetCDFs and nine annual CSVs, 26,153,716 bytes, unchanged; variable-specific valid coverage documented. Existing scientific definitions and historical provenance qualifications are preserved.
+
 | Description | Confirmed information |
 | --- | --- |
 | **Purpose and source** | Evaluation products downloaded from [NEON/eval_files/v4](https://storage.neonscience.org/neon-ncar/NEON/eval_files/v4/), including GPP, NEE, ecosystem respiration and related evaluation variables |

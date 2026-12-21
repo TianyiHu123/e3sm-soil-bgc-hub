@@ -10,7 +10,7 @@ This area holds reusable observation products, their concise source/method descr
 | --- | --- | --- |
 | [SR extracted using neonSoilFlux](sr_neonsoilflux/README.md) | 40 unchanged yearly CSVs for nine sites, 142,817,503 bytes, with coverage and method description | Inventory Section 2; inspected December 21, 2026 |
 | [SR processed using NEON_data_process](sr_processed/README.md) | Nine unchanged merged NetCDFs, 6,823,329 bytes; both recorded source copies byte-identical | Inventory Section 3; inspected December 21, 2026 |
-| NCAR–NEON v4 evaluation data | Source/version description and useful processed hourly/annual products | Inventory Sections 5–6; catalog availability and valid observation coverage are different |
+| [NCAR–NEON v4 evaluation data](ncar_neon_v4/README.md) | Nine hourly NetCDFs and nine annual CSVs, 26,153,716 bytes, unchanged; variable-specific valid coverage documented | Inventory Section 6; inspected December 21, 2026 |
 | [Soil C/N](soil_cn/README.md) | Included: unchanged nine-site integrated-stock CSV and source/method description | Inventory Section 7; Puma source verified December 21, 2026 |
 | Calibration observation releases | Complete, identified released products with their selection, calendar, uncertainty and compatibility definitions | Inventory Section 8; recorded releases 0001, 0002 and 0003 |
 
