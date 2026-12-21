@@ -48,6 +48,8 @@ The nine sites are **ABBY, JERC, OSBS, RMNP, SOAP, TALL, TEAK, WREF and YELL**. 
 
 ## 3. SR processed using NEON_data_process
 
+**December 21, 2026 payload inspection:** [SR processed using NEON_data_process](sr_processed/README.md) included in this record. Nine unchanged merged NetCDFs, 6,823,329 bytes; both recorded source copies byte-identical. Existing scientific definitions and historical provenance qualifications are preserved.
+
 | Description | Current information |
 | --- | --- |
 | **Purpose and contents** | Site-level SR reconstructed with the Bayesian state-space model, exported by year and then combined along time. The hub retains the final merged NetCDF for each site. |
