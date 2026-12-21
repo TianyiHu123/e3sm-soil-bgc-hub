@@ -1,6 +1,6 @@
 # Project overview
 
-**Updated: December 20, 2026.** This initial overview summarizes the accepted organization decisions and dated evidence recorded in the [organization checkpoint](https://chatgpt.com/library?file_id=libfile_e92f1e7aea488191a28b136f230e04bd&account_id=personal). It does not report a new audit of HPC files or new scientific results.
+**Updated: December 21, 2026.** Hub publication was checked on this date. The accepted organization decisions and earlier scientific evidence remain grounded in the [organization checkpoint](https://chatgpt.com/library?file_id=libfile_e92f1e7aea488191a28b136f230e04bd&account_id=personal) and the dated source records below. This update does not report a new audit of HPC files or new scientific results.
 
 ## Scientific objective
 
@@ -10,12 +10,12 @@ Connect NEON observations, empirical microbial environmental-response informatio
 
 | Topic | Present state and evidence | Limitation or open question | Next step |
 | --- | --- | --- | --- |
-| Hub setup | Scope, contribution rules and scientific package content are agreed; this starter provides the working files | GitHub URL and installed HPC clones have not been supplied in this session | Integrate the starter with Tianyi's existing local hub and establish the shared repository |
-| Observations | Five retained product families and their known storage/derivation are recorded in the [inventory](observations/OBSERVATION_INVENTORY.md); scope confirmed December 20 | No dataset payloads copied here; some historical processing details are unavailable | Prepare one product family at a time using the recorded locations and explicit qualifications |
+| Hub setup | Initial documentation, inventory and templates are published in [e3sm-soil-bgc-hub](https://github.com/TianyiHu123/e3sm-soil-bgc-hub/tree/main) on `main`. Planned Puma clone: `/xdisk/chopinsong/tianyihu/e3sm-soil-bgc-hub`, under the parent directory supplied by Tianyi on December 21 | Tianyi has not cloned the hub on Puma yet; Perlmutter clone location and synchronization state remain unverified | Tianyi clones on Puma; the agent verifies the actual clone and shared branch, then prepares the first soil C/N contribution |
+| Observations | Five retained product families and their known storage/derivation are recorded in the [inventory](observations/OBSERVATION_INVENTORY.md); scope confirmed December 20 | No dataset payloads copied here; some historical processing details are unavailable | First prepare the existing `NEON_soilC_N_CN.csv` from the recorded Puma soil root with a concise source/method description; preserve its values and explicit provenance limitations |
 | Surrogate baselines | A December 15 pinned source review identified two-site PPE1, four-site native PPE2 and four-site EFC PPE2 full-chain releases; see the [surrogate index](surrogates/README.md) | HPC artifacts and reformatted hub packages are not present here; source review is not a current filesystem check | Prepare readable metrics, agreed figures, compact supporting data and artifact-use references for each retained release |
-| Calibration | The [package design](templates/calibration_result.md) is settled, including three selected solutions per site and the full 1,024-member parent ensemble reference | Existing optimization packages have not been repackaged; detailed plateau selection remains deferred | Open the separate MCMC release-preparation discussion after hub setup, then prepare a meaningful study checkpoint |
+| Calibration | The [package design](templates/calibration_result.md) is settled, including three selected solutions per site and the full 1,024-member parent ensemble reference | Existing optimization packages have not been repackaged; detailed plateau selection remains deferred | Use a separate MCMC release-preparation discussion to prepare a meaningful study checkpoint with its identified observation release |
 | ELM experiments | [Control, PPE and optimized purposes](experiments/README.md) and their native/EFC comparisons are defined | Nine-site controls and expanded PPE campaigns are plans in this record; actual completion must be established from their owning evidence | Record existing campaigns with exact configurations and compatible evaluation evidence before extending their scope |
-| Retained writing | The [documents area](documents/README.md) supports stable filenames and useful parallel coauthor versions | No manuscript, presentation or synthesis file has been imported into this starter | Add selected outputs with lasting value and links to the results they use |
+| Retained writing | The [documents area](documents/README.md) supports stable filenames and useful parallel coauthor versions | No manuscript, presentation or synthesis file has been imported into the hub | Add selected outputs with lasting value and links to the results they use |
 
 ## Active development and shared dependencies
 
