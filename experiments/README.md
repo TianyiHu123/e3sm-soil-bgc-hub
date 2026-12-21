@@ -27,3 +27,14 @@ For optimized ELM runs, compare actual ELM output with the frozen source surroga
 Record the actual forcing version/path, generated surface filename, parameter basis, initialization/spinup, model/code revisions and authoritative configuration. Atmospheric forcing and generated model surface files belong to this experimental description. Reuse shared input descriptions where appropriate, while identifying each campaign's actual inputs. [The observation inventory](../observations/OBSERVATION_INVENTORY.md) provides the shared NCAR–NEON catalog, soil-source references, Puma forcing backup and recorded Perlmutter examples.
 
 Keep case/build/run directories, bulk forcing and large histories on HPC. Retain the useful configuration evidence, readable report, key figures and compact analysis data here. Component code stays in its owning repositories. The later EFC orchestration discussion decides procedure ownership; this hub records the experiments and their evidence.
+
+## PPE2 storage on Puma and Perlmutter
+
+Tianyi confirmed the following storage arrangement on December 21, 2026 for the existing native and EFC PPE2 model experiments:
+
+| System | Retained model evidence and planned use |
+| --- | --- |
+| UA-Puma | Transferred pickle (`pkl`) files and `spinup_preprocessing` products provide the model data needed for surrogate and calibration package computations. |
+| Perlmutter | Raw model outputs, cases and run folders are retained here. The full PPE2 model-experiment packages will be prepared here after the observation, surrogate and native MCMC publication stages. |
+
+This records Tianyi's availability confirmation. Exact paths, consumed variables, member/time/depth coverage and source identities will be recorded from the files used during each package's preparation; no new filesystem audit or cross-system byte-equivalence claim is implied. The Puma products retain their role as processed/transferred model evidence, while Perlmutter holds the raw execution evidence.
