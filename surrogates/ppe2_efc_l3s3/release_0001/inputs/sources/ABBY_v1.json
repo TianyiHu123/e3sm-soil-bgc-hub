@@ -1,0 +1,587 @@
+{
+  "adjustment_years": 50,
+  "dataset_id": "NEON_ppe2_vertc_efc_l3s3",
+  "efc_treatment": "fixed_LITR3_SOIL3_decomposition",
+  "equilibrium_claim": false,
+  "flux_unit_provenance": {
+    "factor": 86400,
+    "historical_contract": "Iter001 GPP/SR postprocessed units gC/m^2/day",
+    "input_units": "gC/m^2/s",
+    "postprocessing_frequency": "hourly",
+    "raw_history_files_transferred": false,
+    "repository_code": [
+      "model_ELM/postprocess.py",
+      "manage_postproc.py",
+      "model_ELM/set_histvars.py"
+    ],
+    "stored_units": "gC/m^2/day"
+  },
+  "pickle_reconstruction_commit": "7225a18005def3224ce212b626b581d9a2c71471",
+  "raw_forcing_files": [
+    "forcing_raw/ABBY/2018-01.nc",
+    "forcing_raw/ABBY/2018-02.nc",
+    "forcing_raw/ABBY/2018-03.nc",
+    "forcing_raw/ABBY/2018-04.nc",
+    "forcing_raw/ABBY/2018-05.nc",
+    "forcing_raw/ABBY/2018-06.nc",
+    "forcing_raw/ABBY/2018-07.nc",
+    "forcing_raw/ABBY/2018-08.nc",
+    "forcing_raw/ABBY/2018-09.nc",
+    "forcing_raw/ABBY/2018-10.nc",
+    "forcing_raw/ABBY/2018-11.nc",
+    "forcing_raw/ABBY/2018-12.nc",
+    "forcing_raw/ABBY/2019-01.nc",
+    "forcing_raw/ABBY/2019-02.nc",
+    "forcing_raw/ABBY/2019-03.nc",
+    "forcing_raw/ABBY/2019-04.nc",
+    "forcing_raw/ABBY/2019-05.nc",
+    "forcing_raw/ABBY/2019-06.nc",
+    "forcing_raw/ABBY/2019-07.nc",
+    "forcing_raw/ABBY/2019-08.nc",
+    "forcing_raw/ABBY/2019-09.nc",
+    "forcing_raw/ABBY/2019-10.nc",
+    "forcing_raw/ABBY/2019-11.nc",
+    "forcing_raw/ABBY/2019-12.nc",
+    "forcing_raw/ABBY/2020-01.nc",
+    "forcing_raw/ABBY/2020-02.nc",
+    "forcing_raw/ABBY/2020-03.nc",
+    "forcing_raw/ABBY/2020-04.nc",
+    "forcing_raw/ABBY/2020-05.nc",
+    "forcing_raw/ABBY/2020-06.nc",
+    "forcing_raw/ABBY/2020-07.nc",
+    "forcing_raw/ABBY/2020-08.nc",
+    "forcing_raw/ABBY/2020-09.nc",
+    "forcing_raw/ABBY/2020-10.nc",
+    "forcing_raw/ABBY/2020-11.nc",
+    "forcing_raw/ABBY/2020-12.nc",
+    "forcing_raw/ABBY/2021-01.nc",
+    "forcing_raw/ABBY/2021-02.nc",
+    "forcing_raw/ABBY/2021-03.nc",
+    "forcing_raw/ABBY/2021-04.nc",
+    "forcing_raw/ABBY/2021-05.nc",
+    "forcing_raw/ABBY/2021-06.nc",
+    "forcing_raw/ABBY/2021-07.nc",
+    "forcing_raw/ABBY/2021-08.nc",
+    "forcing_raw/ABBY/2021-09.nc",
+    "forcing_raw/ABBY/2021-10.nc",
+    "forcing_raw/ABBY/2021-11.nc",
+    "forcing_raw/ABBY/2021-12.nc",
+    "forcing_raw/ABBY/2022-01.nc",
+    "forcing_raw/ABBY/2022-02.nc",
+    "forcing_raw/ABBY/2022-03.nc",
+    "forcing_raw/ABBY/2022-04.nc",
+    "forcing_raw/ABBY/2022-05.nc",
+    "forcing_raw/ABBY/2022-06.nc",
+    "forcing_raw/ABBY/2022-07.nc",
+    "forcing_raw/ABBY/2022-08.nc",
+    "forcing_raw/ABBY/2022-09.nc",
+    "forcing_raw/ABBY/2022-10.nc",
+    "forcing_raw/ABBY/2022-11.nc",
+    "forcing_raw/ABBY/2022-12.nc",
+    "forcing_raw/ABBY/2023-01.nc",
+    "forcing_raw/ABBY/2023-02.nc",
+    "forcing_raw/ABBY/2023-03.nc",
+    "forcing_raw/ABBY/2023-04.nc",
+    "forcing_raw/ABBY/2023-05.nc",
+    "forcing_raw/ABBY/2023-06.nc",
+    "forcing_raw/ABBY/2023-07.nc",
+    "forcing_raw/ABBY/2023-08.nc",
+    "forcing_raw/ABBY/2023-09.nc",
+    "forcing_raw/ABBY/2023-10.nc",
+    "forcing_raw/ABBY/2023-11.nc",
+    "forcing_raw/ABBY/2023-12.nc",
+    "forcing_raw/ABBY/2024-01.nc",
+    "forcing_raw/ABBY/2024-02.nc",
+    "forcing_raw/ABBY/2024-03.nc",
+    "forcing_raw/ABBY/2024-04.nc",
+    "forcing_raw/ABBY/2024-05.nc",
+    "forcing_raw/ABBY/2024-06.nc",
+    "forcing_raw/ABBY/2024-07.nc",
+    "forcing_raw/ABBY/2024-08.nc",
+    "forcing_raw/ABBY/2024-09.nc",
+    "forcing_raw/ABBY/2024-10.nc",
+    "forcing_raw/ABBY/2024-11.nc",
+    "forcing_raw/ABBY/2024-12.nc"
+  ],
+  "raw_forcing_sources": [
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2018-01.nc",
+      "sha256": "7aa19871502832fd340922aded2ab0b67264c29896c0aacb9f8cd11cddf21d99",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2018-02.nc",
+      "sha256": "eaf5e0eaa1e13672fed9250f3a9ac7e46df2c78e96f9816178e72716f92b0865",
+      "size_bytes": 139120
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2018-03.nc",
+      "sha256": "e67720367d3dcdff2cbb8365960674350fac9c4b06dbe1560fb07c022dee747b",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2018-04.nc",
+      "sha256": "f29323f8481afd804f0c28ecf89dbe27be2252a387039b8342de514d10f15723",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2018-05.nc",
+      "sha256": "87a7b29ba8c91a6bd84b87f6261e8731337e6c3efe308e76e4f9eef294c6bfd5",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2018-06.nc",
+      "sha256": "df395701662f6a59c487c1a5719a63b1add36fd253ddc3305061e06e8c5aaf2e",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2018-07.nc",
+      "sha256": "cce7312d8ed60d857a020847a7bbd0bb9c13a8ae696f441bf4d5dc25e6b37564",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2018-08.nc",
+      "sha256": "aa89ecd05c74ee3e2bb1ec68919c884109a1353d67b4c432994431c02eed5ea6",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2018-09.nc",
+      "sha256": "55e9dbfd865bc73479fd7cb8c9d481614707d72d1e33e4dbc0711e528e49559a",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2018-10.nc",
+      "sha256": "42b45b68fa5109f3b11942ac9698a6e86c2d507c0645bdee327255ae1a82a357",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2018-11.nc",
+      "sha256": "66892ab848d4af7d47ebcfc54a55b163dec90d0590361e45bbb8e69d82b9eb03",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2018-12.nc",
+      "sha256": "f636318b1a0bb249a7423cf99edebc61584129a666c1e905e0a675fde9479471",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2019-01.nc",
+      "sha256": "07b255222020a81d82d5f87ea2360010eb4551e9bb199508336f628252c6377c",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2019-02.nc",
+      "sha256": "377fb6191e4851633459c61533c9e57d99c8a3ca0eca4b40a6316ff0a25109a5",
+      "size_bytes": 139120
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2019-03.nc",
+      "sha256": "6c5a3d9becb1d7fbb50716d9effebd3e442f0cf250cfc8eda384ae3992a10ecf",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2019-04.nc",
+      "sha256": "ac9c5deae8cbe4879eb115f93d6aff63fdd1edea444a3954f338d1ad319996db",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2019-05.nc",
+      "sha256": "19a364c9adca6a1cfa93f0e718d93a69bde18766cd31a90868f3f7709fcc0e0e",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2019-06.nc",
+      "sha256": "9cdc1c441c219d9b9f9ec2e250c176f2bdb75cbc9939f8bacdba3283e0b8afe2",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2019-07.nc",
+      "sha256": "e9b025546400fc15da9d584664b1d0c6b63bd1563c267f8129371d9ed3ec3d5e",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2019-08.nc",
+      "sha256": "f5c95411420b352b3fbf6e534a13a6fbeb7402cb6d29ae953e72e63bee4eb0e1",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2019-09.nc",
+      "sha256": "04c125298ad7feaa04a51dc4f892c3dcdd3e6c36b1770b639d1da7190080fd39",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2019-10.nc",
+      "sha256": "b7f2e2685f09e128c265b9bd75877a20b3fbec30aae5f3412afb035f714fc774",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2019-11.nc",
+      "sha256": "76b1ee5c5fb4d4f402f20f40f40946076a7abf3461af68a6b755f76fa083569d",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2019-12.nc",
+      "sha256": "a5652b02c51f7f3a55b118eefe6967bc2015994f6f84f17762f4332590847d15",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2020-01.nc",
+      "sha256": "9f72540426716f0a87a215c6d93986628c3dae6a9e5c9ebaceeb4416fb83e6e4",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2020-02.nc",
+      "sha256": "5e0d99e86c4e7269a30032bc9f68f93c2c92c0735e0bddd52d628799ce67c799",
+      "size_bytes": 143920
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2020-03.nc",
+      "sha256": "895f0dc874c7ac4c32c132a68ac554789e90486beac5d693be259fd88b00bbbf",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2020-04.nc",
+      "sha256": "e2b697598bb92c92fce27d97e77c86c8793e491a56b2e7d6373019a852fcfd86",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2020-05.nc",
+      "sha256": "f4460fa133605ff74395a434191bfa621eaaf5f27560222636e0950b6c3d99f6",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2020-06.nc",
+      "sha256": "bc28649d3aa43383a8361a41d6a09eea242e12597e137f05cc4c858e483ae7de",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2020-07.nc",
+      "sha256": "92f73df387b8a7aba0933e0e741a691a66c5d21ed44e94fcdf9cd984e745d9dc",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2020-08.nc",
+      "sha256": "c5ff2ac5f7f5c6235f09036b56e8232324deeb93b118b19d54ba4ccadc5c03cb",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2020-09.nc",
+      "sha256": "a74b1869e3926bd2ca42fc8e93988107449f7a8f14647c85117a06ceaceb16c9",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2020-10.nc",
+      "sha256": "ea0a2efbfaf048962617c5ce64411483d324cff841e59ef1770ed1927aebf364",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2020-11.nc",
+      "sha256": "ecdeb872a40f7abbe56c75bfb8617a1d8fc0a4bd6c021bf426ff256e9b39bd67",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2020-12.nc",
+      "sha256": "ca652f4ac4e873a1df0cf849aaad099e443980b1f01e92639b19b7ff36613e82",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2021-01.nc",
+      "sha256": "b6bc36f81c72bedcc0ce5b33a75e17c1d4f7728c16d513f327234775421094fd",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2021-02.nc",
+      "sha256": "daaed79cc4e791682fba430d33bf69fd94130d9fce56aaf27a7eb850370741b3",
+      "size_bytes": 139120
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2021-03.nc",
+      "sha256": "0b472897494e279b2289cfec535776d9775b5a68282142bc6dc2ec7ab0b0e25c",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2021-04.nc",
+      "sha256": "da62b2ca4933228219aadbb55a1a88985aef73a1d6141b1f6a13a9932f0c7a39",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2021-05.nc",
+      "sha256": "943a64473274390a55bc9f93001a2519cca088468b58d22b398b8fdc6d681596",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2021-06.nc",
+      "sha256": "8dac1567ac2ff1b16fd28075518192008b3d10656de8ac92b33887cd9c775264",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2021-07.nc",
+      "sha256": "e7d69ef0dc0830736ea13e8f8b64e8b211a041e09cb55ac0ce33390491e6f342",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2021-08.nc",
+      "sha256": "60460a07c011495b55bb5532c554d7c9a68cbcd2c18e919afb0bab3f54596a25",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2021-09.nc",
+      "sha256": "958d3b67bfed1e6cd69d6cab61a153c61f461949491f4b49e22c35e42931373a",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2021-10.nc",
+      "sha256": "6d9ccf68168d9a1d3869798ca0573778699a68b055e6efd5b8969b394657c376",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2021-11.nc",
+      "sha256": "6737aaad3f28bbe3f4f1f1b091079420c608d12f8f824ca45a22733d356e15af",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2021-12.nc",
+      "sha256": "e40dd3f47ad5eb382b493ffce3e1ac15d887b83482e6f8d651b8b2708de735ec",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2022-01.nc",
+      "sha256": "d393463d6292eaf61adf60ad12396c84079dd70ed259598d7903c3a39eaf2ccf",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2022-02.nc",
+      "sha256": "03155ee1317d86688aadc89b54ea10ec1f22c9e0a797bdde87d3677668136286",
+      "size_bytes": 139120
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2022-03.nc",
+      "sha256": "59a958fc823457485408e60c87b8a9c07a201b665bc7638240e7a0ad0d85d568",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2022-04.nc",
+      "sha256": "dd98d9e21f40cfbbe2df3e3756900ad6e9ad7bda1a04f0122a94a01f27f211eb",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2022-05.nc",
+      "sha256": "262cd5a70bf9ac1ea05aae4a8e68f0808d0c9fcf789955a1e6feda0da0620cd4",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2022-06.nc",
+      "sha256": "73ad31317ba1fcdd5627f24fcd2dcc5b902c915e52cf0868c8f782fd54bcd7cf",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2022-07.nc",
+      "sha256": "626b2811a52ee7c66fb8eec26379f0ba440c38218a33ef812d3192c38ee7fd45",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2022-08.nc",
+      "sha256": "a19eedea8939642f743c08cb0b79d81be5ea1409c783836efe2374ed37af4ddd",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2022-09.nc",
+      "sha256": "3d1c537a27b7c538b1520c8693644c71aa0f1c58c884bca07233538adce0d374",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2022-10.nc",
+      "sha256": "2919cae2040b39eb5ab6dcac15f5caa4716606765d38d09aff4d0a1d483f31fa",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2022-11.nc",
+      "sha256": "0fc4bd294d89ebd9b89f1f814a63a2b89e15137e9d9e906ed891fdae5e2f9932",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2022-12.nc",
+      "sha256": "e0912f0cc112ac95c0795212b2f5f984734df224815b86609a324f4e83780d1e",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2023-01.nc",
+      "sha256": "65d2458afbb23c78e7000e2344c9757729253bd137a168f93f2d7298914f32cb",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2023-02.nc",
+      "sha256": "83021c331ac1d561c19117209e74c66647b9043055ae1915cc46145f52165bdb",
+      "size_bytes": 139120
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2023-03.nc",
+      "sha256": "1b452c65055b3fdcad2f65977919a544c21041056d6032c24b934644662018de",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2023-04.nc",
+      "sha256": "fab617001ea6b37c3541cb69eb29a341b90cdb7580fca4dcd3234ec4970fd78a",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2023-05.nc",
+      "sha256": "7e8cd14e9db1b2bfb9bc42d37a3a3691fa70a20666864cc3da51526e07f2be6b",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2023-06.nc",
+      "sha256": "01e31ba2f6f5dd3c3197428a3f3269ad658f117a433e8563a35ac083fca0f403",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2023-07.nc",
+      "sha256": "7c92467e79bcab165275b9239c0e920ef89748780bfadd2008f19f2e189e253e",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2023-08.nc",
+      "sha256": "65f1d84c1f2195657168feca4a0d5f9049e842ddbd379fe867a41bf582887598",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2023-09.nc",
+      "sha256": "b6e218e2f17ba714bbb936e74848f5b4c244cca5e7bcfa5fc94138b5a35d150f",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2023-10.nc",
+      "sha256": "bf0fd9cc1d45c1a07cce21769a8c26fa61d832978517ed1e3cdcfb0a2a91fa35",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2023-11.nc",
+      "sha256": "8d633341df48eea46942a9d2b0f3a300cc2a9b653c4697179e053c9bb7c1503a",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2023-12.nc",
+      "sha256": "2dfe9d4042a6d95aa73a2d856e24a352e66d9e414f946fb892f333c361b53002",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2024-01.nc",
+      "sha256": "b6999fccf2f1b7075cdbe929afbca8b579c6aca15291814bd77fd26ab4635e3c",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2024-02.nc",
+      "sha256": "86099063e6e84f80166e6ae2f3cca286da43cfb29bc1dade3cbe642d8d0364c1",
+      "size_bytes": 143920
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2024-03.nc",
+      "sha256": "16d48c6d4b89445cc46df7786a9fd6f73d5b140a27cebd65fd6bda81c44954df",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2024-04.nc",
+      "sha256": "cb9be60ca5420fa2af50cf4128bb9c4adb1f794d03060cc54ce5f586c326cf89",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2024-05.nc",
+      "sha256": "8d027e467a2d2283f1704434e1ce5769c259edead8421cc1a0219fa67f636d8e",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2024-06.nc",
+      "sha256": "aca47990c15640898d4a384769ec2f57feadd37d167ef8b6f44f97431ce53467",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2024-07.nc",
+      "sha256": "e2d5f7076ed6bf825ee20409c063f4186817abc5909d8afb80c3c95f3ed5eaa8",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2024-08.nc",
+      "sha256": "eda777499bb94b45bd2ea36f8dbf1ce0bb9c06a46b14a64defd17ad9ba43b601",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2024-09.nc",
+      "sha256": "86d4293be86b6316ca2064fbf5b4a9c615f63b914670a24305db16ef5521e07f",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2024-10.nc",
+      "sha256": "5748eb30a1da383f8b787fb79b16e2095e41ca269a808e28c95da631590575ad",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2024-11.nc",
+      "sha256": "187c30ba64df7218f2496c6de17354b9e58c09a2834dba65eb04953cc3969b58",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/1x1pt_ABBY/CLM1PT_data/2024-12.nc",
+      "sha256": "efbc18d1bb8a399024e4a366d11a99992615e21246ec0eca3eff1d1f4b14b7ab",
+      "size_bytes": 153520
+    }
+  ],
+  "resolved_time": {
+    "flux_shape": {
+      "GPP": [
+        61320,
+        1024
+      ],
+      "SR": [
+        61320,
+        1024
+      ]
+    },
+    "hour_count": 61320,
+    "member_count": 1024,
+    "member_mapping": "postprocess.py output[:,ens_num-1] = values_out",
+    "model_hours": 60600,
+    "model_window": [
+      720,
+      61320
+    ],
+    "origin": "2018-01-01T00:00:00",
+    "site": "ABBY"
+  },
+  "schema": "three-stage-source-manifest-v2",
+  "site": "ABBY",
+  "sources": {
+    "config": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/config/ABBY_ppe2_vertc_efc_l3s3.cfg",
+      "sha256": "d2ebc2a184731901ca9c5c90691eed98c6cef8d5d3a716bbf337c01af22e115d",
+      "size_bytes": 4101
+    },
+    "spinup": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/ABBY/ABBY_spinup_preprocessing.nc",
+      "sha256": "44776e04332a18072f3eb9a201ff2df518dde321064011e3ea793a00d7f3fec2",
+      "size_bytes": 328642
+    },
+    "spinup_preprocessing": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/ABBY/ABBY_spinup_preprocessing.nc",
+      "path": "auxiliary/ABBY_spinup_preprocessing.nc",
+      "sha256": "44776e04332a18072f3eb9a201ff2df518dde321064011e3ea793a00d7f3fec2",
+      "size_bytes": 328642
+    },
+    "surface": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/surfdata_1x1_NEON_ABBY_hist_2000_c260408.nc",
+      "sha256": "554a92d71875efdbcc6803fb3d8fc521f59d4ad44c0419313298b3dd8fcedc95",
+      "size_bytes": 70900
+    },
+    "terminal_members": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/ABBY/terminal_cn_members.jsonl",
+      "sha256": "45810fffb8350dd3d8c2c96f087596610963ba1c742ad67073b65121e2b60984",
+      "size_bytes": 569348
+    },
+    "transient": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/pkfiles/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC.pkl",
+      "sha256": "de160427c3ddb29d48302e5c7d68a3d17895f42eafd2778f89e7808ec0079e0f",
+      "size_bytes": 18587881800
+    }
+  },
+  "taxis_label_offset_hours": 1,
+  "time_mode": "legacy-ppe2-shifted"
+}

@@ -1,0 +1,1 @@
+k_l1 k_l2 k_l3 k_s1 k_s2 k_s3 k_s4 k_frag rf_l1s1 rf_l2s2 rf_l3s3 rf_s1s2 rf_s2s3 rf_s3s4 act25 leaf_long leafcn frootcn

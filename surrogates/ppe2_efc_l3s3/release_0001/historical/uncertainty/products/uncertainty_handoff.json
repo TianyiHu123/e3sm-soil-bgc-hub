@@ -1,0 +1,76 @@
+{
+  "basis": "twenty overlapping held-out EFC PPE2 development repetitions through independent four-site complete chains",
+  "cn_log_covariance": "cn_log_covariance.csv",
+  "cn_member_balanced": "cn_member_balanced.csv",
+  "cn_member_balanced_covariance": "cn_member_balanced_covariance.csv",
+  "cn_member_balanced_summary": "cn_member_balanced_summary.csv",
+  "cn_member_errors": "cn_member_errors.csv",
+  "cn_target_provenance": {
+    "TOTSOMC": {
+      "definition": "soil1-soil4 full-profile integral over the validated active decomposition column",
+      "units": "gC/m^2"
+    },
+    "TOTSOMN": {
+      "definition": "soil1-soil4 full-profile integral over the validated active decomposition column",
+      "units": "gN/m^2"
+    },
+    "active_layer_mask": "validated ELM active decomposition-column mask; first nlevdecomp=10 soil layers",
+    "excluded_pools": [
+      "litter",
+      "coarse_woody_debris"
+    ],
+    "included_pools": [
+      "soil1",
+      "soil2",
+      "soil3",
+      "soil4"
+    ],
+    "integration_depth": "full validated active decomposition column through bottom interface ZISOI[10] of the tenth active layer",
+    "layer_thickness_source": "ELM initVerticalMod DZSOI layer thicknesses corresponding to the active mask",
+    "neon_depth_correction_applied_to_surrogate": false,
+    "ordered_targets": [
+      "TOTSOMC",
+      "TOTSOMN"
+    ],
+    "source_concentrations": "soil pool C and N in gC/m^3 and gN/m^3 multiplied by layer-specific DZSOI"
+  },
+  "compact_evidence": [
+    "member_flux_stats.csv",
+    "cn_depth_member_errors.csv",
+    "hourly_residual_histograms.csv",
+    "stock_error_contributions.csv"
+  ],
+  "dataset_id": "NEON_ppe2_vertc_efc_l3s3",
+  "depth_dependence": "depth_error_distribution.csv",
+  "error_propagation": "error_propagation_members.csv",
+  "error_propagation_member_balanced": "error_propagation_member_balanced.csv",
+  "error_propagation_member_balanced_correlations": "error_propagation_member_balanced_correlations.csv",
+  "error_propagation_member_balanced_summary": "error_propagation_member_balanced_summary.csv",
+  "fixed_test_access": false,
+  "flux_metric_distribution": "metric_distribution.csv",
+  "flux_metric_summary": "metric_summary.csv",
+  "flux_units": "gC/m^2/day for hourly values and paired complete-24-hour daily mean rates",
+  "global_split_sha256": "dffedca095ee5d90d096fe183c5f88db08dc477836e6e7282e05c55a6df3b553",
+  "gpp_gate_distribution": "gpp_gate_distribution.csv",
+  "gpp_output_policy": "hard_zero_v1",
+  "limitations": [
+    "hourly errors are serially correlated",
+    "GPP and SR errors may be cross-correlated",
+    "validation sets overlap",
+    "four sites only",
+    "chains train on 655 rather than final 819 members",
+    "surrogate error is separate from observation uncertainty, final depth operator and likelihood"
+  ],
+  "member_balancing": "average each site/member over four or five held-out appearances, then equal-weight 819 members per site; covariance ddof=0",
+  "population": "EFC_PPE2_819_development_only",
+  "residual_convention": "prediction minus ELM",
+  "schema": "three-stage-ppe2-iter025-uncertainty-handoff-v1",
+  "selection_interface": "select mean validation physical hourly/daily flux RMSE/bias; mean member-balanced C/N mean_log_error; ordered site 2x2 member-balanced log covariance",
+  "sites": [
+    "ABBY",
+    "JERC",
+    "OSBS",
+    "SOAP"
+  ],
+  "snapshot_sha256": "c9e4285860638ca5e5e9e2a1750c6d8c16f775bcc0b6721a2a09c8d9b7c0296b"
+}

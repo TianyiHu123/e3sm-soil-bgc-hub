@@ -1,0 +1,13 @@
+{
+  "current_manifest": "release_0001/release_manifest.json",
+  "current_manifest_sha256": "71cda7829e19680ecb3e28db9715ce181541e2d9072408bafd3c177844a9df6f",
+  "current_release": "release_0001",
+  "evaluation_partition": "fixed_test_205",
+  "fixture_only": false,
+  "gpp_output_policy": "hard_zero_v1",
+  "performance_threshold_applied": false,
+  "release_basis": "iter025_efc_l3s3_four_site_all_development_refit_fixed_test",
+  "schema": "three-stage-coupled-release-catalog-v2",
+  "training_partition": "development_819",
+  "uncertainty_source": "iter025_development_only"
+}

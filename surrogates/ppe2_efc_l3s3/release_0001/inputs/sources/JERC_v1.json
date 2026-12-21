@@ -1,0 +1,587 @@
+{
+  "adjustment_years": 50,
+  "dataset_id": "NEON_ppe2_vertc_efc_l3s3",
+  "efc_treatment": "fixed_LITR3_SOIL3_decomposition",
+  "equilibrium_claim": false,
+  "flux_unit_provenance": {
+    "factor": 86400,
+    "historical_contract": "Iter001 GPP/SR postprocessed units gC/m^2/day",
+    "input_units": "gC/m^2/s",
+    "postprocessing_frequency": "hourly",
+    "raw_history_files_transferred": false,
+    "repository_code": [
+      "model_ELM/postprocess.py",
+      "manage_postproc.py",
+      "model_ELM/set_histvars.py"
+    ],
+    "stored_units": "gC/m^2/day"
+  },
+  "pickle_reconstruction_commit": "7225a18005def3224ce212b626b581d9a2c71471",
+  "raw_forcing_files": [
+    "forcing_raw/JERC/2018-01.nc",
+    "forcing_raw/JERC/2018-02.nc",
+    "forcing_raw/JERC/2018-03.nc",
+    "forcing_raw/JERC/2018-04.nc",
+    "forcing_raw/JERC/2018-05.nc",
+    "forcing_raw/JERC/2018-06.nc",
+    "forcing_raw/JERC/2018-07.nc",
+    "forcing_raw/JERC/2018-08.nc",
+    "forcing_raw/JERC/2018-09.nc",
+    "forcing_raw/JERC/2018-10.nc",
+    "forcing_raw/JERC/2018-11.nc",
+    "forcing_raw/JERC/2018-12.nc",
+    "forcing_raw/JERC/2019-01.nc",
+    "forcing_raw/JERC/2019-02.nc",
+    "forcing_raw/JERC/2019-03.nc",
+    "forcing_raw/JERC/2019-04.nc",
+    "forcing_raw/JERC/2019-05.nc",
+    "forcing_raw/JERC/2019-06.nc",
+    "forcing_raw/JERC/2019-07.nc",
+    "forcing_raw/JERC/2019-08.nc",
+    "forcing_raw/JERC/2019-09.nc",
+    "forcing_raw/JERC/2019-10.nc",
+    "forcing_raw/JERC/2019-11.nc",
+    "forcing_raw/JERC/2019-12.nc",
+    "forcing_raw/JERC/2020-01.nc",
+    "forcing_raw/JERC/2020-02.nc",
+    "forcing_raw/JERC/2020-03.nc",
+    "forcing_raw/JERC/2020-04.nc",
+    "forcing_raw/JERC/2020-05.nc",
+    "forcing_raw/JERC/2020-06.nc",
+    "forcing_raw/JERC/2020-07.nc",
+    "forcing_raw/JERC/2020-08.nc",
+    "forcing_raw/JERC/2020-09.nc",
+    "forcing_raw/JERC/2020-10.nc",
+    "forcing_raw/JERC/2020-11.nc",
+    "forcing_raw/JERC/2020-12.nc",
+    "forcing_raw/JERC/2021-01.nc",
+    "forcing_raw/JERC/2021-02.nc",
+    "forcing_raw/JERC/2021-03.nc",
+    "forcing_raw/JERC/2021-04.nc",
+    "forcing_raw/JERC/2021-05.nc",
+    "forcing_raw/JERC/2021-06.nc",
+    "forcing_raw/JERC/2021-07.nc",
+    "forcing_raw/JERC/2021-08.nc",
+    "forcing_raw/JERC/2021-09.nc",
+    "forcing_raw/JERC/2021-10.nc",
+    "forcing_raw/JERC/2021-11.nc",
+    "forcing_raw/JERC/2021-12.nc",
+    "forcing_raw/JERC/2022-01.nc",
+    "forcing_raw/JERC/2022-02.nc",
+    "forcing_raw/JERC/2022-03.nc",
+    "forcing_raw/JERC/2022-04.nc",
+    "forcing_raw/JERC/2022-05.nc",
+    "forcing_raw/JERC/2022-06.nc",
+    "forcing_raw/JERC/2022-07.nc",
+    "forcing_raw/JERC/2022-08.nc",
+    "forcing_raw/JERC/2022-09.nc",
+    "forcing_raw/JERC/2022-10.nc",
+    "forcing_raw/JERC/2022-11.nc",
+    "forcing_raw/JERC/2022-12.nc",
+    "forcing_raw/JERC/2023-01.nc",
+    "forcing_raw/JERC/2023-02.nc",
+    "forcing_raw/JERC/2023-03.nc",
+    "forcing_raw/JERC/2023-04.nc",
+    "forcing_raw/JERC/2023-05.nc",
+    "forcing_raw/JERC/2023-06.nc",
+    "forcing_raw/JERC/2023-07.nc",
+    "forcing_raw/JERC/2023-08.nc",
+    "forcing_raw/JERC/2023-09.nc",
+    "forcing_raw/JERC/2023-10.nc",
+    "forcing_raw/JERC/2023-11.nc",
+    "forcing_raw/JERC/2023-12.nc",
+    "forcing_raw/JERC/2024-01.nc",
+    "forcing_raw/JERC/2024-02.nc",
+    "forcing_raw/JERC/2024-03.nc",
+    "forcing_raw/JERC/2024-04.nc",
+    "forcing_raw/JERC/2024-05.nc",
+    "forcing_raw/JERC/2024-06.nc",
+    "forcing_raw/JERC/2024-07.nc",
+    "forcing_raw/JERC/2024-08.nc",
+    "forcing_raw/JERC/2024-09.nc",
+    "forcing_raw/JERC/2024-10.nc",
+    "forcing_raw/JERC/2024-11.nc",
+    "forcing_raw/JERC/2024-12.nc"
+  ],
+  "raw_forcing_sources": [
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2018-01.nc",
+      "sha256": "a1f948c63bbf8e6b72b46f91368b6cff803f11840400a3319c4c4f82d2d3dd52",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2018-02.nc",
+      "sha256": "63439dd695a9aa7aaa23d880b75c429b75f90a45f3046ada53694bb52d4764e5",
+      "size_bytes": 139120
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2018-03.nc",
+      "sha256": "f9a4ae0b3518cc1c418fc06e4555f4471649791260e7d68b2c617518c21badc8",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2018-04.nc",
+      "sha256": "f558e36a4734a2d0016ad6bb524ee49268f9011c315282709296970f5631480d",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2018-05.nc",
+      "sha256": "6be5581124a78e404595c15cb2b92f07313e946a2f5b6f576c6bae0af412c459",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2018-06.nc",
+      "sha256": "3a5151bafbdea3c5ae01741eea20216dfabb2c446a4fa7ab255e030f789633a0",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2018-07.nc",
+      "sha256": "a4d6d6a15f4915e11818f0c4f7f2604c4b63cd62c1d4aa19a23a8d22cd858579",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2018-08.nc",
+      "sha256": "4217dafab4041293d8c0ba9a970199990dde336ea7369afec715c62ab79200ae",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2018-09.nc",
+      "sha256": "6b8ca96965b6e8a00a7d8e7d6cbde0e1d8e3c0abcdc901405d95bb42830f22fc",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2018-10.nc",
+      "sha256": "4e96a0edb61acb590b791b63d5f8704623cc1bf738755552cbbe2d6865d3da9a",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2018-11.nc",
+      "sha256": "69e8d7d6172858d928e3b3971b016840911b1b2fddc44d15eba4c09fe9ac5e8c",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2018-12.nc",
+      "sha256": "304f93d56d80647362245fdfa8dbcba6c3836b44213b9a90848a1bc09a9422a1",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2019-01.nc",
+      "sha256": "2606448ac48df4b291d60c7ac7e11983bd4d4244cf51e2596ac78cd28c876f81",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2019-02.nc",
+      "sha256": "1c7fb748e555cb9fd9a00a7cc370927b716d41fe639a4dd99b11bf4305fe6ea3",
+      "size_bytes": 139120
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2019-03.nc",
+      "sha256": "407dfaeb4e0d6cf3ee04f98b67033d1c0af1f62357be2ee5a9fe2adff3d92f8d",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2019-04.nc",
+      "sha256": "540c94288d2c186c26f6faf585130011503df8161b081143d943f87f579a341a",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2019-05.nc",
+      "sha256": "fbe95f82916c5d165ea316d8f68dac5ca0b870a45e17c76221d056433feb78fe",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2019-06.nc",
+      "sha256": "2b0e22567a46d055fd4005b1356d4c0f040e58ae03c907efb4f03d9e9d77a919",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2019-07.nc",
+      "sha256": "b980baabb8f9719e5460a3ba627e5135059dee4f175dfb600212e9cfbc6a61e1",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2019-08.nc",
+      "sha256": "b1f62e633d2a03606f7d057334cebcf1d6c04762cdea9d82f1ae6f14f3e513d0",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2019-09.nc",
+      "sha256": "08cdf7afeb8396cc62f7da9e311b58cd820cab4f0a67b057c37b856b66d42e5c",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2019-10.nc",
+      "sha256": "a34b51a6a846a8269e9b5dea6b4361bf7c0d35ad4de0e7a14541d0e3a0dfc730",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2019-11.nc",
+      "sha256": "2bc1132aa298d48bb0437c83b641a5bb656040839dab49a8b6519a4d4b14cbc2",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2019-12.nc",
+      "sha256": "12b3569b0dfd5c1d096c001aa42b06e63a5bd5567906d537e8c8cd944616c665",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2020-01.nc",
+      "sha256": "1c8cd942425684fa38c61f5de366e25575333afb2f919d484b8dcfe01aa9624f",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2020-02.nc",
+      "sha256": "1ff2a46814efd57fd5570ae9b0df3a3fbacd720b192c4d2804af82cf18845b33",
+      "size_bytes": 143920
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2020-03.nc",
+      "sha256": "36c15a1053ea5246c9758ba28ad7921c551ce78167449f79319015be83ebb087",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2020-04.nc",
+      "sha256": "5f64863c502f31dc584758323d47b39c275a16b0a0b408b1900062f8161eb3a8",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2020-05.nc",
+      "sha256": "9b0382dca13239b2fc954d18d602b24894bfe1999a3fc5d34017d85cac373f8d",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2020-06.nc",
+      "sha256": "57534d7c402f22b6b1ea8b7f186cd5095b02c8be387f2c69069977f65051a1b7",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2020-07.nc",
+      "sha256": "fd64d52ac9d4897582f272e999481cc0b736369f13ff2d0c6d9a146959142c3c",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2020-08.nc",
+      "sha256": "9d2da6f63731002039334318aed352d0aa61f2a12c6c620d418cd3981e2b41b2",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2020-09.nc",
+      "sha256": "801611045720908e6d2420989063f7f60639bead5a082c22ee68e03e60291938",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2020-10.nc",
+      "sha256": "6fd2bbfe6517da2cf67517889a64f30c8eded60f5e4b3fcb5ea57af9f49e4852",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2020-11.nc",
+      "sha256": "624183759e1f3b4d3595d62f3a37fd37ab4d2112ee843de5bcc44df5219f5ae8",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2020-12.nc",
+      "sha256": "29b388783c5ddfa93839572ac1c826ca7863e31947ada026f596258917910211",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2021-01.nc",
+      "sha256": "35c346b8818f9262f703033f9b7676c4bd4b6dd286b7b989ca81a06dcc28c896",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2021-02.nc",
+      "sha256": "1156b27ba1b7422bc59122b492ed74fc26f05ee42b8e03868ed1336a984d3b30",
+      "size_bytes": 139120
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2021-03.nc",
+      "sha256": "d591e8f9d076ad3f0a18c3ba25ce294c2d98c4cdbd61fe4ec77b48db6c847363",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2021-04.nc",
+      "sha256": "295c5bcb9fca56ff3a699a31e336123c5152a210357c85448dcfd5226e4f53f0",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2021-05.nc",
+      "sha256": "f8a97e12997891f3bfba0e8cdad9f98cf9506d50f3384f28cbb03f05b4b179da",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2021-06.nc",
+      "sha256": "eaaedf0f3b39f9684ee4ba60d390cbea3c08aab89cedb8e90f3a4cb70d9a0201",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2021-07.nc",
+      "sha256": "327dcb52aa36936a1161ab762189cf5251b55d195913650cd29edb139d6237b4",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2021-08.nc",
+      "sha256": "7f018d7cd8f399cf7d9ed0343a06920417f27619cf675d38626b90fe64c159da",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2021-09.nc",
+      "sha256": "af709edd9efd26eb60864ead76206d2991198a70372e56329b9652c9b1bfcc70",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2021-10.nc",
+      "sha256": "e675e7b9732afbdaf938119ff2df1448ebae45335f75996060446e41720322ca",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2021-11.nc",
+      "sha256": "cbeb7c71e7f33857d76887f67b00e3eb433eb4bca3a6277cf2f55e2196ab4ba4",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2021-12.nc",
+      "sha256": "3b7e4c3f3f184284b8af70edc4c763a9182f6efcda51671b20c23ed26aebeafd",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2022-01.nc",
+      "sha256": "14badcfe6fdd2c83c8948e57ae8ac97f117e196d1f157fd88ea0780416dca058",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2022-02.nc",
+      "sha256": "044cd76ff925efa3e823de30a7dd2d09da6d7d7ce7bf53a1de80db2215242072",
+      "size_bytes": 139120
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2022-03.nc",
+      "sha256": "3a43eafd460d3b26c917f48fa075a643e439590ced99d08d4765304c307cedf7",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2022-04.nc",
+      "sha256": "9ff66bf8100e61d90956e641713f88fa736cc4503273e34b4b2ba6205e0101eb",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2022-05.nc",
+      "sha256": "fdcbde350c604341460a9e65d00ed5f5e711008397d8d43e185106e18b401d63",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2022-06.nc",
+      "sha256": "86295b4f001ba039e6d26e8cacb5791b1ab3b48e4bf22a8f57d4cab1712e9b1e",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2022-07.nc",
+      "sha256": "47c0222e109a28e42278486441c829c7b143c01adfbfe7ecb27728b1d736a1ab",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2022-08.nc",
+      "sha256": "777eb770af46796265ef40a1f8386e2ae70335d82525f414345a7f167333948d",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2022-09.nc",
+      "sha256": "2919de829b67304b51e962c4a251c2069e0c790d47daa19796a174f8daf1a468",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2022-10.nc",
+      "sha256": "3d5967fe0a054fc7636d16685f5faf9a69f45c5abb885a8a9986e131543ac6b7",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2022-11.nc",
+      "sha256": "2ea7d2bd808a2c32c9474a6ca835725d0f1f60106e2399ee6c1fbba8b540948a",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2022-12.nc",
+      "sha256": "9a98d29ab22b54dc8b3aba9c91d5e0c5c20294abb5ec76d110245b6a16ae830d",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2023-01.nc",
+      "sha256": "a2c1bf7172c01756603c55109769fccf23d429b61314c6922fece406a4010c08",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2023-02.nc",
+      "sha256": "94a33f7eb2c28f4614ef061709edd58c9997f121cd962a4369308e1d7005992d",
+      "size_bytes": 139120
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2023-03.nc",
+      "sha256": "1739fbcc8f96e9faf606b28e3b3bd32b9dd77cad610d7f321da8da4c460e4cbb",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2023-04.nc",
+      "sha256": "9725f1116056b42494276b4ed6b1190afd1dc5f56ce20f30cf4fd81a9896cfe4",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2023-05.nc",
+      "sha256": "abea75c46294a8f5d0c20a1a20c16e610ef0bcf6c9d2ade615ff2d69361ab769",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2023-06.nc",
+      "sha256": "a4efac131db718876b9f37ebaa8ec539119e784cc147257623374157ccc17a7a",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2023-07.nc",
+      "sha256": "f40d1cdb75cddcfcefccd8f31f5ea3268f8f8ad6c5a32a1da7dfe434e9fc0ec3",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2023-08.nc",
+      "sha256": "c4c5090460d56d5efc5d12d62176aee24b1804cc6db0960e5ef206f5d5e5c02e",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2023-09.nc",
+      "sha256": "161cf7b4a8d6cbd34a15ea8008650d579083b16c73db382e1b0f7cedea9b7871",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2023-10.nc",
+      "sha256": "f4403464f5113dfedce7caa2cc77efc35c5c194f374201d38d12ba34274f1be5",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2023-11.nc",
+      "sha256": "d88512156f5b8dcdc347ed5b515b698cdaa0789b9208b45a6dc3c3a0476ea93b",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2023-12.nc",
+      "sha256": "740a458bddfe8acc8037bf647bc1cedd08d4a3b2cd2e3db94ff81f710d72f015",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2024-01.nc",
+      "sha256": "903b4d73e9a9a11546bee08a757b5b27779a5d461b9181f90dc4710bfbf55bd0",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2024-02.nc",
+      "sha256": "bc2ff62b7fa58de2eeb17d422ce93954de9295a54fbb5ce024eecfab51dd5cd2",
+      "size_bytes": 143920
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2024-03.nc",
+      "sha256": "061c4ac224349df4c66fe6f1e67f598f55e5e57333277ceb0a66c69e3da0dad6",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2024-04.nc",
+      "sha256": "f71658c43abdc8680454e8fc083e5299d11c0e2e9f6484e86d2a5557bbdc0de9",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2024-05.nc",
+      "sha256": "6ee71b36d365668b43e78d9baba3a6b716841fa71140f6a4edc8571293746194",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2024-06.nc",
+      "sha256": "8d45e06f1f7328e48b17af6ce0e238ad8e4c2ebe3d6f5c6bbfc1be7f6fc25cce",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2024-07.nc",
+      "sha256": "a6d8ddde80ec2ac7b9f504e93c64ebda715a1a7f6bf62087f1ce9378504b2b28",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2024-08.nc",
+      "sha256": "c5b50f3ea8c99cd5841409e6fc7684fb9f819489458ea4a39665ca7463a712f2",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2024-09.nc",
+      "sha256": "91c795e19c43db00d7792b59f36effd96b75bc2258e7f137cfe244cd4ba43aa9",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2024-10.nc",
+      "sha256": "9394fd6a339cdf5739c3d5eea347494f67f2880041c8b2cba15c09cb23bbddcd",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2024-11.nc",
+      "sha256": "74a969f72d1ec7a58e0fa97de2b48f23e5824b1c9bb4b13a0a1924afb073657f",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/1x1pt_JERC/CLM1PT_data/2024-12.nc",
+      "sha256": "1b3720a165f5573252108c3d5f9b0e2a57959bb8d39cf571cf74f4a90f97d425",
+      "size_bytes": 153520
+    }
+  ],
+  "resolved_time": {
+    "flux_shape": {
+      "GPP": [
+        61320,
+        1024
+      ],
+      "SR": [
+        61320,
+        1024
+      ]
+    },
+    "hour_count": 61320,
+    "member_count": 1024,
+    "member_mapping": "postprocess.py output[:,ens_num-1] = values_out",
+    "model_hours": 60600,
+    "model_window": [
+      720,
+      61320
+    ],
+    "origin": "2018-01-01T00:00:00",
+    "site": "JERC"
+  },
+  "schema": "three-stage-source-manifest-v2",
+  "site": "JERC",
+  "sources": {
+    "config": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/JERC/config/JERC_ppe2_vertc_efc_l3s3.cfg",
+      "sha256": "3a880cb9b7f200e23739b41a435bda546b34e964b64f3b19780859d2dc371def",
+      "size_bytes": 4101
+    },
+    "spinup": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/JERC/JERC_spinup_preprocessing.nc",
+      "sha256": "38763176c194edf6fa1003568e129c121d9fb710d590c89a52f937ffd3b71db6",
+      "size_bytes": 328642
+    },
+    "spinup_preprocessing": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/JERC/JERC_spinup_preprocessing.nc",
+      "path": "auxiliary/JERC_spinup_preprocessing.nc",
+      "sha256": "38763176c194edf6fa1003568e129c121d9fb710d590c89a52f937ffd3b71db6",
+      "size_bytes": 328642
+    },
+    "surface": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/surfdata_1x1_NEON_JERC_hist_2000_c260408.nc",
+      "sha256": "aaab622bf7e0b2cba21b1c4f50cff5774b94eb9aa08c46e8a16715a2e3814d81",
+      "size_bytes": 70900
+    },
+    "terminal_members": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/JERC/terminal_cn_members.jsonl",
+      "sha256": "cb890c1c9187174f0887020a58f7aade89c158dca1b39054ca4a65c2090591be",
+      "size_bytes": 569669
+    },
+    "transient": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/pkfiles/JERC_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC.pkl",
+      "sha256": "ea163eab87e429e6d6c7b1679332f08af0a33339a2981fe05b7b83ac75016f01",
+      "size_bytes": 18587881800
+    }
+  },
+  "taxis_label_offset_hours": 1,
+  "time_mode": "legacy-ppe2-shifted"
+}

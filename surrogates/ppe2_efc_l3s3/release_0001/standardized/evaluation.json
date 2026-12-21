@@ -1,0 +1,20 @@
+{
+  "family": "efc_l3s3",
+  "inference": "existing GeneralCoupledInference.predict_to_arrays, member_chunk=2, float32 flux output, one BLAS thread",
+  "matching": "all finite, complete 24-hour blocks; final truth snapshot precision, predictions float32 mean before float64 scoring; robustness truth/predictions historical float32 archives and float32 daily means before float64 scoring",
+  "members": {
+    "fixed_test": 205,
+    "repeat_fit": 655,
+    "repeat_validation": 164,
+    "repeats": 20,
+    "training": 819
+  },
+  "mode": "end-to-end, predicted C/N and gated predicted GPP",
+  "release_manifest_sha256": "71cda7829e19680ecb3e28db9715ce181541e2d9072408bafd3c177844a9df6f",
+  "replay": "all final-test C/N and hourly prediction sums checked against frozen evidence; all final-test five-metric scores agree with retained sums plus original ELM centered absolute deviation at rtol/atol 1e-8",
+  "revision": "hub-standard evaluation 2026-12-21",
+  "snapshot_sha256": "c9e4285860638ca5e5e9e2a1750c6d8c16f775bcc0b6721a2a09c8d9b7c0296b",
+  "source_sha256": "a8d0118cc44e7f7b1f2f1b32d7c775b6c3220250e0556db64f531731f40fab4c",
+  "time": "frozen noleap hour indices [720,61320), origin 2018-01-01 00:00; no clock shift for display",
+  "undefined_metrics": "CSV empty field = N/A; zero reference variance -> R2 undefined; zero prediction/reference variance -> r and KGE undefined; zero reference mean -> KGE undefined; A=B=0 -> d_r undefined"
+}

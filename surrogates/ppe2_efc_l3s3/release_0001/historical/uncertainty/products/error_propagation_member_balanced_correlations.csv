@@ -1,0 +1,16 @@
+site,relationship,x_metric,y_metric,pearson_correlation,equal_weight_member_rows
+ABBY,cn_vs_gpp,mean_cn_rms_log_error,mean_gpp_hourly_rmse,0.7577997723904604,819
+ABBY,cn_vs_sr,mean_cn_rms_log_error,mean_sr_hourly_rmse,0.7991908107925354,819
+ABBY,gpp_vs_sr,mean_gpp_hourly_rmse,mean_sr_hourly_rmse,0.9099295739240703,819
+JERC,cn_vs_gpp,mean_cn_rms_log_error,mean_gpp_hourly_rmse,0.3647202154344598,819
+JERC,cn_vs_sr,mean_cn_rms_log_error,mean_sr_hourly_rmse,0.477664998317925,819
+JERC,gpp_vs_sr,mean_gpp_hourly_rmse,mean_sr_hourly_rmse,0.8126222190639105,819
+OSBS,cn_vs_gpp,mean_cn_rms_log_error,mean_gpp_hourly_rmse,0.3265687209438502,819
+OSBS,cn_vs_sr,mean_cn_rms_log_error,mean_sr_hourly_rmse,0.5093580988270261,819
+OSBS,gpp_vs_sr,mean_gpp_hourly_rmse,mean_sr_hourly_rmse,0.6986619691054047,819
+SOAP,cn_vs_gpp,mean_cn_rms_log_error,mean_gpp_hourly_rmse,0.2846900995925017,819
+SOAP,cn_vs_sr,mean_cn_rms_log_error,mean_sr_hourly_rmse,0.4370860156117943,819
+SOAP,gpp_vs_sr,mean_gpp_hourly_rmse,mean_sr_hourly_rmse,0.859379281550445,819
+pooled,cn_vs_gpp,mean_cn_rms_log_error,mean_gpp_hourly_rmse,0.2614015678281178,3276
+pooled,cn_vs_sr,mean_cn_rms_log_error,mean_sr_hourly_rmse,0.4086010725614279,3276
+pooled,gpp_vs_sr,mean_gpp_hourly_rmse,mean_sr_hourly_rmse,0.8026135098662835,3276

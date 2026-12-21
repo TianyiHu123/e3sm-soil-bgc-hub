@@ -1,0 +1,27 @@
+{
+  "cross_source_sign_reversed": true,
+  "depth_only_block_preserved": true,
+  "files": [
+    {
+      "path": "depth_prediction_error_covariance_by_split.csv",
+      "sha256": "06814e8c70392e3a01e771cd6e2b5005c92df8c88b6e819ce7badcdebd1a19e9",
+      "size_bytes": 229397
+    },
+    {
+      "path": "depth_prediction_error_covariance_member_balanced.csv",
+      "sha256": "2ef72d6a2d7a4d6d8d042d3a680ba7698338233a26306393b497e142387a2917",
+      "size_bytes": 7160
+    }
+  ],
+  "final_depth_operator_estimated": false,
+  "intended_error": "log_mean_depth_fraction_minus_log_member_depth_fraction",
+  "member_balanced_rows": 64,
+  "per_split_rows": 1280,
+  "result": "pass",
+  "schema": "three-stage-iter025-depth-correction-v1",
+  "source": "Iter025 retained compact cn_depth_member_errors.csv",
+  "source_sha256": "47d537878d4fec71e3d16a4a4232eb26841ae0e3c87dc3d52a48f471ea0df509",
+  "stored_depth_quantity": "log_member_depth_fraction",
+  "surrogate_only_block_preserved": true,
+  "tolerance_absolute": 1e-10
+}

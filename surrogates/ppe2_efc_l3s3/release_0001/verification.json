@@ -1,0 +1,429 @@
+{
+  "checked_date": "2026-12-21",
+  "result": "pass",
+  "family": "efc_l3s3",
+  "preflight_job": "25119790",
+  "preflight_terminal_state": "COMPLETED 0:0",
+  "preflight_elapsed": "00:04:20",
+  "preflight_reported_MaxRSS_K": "20971172",
+  "replay": "first two fixed-test members, full 60600 hours at each site; C/N and hourly prediction sums against frozen evidence; rtol 1e-12 C/N, 1e-10 flux; atol 1e-10 C/N, 1e-6 flux",
+  "source_files": [
+    {
+      "family": "efc_l3s3",
+      "kind": "catalog",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/surrogate_products/three_stage_abby_jerc_osbs_soap/catalog.json",
+      "sha256": "e8717fc9d79a7262a1ffeca20ce436d1aebf6105ae7855f75a7623deb103a4c0",
+      "size_bytes": 578
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "config",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/config/ABBY_ppe2_vertc_efc_l3s3.cfg",
+      "sha256": "d2ebc2a184731901ca9c5c90691eed98c6cef8d5d3a716bbf337c01af22e115d",
+      "site": "ABBY",
+      "size_bytes": 4101
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "spinup",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/ABBY/ABBY_spinup_preprocessing.nc",
+      "sha256": "44776e04332a18072f3eb9a201ff2df518dde321064011e3ea793a00d7f3fec2",
+      "site": "ABBY",
+      "size_bytes": 328642
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "spinup_preprocessing",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/ABBY/ABBY_spinup_preprocessing.nc",
+      "sha256": "44776e04332a18072f3eb9a201ff2df518dde321064011e3ea793a00d7f3fec2",
+      "site": "ABBY",
+      "size_bytes": 328642
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "surface",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/surfdata_1x1_NEON_ABBY_hist_2000_c260408.nc",
+      "sha256": "554a92d71875efdbcc6803fb3d8fc521f59d4ad44c0419313298b3dd8fcedc95",
+      "site": "ABBY",
+      "size_bytes": 70900
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "terminal_members",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/ABBY/terminal_cn_members.jsonl",
+      "sha256": "45810fffb8350dd3d8c2c96f087596610963ba1c742ad67073b65121e2b60984",
+      "site": "ABBY",
+      "size_bytes": 569348
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "transient",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/pkfiles/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC.pkl",
+      "sha256": "de160427c3ddb29d48302e5c7d68a3d17895f42eafd2778f89e7808ec0079e0f",
+      "site": "ABBY",
+      "size_bytes": 18587881800
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "config",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/JERC/config/JERC_ppe2_vertc_efc_l3s3.cfg",
+      "sha256": "3a880cb9b7f200e23739b41a435bda546b34e964b64f3b19780859d2dc371def",
+      "site": "JERC",
+      "size_bytes": 4101
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "spinup",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/JERC/JERC_spinup_preprocessing.nc",
+      "sha256": "38763176c194edf6fa1003568e129c121d9fb710d590c89a52f937ffd3b71db6",
+      "site": "JERC",
+      "size_bytes": 328642
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "spinup_preprocessing",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/JERC/JERC_spinup_preprocessing.nc",
+      "sha256": "38763176c194edf6fa1003568e129c121d9fb710d590c89a52f937ffd3b71db6",
+      "site": "JERC",
+      "size_bytes": 328642
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "surface",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/surfdata_1x1_NEON_JERC_hist_2000_c260408.nc",
+      "sha256": "aaab622bf7e0b2cba21b1c4f50cff5774b94eb9aa08c46e8a16715a2e3814d81",
+      "site": "JERC",
+      "size_bytes": 70900
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "terminal_members",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/JERC/terminal_cn_members.jsonl",
+      "sha256": "cb890c1c9187174f0887020a58f7aade89c158dca1b39054ca4a65c2090591be",
+      "site": "JERC",
+      "size_bytes": 569669
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "transient",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/pkfiles/JERC_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC.pkl",
+      "sha256": "ea163eab87e429e6d6c7b1679332f08af0a33339a2981fe05b7b83ac75016f01",
+      "site": "JERC",
+      "size_bytes": 18587881800
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "config",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/OSBS/config/OSBS_ppe2_vertc_efc_l3s3.cfg",
+      "sha256": "4432868aa0f30c1996075c6a544244b00c2f9da9311add1bd05774d5ad27119b",
+      "site": "OSBS",
+      "size_bytes": 4101
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "spinup",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/OSBS/OSBS_spinup_preprocessing.nc",
+      "sha256": "5b51d1888f63bb805c4cf048088c41f7654ed0f3800d71a9e4a7610536c91bb1",
+      "site": "OSBS",
+      "size_bytes": 328642
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "spinup_preprocessing",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/OSBS/OSBS_spinup_preprocessing.nc",
+      "sha256": "5b51d1888f63bb805c4cf048088c41f7654ed0f3800d71a9e4a7610536c91bb1",
+      "site": "OSBS",
+      "size_bytes": 328642
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "surface",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/surfdata_1x1_NEON_OSBS_hist_2000_c260408.nc",
+      "sha256": "553e8c331d61ad58cc0491f92e3ba25ed3f397abd675f4d9f749d2c44b2b2eba",
+      "site": "OSBS",
+      "size_bytes": 70900
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "terminal_members",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/OSBS/terminal_cn_members.jsonl",
+      "sha256": "61579186e6a4c3285be9a28091ba2a601921bea9e6199c55b3a6d6d21e40eedf",
+      "site": "OSBS",
+      "size_bytes": 569586
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "transient",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/pkfiles/OSBS_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC.pkl",
+      "sha256": "eb390d7e838d840ac0b3f90070f0b1ac9d291e141de93dd71f674948632411ec",
+      "site": "OSBS",
+      "size_bytes": 18587881800
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "config",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/SOAP/config/SOAP_ppe2_vertc_efc_l3s3.cfg",
+      "sha256": "a91519eb2d40c037612124d1e2b05eff9362eba97cfab4d781cea18f754fd054",
+      "site": "SOAP",
+      "size_bytes": 4134
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "spinup",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/SOAP/SOAP_spinup_preprocessing.nc",
+      "sha256": "606ec2929a94d54fa9d0a42790a3469d8cbea4652300de391dcdbd1db14bbd4b",
+      "site": "SOAP",
+      "size_bytes": 328642
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "spinup_preprocessing",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/SOAP/SOAP_spinup_preprocessing.nc",
+      "sha256": "606ec2929a94d54fa9d0a42790a3469d8cbea4652300de391dcdbd1db14bbd4b",
+      "site": "SOAP",
+      "size_bytes": 328642
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "surface",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/SOAP/surfdata_1x1_NEON_SOAP_hist_2000_c260408.nc",
+      "sha256": "4d7babb06dfd06c2e7c0893288a35268d000a951ca0b5ba743d4fbfe62634b4b",
+      "site": "SOAP",
+      "size_bytes": 70900
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "terminal_members",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/SOAP/terminal_cn_members.jsonl",
+      "sha256": "ab20c904e7297ba2431126ad45bf43dfd62b4d27f173630e8b6814c7b291a13b",
+      "site": "SOAP",
+      "size_bytes": 569363
+    },
+    {
+      "family": "efc_l3s3",
+      "kind": "transient",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/pkfiles/SOAP_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC.pkl",
+      "sha256": "5e628968d8c4c0c061ddb682b8842122118917544fd8d95b917893ef0ca7af3f",
+      "site": "SOAP",
+      "size_bytes": 18587881833
+    },
+    {
+      "family": "efc_l3s3",
+      "full_bundle_bytes": 28465397,
+      "kind": "snapshot_and_release",
+      "model_bytes": 341932,
+      "release_manifest_sha256": "71cda7829e19680ecb3e28db9715ce181541e2d9072408bafd3c177844a9df6f",
+      "release_payloads": 76,
+      "snapshot_sha256": "c9e4285860638ca5e5e9e2a1750c6d8c16f775bcc0b6721a2a09c8d9b7c0296b"
+    }
+  ],
+  "parameter_sources_verified": [
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/params/NEON_ppe2_vertc_parmfile",
+      "size_bytes": 477,
+      "sha256": "77faf93901e6cb0d7a8d8f31ed161161d573ac26f12515b36e61f979ecea87bf"
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/params/SAMPLING.md",
+      "size_bytes": 7961,
+      "sha256": "8e3b20ab195ee243636e6b5c8d7e9c459ec81e2671ebfd050d66a95634d9edde"
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/params/sobol18_1024.txt",
+      "size_bytes": 283090,
+      "sha256": "fc5524902e98b801f5130147779eb38f44695143b1f30e10555e7a8156905b23"
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/params/sobol18_1024_meta.json",
+      "size_bytes": 6876,
+      "sha256": "b4f155806042e11e4f7de68f020bd4b2a3349dd1b2f24b48820b345ec49336db"
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/params/sobol18_1024_names.txt",
+      "size_bytes": 121,
+      "sha256": "828532016d779aafa817e0b3b11dee39544da9cd80f4ecb0e94182e41aed6abe"
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/params/sobol18_1024_unit.txt",
+      "size_bytes": 276456,
+      "sha256": "18587ea351008ba4eff6f6b68ed83a619bd18c42ac6f3118cdea2e170185addc"
+    }
+  ],
+  "original_raw_forcing_files_verified": 336,
+  "historical_copies_verified": 94,
+  "split_check": "20 exact disjoint 655/164 partitions of the 819 development population; no protected member; native/EFC assignments identical",
+  "reporting_jobs": {
+    "numerical_export": "25119856",
+    "plot_and_example": "25119890"
+  },
+  "failed_preflight": "25119770 FAILED 1:0, reporting loader argument TypeError before replay; corrected without changing frozen inputs/models; logs external",
+  "external_runtime_evidence": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221",
+  "precision_reconstruction": {
+    "comparisons": 320,
+    "maximum_absolute_unquantized_target_sum_difference": 0.003167957067489624,
+    "maximum_absolute_historical_precision_sum_difference": 2.086162567138672e-07,
+    "strict_check": "rtol 1e-12, atol 1e-6, unchanged",
+    "interpretation": "Historical robustness flux targets and their daily means were float32 before float64 scoring; the differences are arithmetic sums of flux rates, not integrated carbon amounts."
+  },
+  "training_code_check": "Core model_ELM modules match launch HEAD; exact uncommitted training drivers match executed hashes in their closeout commits; catalog release-manifest SHA matches the committed closeout summary.",
+  "preserved_reporting_failures": [
+    "25119770: loader argument TypeError before replay; corrected path argument",
+    "25119824/25119825: target-sum assertion identified historical float32 robustness archives; restored original convention, unchanged tolerance",
+    "25119855/25119856: all numerical exports passed; plotting stopped at obsolete Matplotlib labels keyword; plotting-only correction, retained arrays reused"
+  ],
+  "numerical_export_source_sha256": "a8d0118cc44e7f7b1f2f1b32d7c775b6c3220250e0556db64f531731f40fab4c",
+  "numerical_export_executed_source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/export_executed.py",
+  "plotting_source_diff": "Owning tools/hub_publication/plot_compatibility.patch: Matplotlib labels -> tick_labels and explicit per-output RMSE unit labels only; numerical arrays unchanged.",
+  "new_exports": [
+    {
+      "path": "standardized/joint_contours.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/joint_contours.png",
+      "size_bytes": 844636,
+      "sha256": "dba5083350726c88d406de05ca16e924e96574f57864f4496f0f550c9a846e21"
+    },
+    {
+      "path": "standardized/robustness_r2.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/robustness_r2.png",
+      "size_bytes": 107702,
+      "sha256": "b9f7642c37b2384a66230d37b3da7bab16cc9c98fe19f2fee38f5f4adade6f4f"
+    },
+    {
+      "path": "standardized/robustness_pearson_r.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/robustness_pearson_r.png",
+      "size_bytes": 120059,
+      "sha256": "bad6fd6222fb1c47836738cb61a64c498af75903d06bac0c119ebabb70d8a1da"
+    },
+    {
+      "path": "standardized/robustness_kge_2009.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/robustness_kge_2009.png",
+      "size_bytes": 132327,
+      "sha256": "9778d37727e57fa2758ef18c687663f5ec8e11867e2d4577f3374418bc9f0cbe"
+    },
+    {
+      "path": "standardized/inference_example.npz",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/inference_example.npz",
+      "size_bytes": 2410,
+      "sha256": "ed140b3c760da54543bf4bde5886e3c7a753c3ba0f7e4261ac01e5e2f098f552"
+    },
+    {
+      "path": "standardized/evaluation.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/evaluation.json",
+      "size_bytes": 1444,
+      "sha256": "8aca385e98abb837f0daffb55d4f79f49e2126bf07d799e4af07fb02b86a2cf1"
+    },
+    {
+      "path": "standardized/robustness_metrics.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/robustness_metrics.csv",
+      "size_bytes": 63308,
+      "sha256": "1d98bf97ea346e15f6a1dc0a212769bcbaad4b8c2d74a6b97bc80d83e613f555"
+    },
+    {
+      "path": "standardized/robustness_rmse.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/robustness_rmse.png",
+      "size_bytes": 119297,
+      "sha256": "6e37a92a9b87153ac47b06355db956889b5317519c46a8e2a87fa9bab507942a"
+    },
+    {
+      "path": "standardized/member_cycles.npz",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/member_cycles.npz",
+      "size_bytes": 8398068,
+      "sha256": "033a64e4e029ead151b1f930e0edea771acd7768104fe090fc4ab73f43cae6f4"
+    },
+    {
+      "path": "standardized/robustness_d_r.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/robustness_d_r.png",
+      "size_bytes": 121110,
+      "sha256": "fe255b1e0d01d1a53ced5d538d4d03ef5a59d0a3d7392027afe2525c774309ea"
+    },
+    {
+      "path": "standardized/cycle_coverage.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/cycle_coverage.json",
+      "size_bytes": 37799,
+      "sha256": "664626021586f511b568a2edc784ea5cd8ea031d5f437ebf47f21a642eb96d6b"
+    },
+    {
+      "path": "standardized/flux_display_pairs.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/flux_display_pairs.csv",
+      "size_bytes": 7153104,
+      "sha256": "2bd182e7fced876cddf5b4bb28d0dd5eb7180f9c7b73be1c1c2f46b4b9335185"
+    },
+    {
+      "path": "standardized/flux_accuracy.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/flux_accuracy.png",
+      "size_bytes": 1055830,
+      "sha256": "441f24af5de825aedbcd8d1c28967be52867ce15d3fb04d797b8c70f4a82d6e8"
+    },
+    {
+      "path": "standardized/stock_accuracy.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/stock_accuracy.png",
+      "size_bytes": 370314,
+      "sha256": "0c0e7b3bdc9e7137c0c4dff89a7703f21c11d6e7d64d039f0e1628340cd0580a"
+    },
+    {
+      "path": "standardized/annual_cycles.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/annual_cycles.png",
+      "size_bytes": 779518,
+      "sha256": "383e153ad8a508fbcfd8790b28ec8e97958fa700009f9a5e9b622574cc8e943c"
+    },
+    {
+      "path": "standardized/precision_audit.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/precision_audit.json",
+      "size_bytes": 107579,
+      "sha256": "7ef4151a5bbb8dca3aa86e8bb04c076e2ef3f4c55f62265d7e6f56c5c0f8b9cf"
+    },
+    {
+      "path": "standardized/flux_metric_statistics.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/flux_metric_statistics.csv",
+      "size_bytes": 56867,
+      "sha256": "84ae4f453e56c9fa513edeac0c51ca93a0aacd3d141a15ecf11f5622b4f47362"
+    },
+    {
+      "path": "standardized/joint_grids.npz",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/joint_grids.npz",
+      "size_bytes": 281306,
+      "sha256": "fa69586f310e98c6fa9597665844edbeb1353e0877062be6f713d9cfbfc4bb75"
+    },
+    {
+      "path": "standardized/diurnal_cycles.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/diurnal_cycles.png",
+      "size_bytes": 950849,
+      "sha256": "579dec58fe4ad840241d86eb2f520aeffb8833a83c117aff060bc0a82712769a"
+    },
+    {
+      "path": "standardized/training_test_metrics.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/training_test_metrics.csv",
+      "size_bytes": 6789,
+      "sha256": "ccab6a8c70f361dea903bfd7be15a20e8fb71b02d264e046a0da6f6122ddddc8"
+    },
+    {
+      "path": "standardized/final_test_cn_pairs.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/surrogate_hub_publication_20261221/efc_l3s3/final_test_cn_pairs.csv",
+      "size_bytes": 141866,
+      "sha256": "e71541c1c9260652ef60e8e7c19081175e5220826d89de0f2ff19df4f1a65a8a"
+    }
+  ],
+  "plot_and_example_terminal": {
+    "job": "25119890",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "elapsed": "00:00:31"
+  },
+  "new_figure_count": 10,
+  "plotting_source_sha256": "7022b01f3b79d5ff30382d746eedd107ded87101a520fc18696921ccd3a34a6b",
+  "inference_example": "Functional small example passed at ABBY for two protected members, indices 720\u2013767; original full-window replay independently checked their historical C/N and hourly flux sums.",
+  "table_checks": {
+    "training_test_rows": 48,
+    "held_out_repeat_rows": 480,
+    "all_five_metrics_finite": true,
+    "historical_R2_RMSE_max_absolute_difference": {
+      "r2": 1.7763568394002505e-15,
+      "rmse": 3.637978807091713e-12
+    },
+    "historical_comparison_tolerance": "rtol=1e-10, atol=1e-10",
+    "local_markdown_links": "pass",
+    "historical_copy_checksums": "pass"
+  },
+  "reporting_code_commit": "d392bef5c5f585a16b9e0b7a2ccdbe600bc65cfa",
+  "array_checks": "All annual (205,365) and diurnal (205,4,24) arrays finite with explicit members; all joint grids sum to full hourly/daily test populations and have increasing bin edges; small-example C/N matches full final-test pairs and exact GPP gate.",
+  "figure_review": "Representative annual cycles, seasonal diurnal cycles, flux parity, joint contours and RMSE boxes visually inspected; all figure groups generated from retained compact data."
+}

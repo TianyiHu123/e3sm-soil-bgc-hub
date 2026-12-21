@@ -9,7 +9,7 @@
 | Training repository / branch | [https://github.com/TianyiHu123/elm-olmt](https://github.com/TianyiHu123/elm-olmt), `feature/three-stage-surrogate` |
 | Training source | Launch HEAD [`0c97bb4e5daa5bc9f749b2811f1faabc745930a7`](https://github.com/TianyiHu123/elm-olmt/commit/0c97bb4e5daa5bc9f749b2811f1faabc745930a7), plus executed iteration-specific uncommitted driver/configuration preserved at [closeout `502c362de12b110fb51e297d208e5cea483d3437`](https://github.com/TianyiHu123/elm-olmt/commit/502c362de12b110fb51e297d208e5cea483d3437); [executed fit manifest](historical/fit_execution_manifest.sha256) |
 | Inference / evaluation source | Compatible core at [`a3fef55e40ec356501bf9e5190362e536554c24b`](https://github.com/TianyiHu123/elm-olmt/commit/a3fef55e40ec356501bf9e5190362e536554c24b); new reporting code and invocation below |
-| Earlier / related evidence | [Iter024 release evidence](https://github.com/TianyiHu123/elm-olmt/blob/502c362de12b110fb51e297d208e5cea483d3437/development/three_stage_surrogate/summaries/iter024/summary.md), [other PPE2 family](../../README.md), [parent-experiment index](../../../experiments/README.md) |
+| Earlier / related evidence | [Iter024 release evidence](https://github.com/TianyiHu123/elm-olmt/blob/502c362de12b110fb51e297d208e5cea483d3437/development/three_stage_surrogate/summaries/iter024/summary.md), [other PPE2 family](../../ppe2_efc_l3s3/release_0001/README.md), [parent-experiment index](../../../experiments/README.md) |
 
 ## Scientific summary
 

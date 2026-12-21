@@ -1,0 +1,62 @@
+{
+  "array_writing_interface": "GeneralCoupledInference.predict_to_arrays",
+  "artifact_directory": "artifact/coupled_artifacts",
+  "artifact_manifest_sha256": "eb291261543fe5dfe92615e20a83494f51e71ae6ea8e72382573e5f3fe32515f",
+  "calendar": "noleap",
+  "dataset_id": "NEON_ppe2_vertc_efc_l3s3",
+  "engine": "model_ELM.three_stage_general.GeneralCoupledInference",
+  "entry_point": "model_ELM.three_stage_general.load_general_release",
+  "forcing_variables": [
+    "PRECTmms",
+    "FSDS",
+    "FLDS",
+    "TBOT",
+    "RH",
+    "WIND",
+    "PSRF"
+  ],
+  "full_antecedent_forcing_required": true,
+  "gpp_output_policy": "hard_zero_v1",
+  "minimum_antecedent_hours": 720,
+  "output_units": {
+    "GPP": "gC/m^2/day",
+    "SR": "gC/m^2/day",
+    "TOTSOMC": "gC/m^2",
+    "TOTSOMN": "gN/m^2"
+  },
+  "outputs": [
+    "TOTSOMC",
+    "TOTSOMN",
+    "GPP_raw",
+    "GPP_gated",
+    "SR"
+  ],
+  "schema": "three-stage-coupled-inference-contract-v2",
+  "site_windows": {
+    "ABBY": [
+      720,
+      61320
+    ],
+    "JERC": [
+      720,
+      61320
+    ],
+    "OSBS": [
+      720,
+      61320
+    ],
+    "SOAP": [
+      720,
+      61320
+    ]
+  },
+  "sites": [
+    "ABBY",
+    "JERC",
+    "OSBS",
+    "SOAP"
+  ],
+  "target_free": true,
+  "taxis_label_offset_hours": 1,
+  "time_mode": "legacy-ppe2-shifted"
+}

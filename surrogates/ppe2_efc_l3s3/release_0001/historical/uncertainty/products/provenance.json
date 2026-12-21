@@ -1,0 +1,122 @@
+{
+  "all_development_fit": false,
+  "dataset_id": "NEON_ppe2_vertc_efc_l3s3",
+  "final_configuration_sha256": "4ce6f62dc90fa26ebab9e83efa8bf4afffd594baa23135a54877f51c6a023c35",
+  "fixed_test_access": false,
+  "global_split_sha256": "dffedca095ee5d90d096fe183c5f88db08dc477836e6e7282e05c55a6df3b553",
+  "gpp_output_policy": "hard_zero_v1",
+  "leaf_reports": [
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/pilot_0/attempt_1/results/leaf_report.json",
+      "sha256": "2e3a975d65127f1bcfcd3ec27e14517797ad94c94ac048da4ee55277210c1640",
+      "split_id": 0
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/pilot_1/attempt_1/results/leaf_report.json",
+      "sha256": "be9ce5dbb41ca8688dea9c0fa6f5a11b61ac369de4f25dacd984047e6f17eb1c",
+      "split_id": 1
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/production/attempt_1/repetition_02/leaf_report.json",
+      "sha256": "1f89df957c4666f6d7108f49cc8295d33ad01d587f7bb3c97e641d1f29a7e01a",
+      "split_id": 2
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/production/attempt_1/repetition_03/leaf_report.json",
+      "sha256": "0bc3333f4acbad5e73f1ac8e3dc901698461ac0bc3111ecfb59eece05d79246d",
+      "split_id": 3
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/production/attempt_1/repetition_04/leaf_report.json",
+      "sha256": "0af28799b89bf14fff5704960c4086888ef98aad072b03f2af2bf63f0fa1e4e8",
+      "split_id": 4
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/production/attempt_1/repetition_05/leaf_report.json",
+      "sha256": "9f2c88c14b24be163fd99c0e72bb6a9162fbf0d6198a744fd3340c52f878601d",
+      "split_id": 5
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/production/attempt_1/repetition_06/leaf_report.json",
+      "sha256": "042f8cd3614638a81a24e391398dcf1d36c8118634f2259eaacaf921ece75a82",
+      "split_id": 6
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/production/attempt_1/repetition_07/leaf_report.json",
+      "sha256": "bf1434f52ac337f194ad5a9871086a7b169b318f8ea9a4e0c8d59355df1e2c49",
+      "split_id": 7
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/production/attempt_1/repetition_08/leaf_report.json",
+      "sha256": "40ea1ef491dfd9e072b54e6df7a73d8bbce87824218e04dd294d79bda2129e6c",
+      "split_id": 8
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/production/attempt_1/repetition_09/leaf_report.json",
+      "sha256": "3229e8f11a8d99130811e8382cec78ab55ba32aa106579ec8c04b0deb2362af0",
+      "split_id": 9
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/production/attempt_1/repetition_10/leaf_report.json",
+      "sha256": "4b3e1d29766e5ef1e577220bb38ee58814a31b5f5a18c2492d14167164370938",
+      "split_id": 10
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/production/attempt_1/repetition_11/leaf_report.json",
+      "sha256": "6b6d03d8d652294819d3fce0da846ecfb804f2c3d993db8680a75cb2ec48bcd9",
+      "split_id": 11
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/production/attempt_1/repetition_12/leaf_report.json",
+      "sha256": "63322bef737cc466201b96a5aaee05709b5bddb2ed2aec5e258a5be35f7a76c3",
+      "split_id": 12
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/production/attempt_1/repetition_13/leaf_report.json",
+      "sha256": "4c37b273a565c1cba7d0584c694f84d7bd205e04c894f5aec2de910bc7e0d9a2",
+      "split_id": 13
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/production/attempt_1/repetition_14/leaf_report.json",
+      "sha256": "e889f115b8c37acb4fc7a0ed287bcbc9a7f9ae3420ab205cc092240ce3d976ea",
+      "split_id": 14
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/production/attempt_1/repetition_15/leaf_report.json",
+      "sha256": "5b7c919e05c97c4da2f0fcc363cd7a07742c2b516c1631fc9402e342fc2d4643",
+      "split_id": 15
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/production/attempt_1/repetition_16/leaf_report.json",
+      "sha256": "ac81b49a4d41035509ea006d69753d4d4c2b4c88a676714675a57c1ece3a45e2",
+      "split_id": 16
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/production/attempt_1/repetition_17/leaf_report.json",
+      "sha256": "4c8d147c470e2df271f2988f4a800d37a5e382504dbc63ca48e9f9d8e9fe3146",
+      "split_id": 17
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/production/attempt_1/repetition_18/leaf_report.json",
+      "sha256": "2a087970cb25e252421979e62d022e172d031087fb420dc169eee9023968244e",
+      "split_id": 18
+    },
+    {
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter025_ppe2_efc_l3s3_full_release/runs/production/attempt_1/repetition_19/leaf_report.json",
+      "sha256": "67f05acc96841f57840396f5d710b97bcf0e90aca25c7c7c3764939d7bcb8212",
+      "split_id": 19
+    }
+  ],
+  "population": "EFC_PPE2_819_development_only",
+  "release_modified": false,
+  "residual_convention": "prediction minus ELM",
+  "schema": "three-stage-ppe2-iter025-provenance-v1",
+  "sites": [
+    "ABBY",
+    "JERC",
+    "OSBS",
+    "SOAP"
+  ],
+  "snapshot_sha256": "c9e4285860638ca5e5e9e2a1750c6d8c16f775bcc0b6721a2a09c8d9b7c0296b",
+  "split_manifest_sha256": "0c5ae905ed6f76737c9b19c01ab7da03a9c5ad0e8a14cb9537307d90eac7c27f"
+}
