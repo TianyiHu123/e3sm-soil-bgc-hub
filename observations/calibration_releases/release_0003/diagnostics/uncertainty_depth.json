@@ -1,0 +1,495 @@
+{
+  "cross_source_term_in_likelihood": false,
+  "depth_population": "complete PPE2 preprocessing ensemble, 1024 per site",
+  "result": "pass",
+  "schema": "mcmc-iter014-ppe2-uncertainty-depth-v1",
+  "sites": {
+    "ABBY": {
+      "depth": {
+        "covariance_estimator": "paired sample covariance, ddof=1",
+        "member_count": 1024,
+        "member_first": "1",
+        "member_inventory_sha256": "95dd0073b46907849607e1a2d51aaae53ca56f422b4421420be9bb764558a703",
+        "member_last": "1024",
+        "residual_sign": "log(mean_fraction*full_profile/shallow_profile)",
+        "source_sha256": "292ed5b4d4d0a9b82f38290b188b98c312b1b23c1a5caffbaaad12bb12312b33"
+      },
+      "depth_bias": [
+        0.002943334026041246,
+        0.00314962997543991
+      ],
+      "depth_covariance": [
+        [
+          0.006145928148458125,
+          0.006365774161148539
+        ],
+        [
+          0.006365774161148539,
+          0.006617208515673052
+        ]
+      ],
+      "fractions": [
+        0.8587498735596713,
+        0.8579023409554419
+      ],
+      "gpp_rmse": {
+        "daily": 2.117318681442037,
+        "hourly": 3.580074571963178
+      },
+      "sr_rmse": {
+        "daily": 0.7338192782603443,
+        "hourly": 0.7516293827871618
+      },
+      "surrogate_bias": [
+        0.0065013088792474,
+        0.0058796635136386
+      ],
+      "surrogate_covariance": [
+        [
+          0.0822699199586324,
+          0.0827541463293846
+        ],
+        [
+          0.0827541463293846,
+          0.0885960992252365
+        ]
+      ],
+      "total_bias": [
+        0.009444642905288646,
+        0.00902929348907851
+      ],
+      "total_covariance_by_cv": {
+        "0.2": [
+          [
+            0.12763656126037184,
+            0.08911992049053315
+          ],
+          [
+            0.08911992049053315,
+            0.13443402089419085
+          ]
+        ],
+        "0.3": [
+          [
+            0.17459354434814287,
+            0.08911992049053315
+          ],
+          [
+            0.08911992049053315,
+            0.18139100398196187
+          ]
+        ],
+        "0.5": [
+          [
+            0.3115593994213003,
+            0.08911992049053315
+          ],
+          [
+            0.08911992049053315,
+            0.3183568590551193
+          ]
+        ]
+      },
+      "uncertainty_sha256": "0165463f9a942911112424e2b9425abdcdc986bce4e38869dd541aabceec4d62"
+    },
+    "JERC": {
+      "depth": {
+        "covariance_estimator": "paired sample covariance, ddof=1",
+        "member_count": 1024,
+        "member_first": "1",
+        "member_inventory_sha256": "95dd0073b46907849607e1a2d51aaae53ca56f422b4421420be9bb764558a703",
+        "member_last": "1024",
+        "residual_sign": "log(mean_fraction*full_profile/shallow_profile)",
+        "source_sha256": "e8757feba7671fb32aafb3ae26f5b007651710fb9abb440ec0b8c77047c04a8f"
+      },
+      "depth_bias": [
+        0.0014015841088504395,
+        0.001481919313737283
+      ],
+      "depth_covariance": [
+        [
+          0.002871657729579095,
+          0.0029530763864471787
+        ],
+        [
+          0.0029530763864471787,
+          0.0030484984027901703
+        ]
+      ],
+      "fractions": [
+        0.8914239998351077,
+        0.8913546289850686
+      ],
+      "gpp_rmse": {
+        "daily": 2.3812387264082786,
+        "hourly": 4.298074398997731
+      },
+      "sr_rmse": {
+        "daily": 1.1717305858922615,
+        "hourly": 1.2166306403547202
+      },
+      "surrogate_bias": [
+        0.011497423217728,
+        0.0129297234887465
+      ],
+      "surrogate_covariance": [
+        [
+          0.193111572410407,
+          0.1929053150105584
+        ],
+        [
+          0.1929053150105584,
+          0.1977429604613181
+        ]
+      ],
+      "total_bias": [
+        0.01289900732657844,
+        0.014411642802483783
+      ],
+      "total_covariance_by_cv": {
+        "0.2": [
+          [
+            0.23520394329326738,
+            0.1958583913970056
+          ],
+          [
+            0.1958583913970056,
+            0.24001217201738956
+          ]
+        ],
+        "0.3": [
+          [
+            0.2821609263810384,
+            0.1958583913970056
+          ],
+          [
+            0.1958583913970056,
+            0.2869691551051606
+          ]
+        ],
+        "0.5": [
+          [
+            0.41912678145419585,
+            0.1958583913970056
+          ],
+          [
+            0.1958583913970056,
+            0.423935010178318
+          ]
+        ]
+      },
+      "uncertainty_sha256": "4396639f7ffb7c11ab08bb0a5548cff5100238c2619612bf3ffea22a9bf57e49"
+    },
+    "OSBS": {
+      "depth": {
+        "covariance_estimator": "paired sample covariance, ddof=1",
+        "member_count": 1024,
+        "member_first": "1",
+        "member_inventory_sha256": "95dd0073b46907849607e1a2d51aaae53ca56f422b4421420be9bb764558a703",
+        "member_last": "1024",
+        "residual_sign": "log(mean_fraction*full_profile/shallow_profile)",
+        "source_sha256": "f02c7e69671f8ab83924282d7b5d6f54b69005f64ba43dc0ec323259bf4d73fd"
+      },
+      "depth_bias": [
+        0.001254395818477624,
+        0.0012958234804625207
+      ],
+      "depth_covariance": [
+        [
+          0.0025511345216791257,
+          0.002592116954165656
+        ],
+        [
+          0.002592116954165656,
+          0.002638591238554758
+        ]
+      ],
+      "fractions": [
+        0.8926172696972681,
+        0.8928953956574444
+      ],
+      "gpp_rmse": {
+        "daily": 2.1590633975376763,
+        "hourly": 4.159520009928691
+      },
+      "sr_rmse": {
+        "daily": 0.8849905606385674,
+        "hourly": 0.9283306043506564
+      },
+      "surrogate_bias": [
+        0.0119294709303233,
+        0.0144895540676885
+      ],
+      "surrogate_covariance": [
+        [
+          0.1775539192465347,
+          0.1754015231934993
+        ],
+        [
+          0.1754015231934993,
+          0.1775382146237155
+        ]
+      ],
+      "total_bias": [
+        0.013183866748800925,
+        0.01578537754815102
+      ],
+      "total_covariance_by_cv": {
+        "0.2": [
+          [
+            0.21932576692149514,
+            0.17799364014766497
+          ],
+          [
+            0.17799364014766497,
+            0.21939751901555155
+          ]
+        ],
+        "0.3": [
+          [
+            0.26628275000926616,
+            0.17799364014766497
+          ],
+          [
+            0.17799364014766497,
+            0.26635450210332257
+          ]
+        ],
+        "0.5": [
+          [
+            0.40324860508242355,
+            0.17799364014766497
+          ],
+          [
+            0.17799364014766497,
+            0.40332035717648
+          ]
+        ]
+      },
+      "uncertainty_sha256": "6799e94c091ac8f34beade19c68908dd8df13cb1237243482476e569431ea937"
+    },
+    "SOAP": {
+      "depth": {
+        "covariance_estimator": "paired sample covariance, ddof=1",
+        "member_count": 1024,
+        "member_first": "1",
+        "member_inventory_sha256": "95dd0073b46907849607e1a2d51aaae53ca56f422b4421420be9bb764558a703",
+        "member_last": "1024",
+        "residual_sign": "log(mean_fraction*full_profile/shallow_profile)",
+        "source_sha256": "8f03d9d09b3c92823f6a72c36355328c2d063562c0cf1dccc496d274fb580eef"
+      },
+      "depth_bias": [
+        0.004518565803675007,
+        0.004683836304493175
+      ],
+      "depth_covariance": [
+        [
+          0.009421693234666097,
+          0.009599887454108013
+        ],
+        [
+          0.009599887454108013,
+          0.00979603140232132
+        ]
+      ],
+      "fractions": [
+        0.8528423582792604,
+        0.8517459850437057
+      ],
+      "gpp_rmse": {
+        "daily": 1.6361464051719348,
+        "hourly": 2.7585428166953947
+      },
+      "sr_rmse": {
+        "daily": 0.6191703717951101,
+        "hourly": 0.6425536661407341
+      },
+      "surrogate_bias": [
+        -0.0232631976795436,
+        -0.0154753746696908
+      ],
+      "surrogate_covariance": [
+        [
+          0.8695305605822546,
+          0.8605104833848826
+        ],
+        [
+          0.8605104833848826,
+          0.862546841579479
+        ]
+      ],
+      "total_bias": [
+        -0.018744631875868594,
+        -0.010791538365197625
+      ],
+      "total_covariance_by_cv": {
+        "0.2": [
+          [
+            0.9181729669702021,
+            0.8701103708389906
+          ],
+          [
+            0.8701103708389906,
+            0.9115635861350817
+          ]
+        ],
+        "0.3": [
+          [
+            0.9651299500579731,
+            0.8701103708389906
+          ],
+          [
+            0.8701103708389906,
+            0.9585205692228527
+          ]
+        ],
+        "0.5": [
+          [
+            1.1020958051311305,
+            0.8701103708389906
+          ],
+          [
+            0.8701103708389906,
+            1.09548642429601
+          ]
+        ]
+      },
+      "uncertainty_sha256": "21ae52e282eff33a4f8a1fbb747d694d78b4789b42fefd5206679d71d91b6314"
+    }
+  },
+  "surrogate_depth_cross_source_diagnostic": [
+    {
+      "column": "depth_C",
+      "correlation": -0.1581449514621922,
+      "covariance": -0.0036068373613944,
+      "equal_weight_members": 819,
+      "row": "surrogate_C",
+      "site": "ABBY"
+    },
+    {
+      "column": "depth_N",
+      "correlation": -0.1857338722877402,
+      "covariance": -0.0043965921815408,
+      "equal_weight_members": 819,
+      "row": "surrogate_C",
+      "site": "ABBY"
+    },
+    {
+      "column": "depth_C",
+      "correlation": -0.1348060313556725,
+      "covariance": -0.0031905629215609,
+      "equal_weight_members": 819,
+      "row": "surrogate_N",
+      "site": "ABBY"
+    },
+    {
+      "column": "depth_N",
+      "correlation": -0.1621906502088363,
+      "covariance": -0.0039841680452154,
+      "equal_weight_members": 819,
+      "row": "surrogate_N",
+      "site": "ABBY"
+    },
+    {
+      "column": "depth_C",
+      "correlation": -0.1727594239624811,
+      "covariance": -0.0041516908896076,
+      "equal_weight_members": 819,
+      "row": "surrogate_C",
+      "site": "JERC"
+    },
+    {
+      "column": "depth_N",
+      "correlation": -0.1865287171547517,
+      "covariance": -0.0046274508570259,
+      "equal_weight_members": 819,
+      "row": "surrogate_C",
+      "site": "JERC"
+    },
+    {
+      "column": "depth_C",
+      "correlation": -0.1567155465473866,
+      "covariance": -0.0038110242410284,
+      "equal_weight_members": 819,
+      "row": "surrogate_N",
+      "site": "JERC"
+    },
+    {
+      "column": "depth_N",
+      "correlation": -0.1703667179178654,
+      "covariance": -0.0042768816699149,
+      "equal_weight_members": 819,
+      "row": "surrogate_N",
+      "site": "JERC"
+    },
+    {
+      "column": "depth_C",
+      "correlation": -0.1217270886370141,
+      "covariance": -0.0026202960577363,
+      "equal_weight_members": 819,
+      "row": "surrogate_C",
+      "site": "OSBS"
+    },
+    {
+      "column": "depth_N",
+      "correlation": -0.1284462750348727,
+      "covariance": -0.0028112690581269,
+      "equal_weight_members": 819,
+      "row": "surrogate_C",
+      "site": "OSBS"
+    },
+    {
+      "column": "depth_C",
+      "correlation": -0.108677506893433,
+      "covariance": -0.0023392874336615,
+      "equal_weight_members": 819,
+      "row": "surrogate_N",
+      "site": "OSBS"
+    },
+    {
+      "column": "depth_N",
+      "correlation": -0.1152769752806558,
+      "covariance": -0.0025229245545394,
+      "equal_weight_members": 819,
+      "row": "surrogate_N",
+      "site": "OSBS"
+    },
+    {
+      "column": "depth_C",
+      "correlation": -0.1305013556985787,
+      "covariance": -0.0118930149783423,
+      "equal_weight_members": 819,
+      "row": "surrogate_C",
+      "site": "SOAP"
+    },
+    {
+      "column": "depth_N",
+      "correlation": -0.1352224932374215,
+      "covariance": -0.0125554769551754,
+      "equal_weight_members": 819,
+      "row": "surrogate_C",
+      "site": "SOAP"
+    },
+    {
+      "column": "depth_C",
+      "correlation": -0.1342130025892805,
+      "covariance": -0.0121820521518088,
+      "equal_weight_members": 819,
+      "row": "surrogate_N",
+      "site": "SOAP"
+    },
+    {
+      "column": "depth_N",
+      "correlation": -0.1391156765896315,
+      "covariance": -0.0128649845141363,
+      "equal_weight_members": 819,
+      "row": "surrogate_N",
+      "site": "SOAP"
+    }
+  ],
+  "surrogate_depth_diagnostic_sha256": "e796adcce70db08070286fa4bb7fd4f4d753e84b33a1cd809b2a2dfa2a3d476e",
+  "surrogate_estimator": "average each site/member over four or five held-out appearances, then equal-weight 819 members per site; covariance ddof=0",
+  "surrogate_release_manifest_sha256": "be9950efeb8644e2226df23be3c3fecb656880e40bafc3a11deac63628acc3ff",
+  "uncertainty_handoff_sha256": "d21b5b73a25d8af788d895960900fdabdf8577a851bdc473606bd57917c86178",
+  "uncertainty_products_manifest_sha256": "9beec32fd523262b4f80b4571542ac7bc81490e253a06b6f307d2eb59983d703"
+}

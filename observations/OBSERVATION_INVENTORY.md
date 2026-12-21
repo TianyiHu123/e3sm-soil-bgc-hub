@@ -1,6 +1,6 @@
 # Observation data inventory
 
-**Scope and model-input ownership accepted: December 20, 2026. Publication status updated: December 21, 2026.** Soil C/N is published; the remaining agreed products are being prepared incrementally.
+**Scope and model-input ownership accepted: December 20, 2026. Publication status updated: December 21, 2026.** Soil C/N is published; the four remaining agreed families are included in this record with their existing definitions and limitations.
 
 **Intended hub location:** `observations/OBSERVATION_INVENTORY.md`.
 
@@ -129,6 +129,8 @@ These soil-source CSVs belong with observations because they supply observed soi
 Source references: [calibration source inventory](https://github.com/TianyiHu123/elm-olmt/blob/b12308822574510f58a534e90975b0abc892c6b4/development/mcmc_optimization/summaries/iter013/PPE2_INTEGRATION_READINESS.md) and [EFC soil-input documentation](https://github.com/TianyiHu123/efc-model-refactor/blob/832920312e1fb3ef3f76f123ac1c4eabaeb4084b/README.md).
 
 ## 8. Released calibration observations and supporting copies
+
+**December 21, 2026 payload inspection:** [Calibration observation releases](calibration_releases/README.md) included in this record. Complete release_0001, release_0002 and release_0003 trees, including uncertainty/operator arrays and companion metadata; byte comparisons and original manifests passed. Existing scientific definitions and historical provenance qualifications are preserved.
 
 Keep the existing agreement to retain complete identified calibration observation releases:
 

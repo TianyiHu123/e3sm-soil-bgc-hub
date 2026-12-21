@@ -1,0 +1,30 @@
+{
+  "gpp_annual_eligible_days_2018_to_2024": [
+    69,
+    4,
+    36,
+    36,
+    27,
+    18,
+    62
+  ],
+  "gpp_dt_interpolated_hours_after_history": 729,
+  "gpp_dt_interpolated_hours_gregorian": 736,
+  "gpp_dt_interpolated_hours_noleap": 736,
+  "gpp_dt_only_error_model": "fixed heuristic, not empirically calibrated partitioning error",
+  "gpp_eligible_days": 252,
+  "gpp_first_eligible_date": "2018-03-07",
+  "gpp_last_eligible_date": "2024-12-04",
+  "gpp_native_accepted_dt_half_hours": 34221,
+  "gpp_native_accepted_nt_half_hours": 0,
+  "gpp_negative_raw_hours": 0,
+  "gpp_nt_interpolated_hours_noleap": 0,
+  "gpp_observation_policy": "dt_only_relative_10_percent_floor_0p05_v1",
+  "gpp_qc_policy": "q0_n02_g02",
+  "schema": "mcmc-observation-qc-v2",
+  "site": "SOAP",
+  "sr_eligible_days": 1068,
+  "sr_fallback_error_hours": 0,
+  "sr_interpolated_hours": 0,
+  "sr_supplied_error_hours": 26191
+}

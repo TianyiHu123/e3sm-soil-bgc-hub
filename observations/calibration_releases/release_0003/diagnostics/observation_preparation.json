@@ -1,0 +1,128 @@
+{
+  "copied_payload_sha256": {
+    "ABBY": {
+      "flux_daily.nc": "266dc3605591ce9db310ca60b058d6e36e098f012cbfe3a106b3beca783333d4",
+      "flux_hourly.nc": "59ffc9f40ed5dfa1c34f1b69b81b8e0b7356ec27c01f203ce5d70441ba928136",
+      "qc_report.json": "b90e9d4d00760e86a989e27a55bf514e5207cfdce6ad7bef961f106cdefc980e",
+      "soil_cn.json": "612ed681c05061f4fcadf5ad8ecec9d1a705cef9f5c14a5a340f710263ef2573"
+    },
+    "JERC": {
+      "flux_daily.nc": "9bfd307a41841cbf86307f1196b3a588c12e821285320455495a31125483af5f",
+      "flux_hourly.nc": "33b6e951b06d5dafdccee8ae07b273ac199e0350c8008346e1f08d0741b2f9c7",
+      "qc_report.json": "0f3b171acdfc6a3879e3e30f4e0ba1dd7b43eeeaa621157bf4ddfba4d81e59de",
+      "soil_cn.json": "f23e3aa28661ed7bdf3d8927221dd48a40b4c7e0b9967cdcc5a3b7024ba5b689"
+    }
+  },
+  "copy_release": "release_0002",
+  "rebuilt": {
+    "OSBS": {
+      "gpp_annual_eligible_days_2018_to_2024": [
+        0,
+        27,
+        122,
+        66,
+        66,
+        57,
+        76
+      ],
+      "gpp_dt_interpolated_hours_after_history": 1067,
+      "gpp_dt_interpolated_hours_gregorian": 1067,
+      "gpp_dt_interpolated_hours_noleap": 1067,
+      "gpp_dt_only_error_model": null,
+      "gpp_eligible_days": 414,
+      "gpp_first_eligible_date": "2019-09-16",
+      "gpp_last_eligible_date": "2024-12-21",
+      "gpp_native_accepted_dt_half_hours": 29176,
+      "gpp_native_accepted_nt_half_hours": 28563,
+      "gpp_negative_raw_hours": 4975,
+      "gpp_nt_interpolated_hours_noleap": 1067,
+      "gpp_observation_policy": "paired_dt_nt_halfdiff_v1",
+      "gpp_qc_policy": "q0_n02_g02",
+      "schema": "mcmc-observation-qc-v2",
+      "site": "OSBS",
+      "sr_eligible_days": 952,
+      "sr_fallback_error_hours": 0,
+      "sr_interpolated_hours": 0,
+      "sr_supplied_error_hours": 26051
+    },
+    "SOAP": {
+      "gpp_annual_eligible_days_2018_to_2024": [
+        69,
+        4,
+        36,
+        36,
+        27,
+        18,
+        62
+      ],
+      "gpp_dt_interpolated_hours_after_history": 729,
+      "gpp_dt_interpolated_hours_gregorian": 736,
+      "gpp_dt_interpolated_hours_noleap": 736,
+      "gpp_dt_only_error_model": "fixed heuristic, not empirically calibrated partitioning error",
+      "gpp_eligible_days": 252,
+      "gpp_first_eligible_date": "2018-03-07",
+      "gpp_last_eligible_date": "2024-12-04",
+      "gpp_native_accepted_dt_half_hours": 34221,
+      "gpp_native_accepted_nt_half_hours": 0,
+      "gpp_negative_raw_hours": 0,
+      "gpp_nt_interpolated_hours_noleap": 0,
+      "gpp_observation_policy": "dt_only_relative_10_percent_floor_0p05_v1",
+      "gpp_qc_policy": "q0_n02_g02",
+      "schema": "mcmc-observation-qc-v2",
+      "site": "SOAP",
+      "sr_eligible_days": 1068,
+      "sr_fallback_error_hours": 0,
+      "sr_interpolated_hours": 0,
+      "sr_supplied_error_hours": 26191
+    }
+  },
+  "result": "pass",
+  "schema": "mcmc-iter014-observation-preparation-v1",
+  "soap_policy": "DT-only GPP; sigma=max(0.10*abs(GPP_raw),0.05) gC/m2/day; NT and half-difference unavailable",
+  "source_inventory": {
+    "ABBY": {
+      "native_monthly_count": 84,
+      "native_monthly_inventory_sha256": "befafd75a254692ba812b6985bb961a64a3c2680ec19a58feaa69c7a0716ff03",
+      "sources": {
+        "annual": "ccb5b85478319a1d9e390d5926ed02237a95b9ce730031e680a26f9b1f436606",
+        "gpp": "abf1d62a02791c36258330206da4c142527ba1ea5a8b1922122ac3e2cb155503",
+        "ppe2_preprocess": "292ed5b4d4d0a9b82f38290b188b98c312b1b23c1a5caffbaaad12bb12312b33",
+        "soil": "cf74b4002fe3902612571837e660c4e73bfe2ce8ff9fb4171b3f55862849a69b",
+        "sr": "e5f7b6795616e3dbb2f24ef351d84f79da29847e82729db09d8756b3d9a1fdb2"
+      }
+    },
+    "JERC": {
+      "native_monthly_count": 84,
+      "native_monthly_inventory_sha256": "8185ff65f30c834fa3f85cafbc43e06c7b59d17da842aaba473e9e76cb446724",
+      "sources": {
+        "annual": "4417b47267a309ed97abedd4723a66cc69b3fef964c74d83b814f5157a723461",
+        "gpp": "ac4df46f8b0bb6bc0dd4eba66c8dc1e19a5775e4424cd82965635471ee70ace2",
+        "ppe2_preprocess": "e8757feba7671fb32aafb3ae26f5b007651710fb9abb440ec0b8c77047c04a8f",
+        "soil": "065246b5756cf1c5f7dd4afaaffdab1fd349a2b027d49371bd27bfbe1a7368e5",
+        "sr": "a5507878801b83c14a1583a4b9f69a039bee748d8a2da2c50073e5fb94ab2c1f"
+      }
+    },
+    "OSBS": {
+      "native_monthly_count": 84,
+      "native_monthly_inventory_sha256": "0366a6066f17be1bb9bcd6e7afc5213f03a44d2fcc3e1092aa75748df9dc62b0",
+      "sources": {
+        "annual": "e62bedf91bb8d4b85173de0c779f39961a6a828a92a70951bc527ee60c1e7cc2",
+        "gpp": "3460cd4b059dcf83145d8b3a5d1c42a038a5fc05e0318e23ad1afa0fb5f4d90a",
+        "ppe2_preprocess": "f02c7e69671f8ab83924282d7b5d6f54b69005f64ba43dc0ec323259bf4d73fd",
+        "soil": "4e906da45cb7aa158b9b29d67862cfa5b2fdf4bb0487f60cd6cee4281a6fd6c1",
+        "sr": "a3480cd7e0cf7f1bd364e6819841dbd7dfddb9869b0cacdac70ef4ebf557d84d"
+      }
+    },
+    "SOAP": {
+      "native_monthly_count": 84,
+      "native_monthly_inventory_sha256": "9c2eebb870e0019b0543a2d44319836114b2bf126851bb2557b9e3a2f4353972",
+      "sources": {
+        "annual": "d4e0351f6da2e3f8250ca32df64f590dfd54eb0352539c1dda0d373c57bd4a7c",
+        "gpp": "dc51d10b00c88b5e8a52d4384ce7e7bc7eac3b5cae2a72ddc419b728308cb2a8",
+        "ppe2_preprocess": "8f03d9d09b3c92823f6a72c36355328c2d063562c0cf1dccc496d274fb580eef",
+        "soil": "9928bb0da616e3a69d5e567c9c404ebe98df8f60140d59484e7b19ab71b08e0a",
+        "sr": "a1bce69b9bbddada24118051a70035af373cfbd27ad0569b9f7fcb593e8492ed"
+      }
+    }
+  }
+}

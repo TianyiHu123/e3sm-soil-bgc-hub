@@ -1,0 +1,30 @@
+{
+  "gpp_annual_eligible_days_2018_to_2024": [
+    0,
+    27,
+    122,
+    66,
+    66,
+    57,
+    76
+  ],
+  "gpp_dt_interpolated_hours_after_history": 1067,
+  "gpp_dt_interpolated_hours_gregorian": 1067,
+  "gpp_dt_interpolated_hours_noleap": 1067,
+  "gpp_dt_only_error_model": null,
+  "gpp_eligible_days": 414,
+  "gpp_first_eligible_date": "2019-09-16",
+  "gpp_last_eligible_date": "2024-12-21",
+  "gpp_native_accepted_dt_half_hours": 29176,
+  "gpp_native_accepted_nt_half_hours": 28563,
+  "gpp_negative_raw_hours": 4975,
+  "gpp_nt_interpolated_hours_noleap": 1067,
+  "gpp_observation_policy": "paired_dt_nt_halfdiff_v1",
+  "gpp_qc_policy": "q0_n02_g02",
+  "schema": "mcmc-observation-qc-v2",
+  "site": "OSBS",
+  "sr_eligible_days": 952,
+  "sr_fallback_error_hours": 0,
+  "sr_interpolated_hours": 0,
+  "sr_supplied_error_hours": 26051
+}

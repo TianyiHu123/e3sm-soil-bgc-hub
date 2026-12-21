@@ -1,0 +1,25 @@
+{
+  "daily_counts": {
+    "ABBY_GPP": 333,
+    "ABBY_SR": 1083,
+    "JERC_GPP": 463,
+    "JERC_SR": 2046
+  },
+  "required_diagnostics": [
+    "flux_coverage_alignment.png",
+    "gpp_zero_gate_impact.png",
+    "uncertainty_components.png",
+    "release_comparison_shared_dates.png",
+    "release_comparison_attribution.png",
+    "release_comparison_membership.png",
+    "release_comparison_uncertainty.png",
+    "release_comparison_seasonal.png",
+    "release_comparison_shared_dates.csv",
+    "release_comparison_attribution.csv",
+    "release_comparison_membership.csv",
+    "release_comparison_seasonal.csv"
+  ],
+  "result": "pass",
+  "schema": "mcmc-iter007-staged-validation-v1",
+  "validated_at_utc": "2026-11-28T08:41:24.193580+00:00"
+}

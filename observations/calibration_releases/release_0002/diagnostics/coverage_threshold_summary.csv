@@ -1,0 +1,5 @@
+site,variable,threshold,eligible_days_after_history
+ABBY,GPP,24,333
+ABBY,SR,24,1083
+JERC,GPP,24,463
+JERC,SR,24,2046

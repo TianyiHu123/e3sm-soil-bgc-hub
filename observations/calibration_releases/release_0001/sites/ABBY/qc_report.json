@@ -1,0 +1,17 @@
+{
+  "gpp_calendar_excluded_hours": 48,
+  "gpp_eligible_days": 514,
+  "gpp_gate_changed_hours": 4043,
+  "gpp_history_eligible_hours": 15437,
+  "gpp_negative_raw_hours": 4043,
+  "gpp_source_hours": 15771,
+  "gpp_threshold": 18,
+  "jerc_sr_fallback_only": false,
+  "schema": "mcmc-observation-qc-v1",
+  "site": "ABBY",
+  "sr_calendar_excluded_hours": 24,
+  "sr_eligible_days": 1095,
+  "sr_history_eligible_hours": 26264,
+  "sr_source_hours": 26264,
+  "sr_threshold": 22
+}

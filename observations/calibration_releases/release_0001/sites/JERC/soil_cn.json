@@ -1,0 +1,17 @@
+{
+  "CN_ratio": 12.194556016167018,
+  "TOTSOMC_gC_m2": 4944.396067239253,
+  "TOTSOMN_gN_m2": 405.4592935309974,
+  "definition": "processed NEON soil horizon stocks integrated to effective depth; no Iter002 rederivation",
+  "effective_depth_m": 2.0,
+  "processing_script": {
+    "path": "/home/u32/tianyihu/CTSM5.3.021/neon_surffiles/calc_neon_soilCN.py",
+    "sha256": "9cd8166c8573adda5800a7ff30aac7a1295cf171a795817948f42928b70a05e0"
+  },
+  "schema": "mcmc-soil-cn-observation-v1",
+  "site": "JERC",
+  "source": {
+    "path": "/home/u32/tianyihu/CTSM5.3.021/neon_surffiles/NEON_soilC_N_CN.csv",
+    "sha256": "1869761ef73ac9b7c7789d29c516523cfd0895d6c0c53031e6bf4a147ac22afa"
+  }
+}

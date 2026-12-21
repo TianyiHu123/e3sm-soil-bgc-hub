@@ -1,0 +1,18 @@
+{
+  "gpp_calendar_excluded_hours": 48,
+  "gpp_dt_interpolated_hours": 851,
+  "gpp_eligible_days": 333,
+  "gpp_max_physical_gap_hours": 2,
+  "gpp_nt_interpolated_hours": 851,
+  "gpp_pre_fill_eligible_days": 335,
+  "gpp_pre_fill_threshold_per_method": 20,
+  "gpp_qc_policy": "q0_n02_g02",
+  "gpp_threshold": 24,
+  "jerc_sr_fallback_only": false,
+  "schema": "mcmc-observation-qc-v1",
+  "site": "ABBY",
+  "sr_calendar_excluded_hours": 24,
+  "sr_eligible_days": 1083,
+  "sr_interpolated_hours": 0,
+  "sr_threshold": 24
+}

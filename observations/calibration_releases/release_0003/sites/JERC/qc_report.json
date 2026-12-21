@@ -1,0 +1,18 @@
+{
+  "gpp_calendar_excluded_hours": 48,
+  "gpp_dt_interpolated_hours": 1107,
+  "gpp_eligible_days": 463,
+  "gpp_max_physical_gap_hours": 2,
+  "gpp_nt_interpolated_hours": 1107,
+  "gpp_pre_fill_eligible_days": 471,
+  "gpp_pre_fill_threshold_per_method": 20,
+  "gpp_qc_policy": "q0_n02_g02",
+  "gpp_threshold": 24,
+  "jerc_sr_fallback_only": true,
+  "schema": "mcmc-observation-qc-v1",
+  "site": "JERC",
+  "sr_calendar_excluded_hours": 24,
+  "sr_eligible_days": 2046,
+  "sr_interpolated_hours": 0,
+  "sr_threshold": 24
+}

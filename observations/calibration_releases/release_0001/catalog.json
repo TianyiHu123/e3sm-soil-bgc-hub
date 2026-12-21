@@ -1,0 +1,8 @@
+{
+  "current_release": "release_0001",
+  "decision": "observation_release_0001_published",
+  "published_at_utc": "2026-11-24T11:18:58.203954+00:00",
+  "release_manifest_sha256": "460c01d957b8e159007b08f6b0c33f43d120d77611a4eaaae7444752f5490fe2",
+  "release_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/observation_products/release_0001",
+  "schema": "mcmc-observation-release-catalog-v1"
+}

@@ -1,0 +1,174 @@
+{
+  "catalog_last": true,
+  "config_sha256": "6ad8ad36f876d47e2cadd759c48c2380a751a38b6bdbbd605541b94d9a6b763e",
+  "files": [
+    {
+      "path": "diagnostics/coverage_threshold_summary.csv",
+      "sha256": "026568c35b2175a0479cf0861b859e6b35b796efcedd483e22324a0168782d19",
+      "size_bytes": 116
+    },
+    {
+      "path": "diagnostics/flux_coverage_alignment.png",
+      "sha256": "cdbbf8017a09ab9006f544a270427312b3a7733120bf928b9768eb938b6ed407",
+      "size_bytes": 170641
+    },
+    {
+      "path": "diagnostics/gpp_zero_gate_impact.csv",
+      "sha256": "018199696407191a8cd49f5b98c4f3109ddb9bb8618481f73c0d347b22ae09ed",
+      "size_bytes": 66758
+    },
+    {
+      "path": "diagnostics/gpp_zero_gate_impact.png",
+      "sha256": "4c395d2f5fba0257b54f2e5b84dd950c18ed5a72c5f3751133d33026064b8591",
+      "size_bytes": 133799
+    },
+    {
+      "path": "diagnostics/observation_coverage.csv",
+      "sha256": "64cc08c346603bdebc07f5c38087a1ea47c47c8e61c5940ee21f2fdc6bdc34c7",
+      "size_bytes": 169
+    },
+    {
+      "path": "diagnostics/release_comparison_attribution.csv",
+      "sha256": "cdce97da019c50689b2517f2d1202e6793a159db59e9a27ff6ced788334c6e2c",
+      "size_bytes": 351850
+    },
+    {
+      "path": "diagnostics/release_comparison_attribution.png",
+      "sha256": "5c4ba743ca57e160bde6846e88713056114859b0a75d8daf4c8ea3ef1274738f",
+      "size_bytes": 141756
+    },
+    {
+      "path": "diagnostics/release_comparison_membership.csv",
+      "sha256": "9110ecff1862a53712c8eacf69da7a178d0b089b725c504020812614fd48e78c",
+      "size_bytes": 427403
+    },
+    {
+      "path": "diagnostics/release_comparison_membership.png",
+      "sha256": "84c6c237db9efe9bfb65b06e8284ff8d77ff9e9f67d5a4506a9fbfc17c9525a0",
+      "size_bytes": 82343
+    },
+    {
+      "path": "diagnostics/release_comparison_seasonal.csv",
+      "sha256": "7c861acd3f21ce6692cb0f815cf672d9b0459f72d6745bf8cdd58a68bbe8b7fc",
+      "size_bytes": 2020
+    },
+    {
+      "path": "diagnostics/release_comparison_seasonal.png",
+      "sha256": "cd3d92a3c30543c544e9b10589f4d576a693a2591522e23cbda9da4e0f001e00",
+      "size_bytes": 90503
+    },
+    {
+      "path": "diagnostics/release_comparison_shared_dates.csv",
+      "sha256": "52f946b46053259c870fc12123f40a52a67eb37dd48df3d855447755c6cf1eb5",
+      "size_bytes": 560824
+    },
+    {
+      "path": "diagnostics/release_comparison_shared_dates.png",
+      "sha256": "c0443fc64fe07c5190287b68662c8d854006a130321163d7f1b3527782ed0c1a",
+      "size_bytes": 145698
+    },
+    {
+      "path": "diagnostics/release_comparison_uncertainty.png",
+      "sha256": "1f1d5f63858781c9b1bcf2febd03865e759db48182babbf8902c9e5d0ffcb348",
+      "size_bytes": 102730
+    },
+    {
+      "path": "diagnostics/uncertainty_audit.json",
+      "sha256": "e4210a1797cdf09cc6e7de72bcf4c8ad9b1e9c1ed1f884ed03bd1c8a11deaf5b",
+      "size_bytes": 3562
+    },
+    {
+      "path": "diagnostics/uncertainty_components.png",
+      "sha256": "c51067ec9c6cfd23fd55e693b06e750a7070e771695a84543f6c77cb6a3566e1",
+      "size_bytes": 161070
+    },
+    {
+      "path": "sites/ABBY/flux_daily.nc",
+      "sha256": "266dc3605591ce9db310ca60b058d6e36e098f012cbfe3a106b3beca783333d4",
+      "size_bytes": 119996
+    },
+    {
+      "path": "sites/ABBY/flux_hourly.nc",
+      "sha256": "59ffc9f40ed5dfa1c34f1b69b81b8e0b7356ec27c01f203ce5d70441ba928136",
+      "size_bytes": 2068305
+    },
+    {
+      "path": "sites/ABBY/qc_report.json",
+      "sha256": "b90e9d4d00760e86a989e27a55bf514e5207cfdce6ad7bef961f106cdefc980e",
+      "size_bytes": 517
+    },
+    {
+      "path": "sites/ABBY/soil_cn.json",
+      "sha256": "612ed681c05061f4fcadf5ad8ecec9d1a705cef9f5c14a5a340f710263ef2573",
+      "size_bytes": 684
+    },
+    {
+      "path": "sites/ABBY/uncertainty.nc",
+      "sha256": "3bd7f046fac6ae71f4fb2681f7d8c0390ca393be5084ba70ffd83ac2fd276868",
+      "size_bytes": 48871
+    },
+    {
+      "path": "sites/JERC/flux_daily.nc",
+      "sha256": "9bfd307a41841cbf86307f1196b3a588c12e821285320455495a31125483af5f",
+      "size_bytes": 147608
+    },
+    {
+      "path": "sites/JERC/flux_hourly.nc",
+      "sha256": "33b6e951b06d5dafdccee8ae07b273ac199e0350c8008346e1f08d0741b2f9c7",
+      "size_bytes": 2761667
+    },
+    {
+      "path": "sites/JERC/qc_report.json",
+      "sha256": "0f3b171acdfc6a3879e3e30f4e0ba1dd7b43eeeaa621157bf4ddfba4d81e59de",
+      "size_bytes": 518
+    },
+    {
+      "path": "sites/JERC/soil_cn.json",
+      "sha256": "f23e3aa28661ed7bdf3d8927221dd48a40b4c7e0b9967cdcc5a3b7024ba5b689",
+      "size_bytes": 684
+    },
+    {
+      "path": "sites/JERC/uncertainty.nc",
+      "sha256": "91698b4e1cfc8a78afefdd264a4bbb05e5e15d5973b3e3a4d7b82400a0f8a18b",
+      "size_bytes": 48868
+    },
+    {
+      "path": "validation_report.json",
+      "sha256": "d07c1fafaa366710940d4caf851f1ff07ca93f34ede06fad4d6010432ea69004",
+      "size_bytes": 743
+    }
+  ],
+  "iter015_fixed_test_access": false,
+  "plan_sha256": "5ee74c5208f489c540f21a8c13ce0fbe0ed84ea1d6c9043d6eece2293a0860c0",
+  "release": "release_0002",
+  "repository_commit": "19bf509d6cb23c53c8cc58fb25682c89f3825597",
+  "result": "validated",
+  "schema": "mcmc-observation-release-manifest-v1",
+  "sites": [
+    "ABBY",
+    "JERC"
+  ],
+  "source_identities": {
+    "ABBY_annual": "ccb5b85478319a1d9e390d5926ed02237a95b9ce730031e680a26f9b1f436606",
+    "ABBY_depth": "822611984a2f2a3bfdfc6c8b9f9b421a6bed809d938351faf122ed954dbab358",
+    "ABBY_gpp_processed_reference": "abf1d62a02791c36258330206da4c142527ba1ea5a8b1922122ac3e2cb155503",
+    "ABBY_raw_soil": "cf74b4002fe3902612571837e660c4e73bfe2ce8ff9fb4171b3f55862849a69b",
+    "ABBY_sr": "e5f7b6795616e3dbb2f24ef351d84f79da29847e82729db09d8756b3d9a1fdb2",
+    "JERC_annual": "4417b47267a309ed97abedd4723a66cc69b3fef964c74d83b814f5157a723461",
+    "JERC_depth": "c6fa8500db6bf21387dfc5d875c997e70112db2fe5ddadd09c3760a679f9df61",
+    "JERC_gpp_processed_reference": "ac4df46f8b0bb6bc0dd4eba66c8dc1e19a5775e4424cd82965635471ee70ace2",
+    "JERC_raw_soil": "065246b5756cf1c5f7dd4afaaffdab1fd349a2b027d49371bd27bfbe1a7368e5",
+    "JERC_sr": "a5507878801b83c14a1583a4b9f69a039bee748d8a2da2c50073e5fb94ab2c1f",
+    "forcing_snapshot": "39b05495a57bfc9f323df67b47c0110dadfbf508b3159cde7ce1a6c59dfd187a",
+    "gpp_script": "2317243faca7c6677b46f4741d8c960836c92079aaff41af5f2722fc46e0d5ba",
+    "inherited_observation_reference_manifest": "460c01d957b8e159007b08f6b0c33f43d120d77611a4eaaae7444752f5490fe2",
+    "native_gpp_168_file_manifest": "3750ed403954ca38ba61da217939eed02405eda9bd5861e7539bb525927ca118",
+    "release_catalog": "89a636b98b3866d6721e663c5b7ee3a9a7698248c8355dde0d9d4fe1fd4285da",
+    "release_manifest": "4bdc91e2eed6ad8b8228bbc814767fe739a649599c197fade4bf9256ceab543a",
+    "soil_csv": "1869761ef73ac9b7c7789d29c516523cfd0895d6c0c53031e6bf4a147ac22afa",
+    "soil_script": "9cd8166c8573adda5800a7ff30aac7a1295cf171a795817948f42928b70a05e0",
+    "uncertainty_handoff": "c9282bbad9abc2d6519329018ca9be026171f071e6e689a44fb2af102784f436",
+    "uncertainty_manifest": "293277a89bfa55bed100bf2e00476d26c39614e22dfb1a81eb3953c823df77e9",
+    "uncertainty_validation": "fed360f89b181dfb70166cdf05b18b91deb167737d022a9f6369cc0641dee2b6"
+  }
+}

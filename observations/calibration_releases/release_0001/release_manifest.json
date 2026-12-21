@@ -1,0 +1,127 @@
+{
+  "catalog_last": true,
+  "config_sha256": "44b7950cd8fab968ed0b03b18eca7c3cd99db30ac139ca14295027cf3876cbc3",
+  "files": [
+    {
+      "path": "diagnostics/coverage_threshold_summary.csv",
+      "sha256": "259b6fce543e2027f10799d8486d6705a694301a5f1f6c2a9e702d36ce62b4c5",
+      "size_bytes": 306
+    },
+    {
+      "path": "diagnostics/flux_coverage_alignment.png",
+      "sha256": "9b41b73c974403e8a81b85e61a65ea698e35f2463fb765b0cd011316f5815d9a",
+      "size_bytes": 376711
+    },
+    {
+      "path": "diagnostics/gpp_zero_gate_impact.csv",
+      "sha256": "2c5bb749d1257b20a3cfa4037277560649897d1693070e0b0a0beed7ab1f9764",
+      "size_bytes": 105787
+    },
+    {
+      "path": "diagnostics/gpp_zero_gate_impact.png",
+      "sha256": "d07dc4af8b71e904741fdd351e3d19050997c606b90e8b33e35b0f3fc60eaa4b",
+      "size_bytes": 305364
+    },
+    {
+      "path": "diagnostics/observation_coverage.csv",
+      "sha256": "c788d1b478176d5bdd8d9f5c3627613fc0766e906e348ad560d6cc0dd51b4524",
+      "size_bytes": 148975
+    },
+    {
+      "path": "diagnostics/uncertainty_audit.json",
+      "sha256": "1e3d8717b1333dddfe514169a0dba6f4c4db2d3d83ee62abd7981798963265bd",
+      "size_bytes": 3400
+    },
+    {
+      "path": "diagnostics/uncertainty_components.png",
+      "sha256": "c90bd55b0c8a4a0e39c75dc00ee9fac0d19e435a85c47bebd6256922f5261828",
+      "size_bytes": 184781
+    },
+    {
+      "path": "sites/ABBY/flux_daily.nc",
+      "sha256": "37d4148492778c3cb15a7183c6c306521b24a1489fb3cc5e7ca8fb2e83cea39c",
+      "size_bytes": 114951
+    },
+    {
+      "path": "sites/ABBY/flux_hourly.nc",
+      "sha256": "df48a73e22d8269b024d651329e096b58a8cf8e27cf42d2668d2224b94b5a2b1",
+      "size_bytes": 1934453
+    },
+    {
+      "path": "sites/ABBY/qc_report.json",
+      "sha256": "65599f38a9801b4e93697ceff7b9182f23ad013ee36d064eef3d0560922f353c",
+      "size_bytes": 469
+    },
+    {
+      "path": "sites/ABBY/soil_cn.json",
+      "sha256": "612ed681c05061f4fcadf5ad8ecec9d1a705cef9f5c14a5a340f710263ef2573",
+      "size_bytes": 684
+    },
+    {
+      "path": "sites/ABBY/uncertainty.nc",
+      "sha256": "349ecff26d97f8a998592d131b7ccd4dd3d269c3d13f92907b5a70afcd6c6a31",
+      "size_bytes": 48837
+    },
+    {
+      "path": "sites/JERC/flux_daily.nc",
+      "sha256": "d670cfe114153a9acbbd8c5cafc309305fd359faba1b93a436bd15a687516cea",
+      "size_bytes": 144239
+    },
+    {
+      "path": "sites/JERC/flux_hourly.nc",
+      "sha256": "7cd229859e0bc4cdf16596d9e0836fa056a2da2532afcbf0068876437c69861a",
+      "size_bytes": 2643997
+    },
+    {
+      "path": "sites/JERC/qc_report.json",
+      "sha256": "7c5869c28ae37a4488f014e7ddea3129642a28acc1b1540677375772318de0f6",
+      "size_bytes": 468
+    },
+    {
+      "path": "sites/JERC/soil_cn.json",
+      "sha256": "f23e3aa28661ed7bdf3d8927221dd48a40b4c7e0b9967cdcc5a3b7024ba5b689",
+      "size_bytes": 684
+    },
+    {
+      "path": "sites/JERC/uncertainty.nc",
+      "sha256": "21a88e28cf1fa018f5b0cd47f763e0902c5dd030d876058cc1b57fc79777e560",
+      "size_bytes": 48834
+    },
+    {
+      "path": "validation_report.json",
+      "sha256": "19effdb0f67daa26c8a1e2f429e2aedd2263eac11b6d5887d1c44c4716f88fef",
+      "size_bytes": 159
+    }
+  ],
+  "iter015_fixed_test_access": false,
+  "plan_sha256": "b302ee65fe8938abd6a5e1bf4d0931c43a298b336acc4c4e1afd120fa2f175ab",
+  "release": "release_0001",
+  "repository_commit": "f649e43cfa3c08a0cd02e02a92adf66d59fe2ded",
+  "result": "validated",
+  "schema": "mcmc-observation-release-manifest-v1",
+  "sites": [
+    "ABBY",
+    "JERC"
+  ],
+  "source_identities": {
+    "ABBY_annual": "ccb5b85478319a1d9e390d5926ed02237a95b9ce730031e680a26f9b1f436606",
+    "ABBY_depth": "822611984a2f2a3bfdfc6c8b9f9b421a6bed809d938351faf122ed954dbab358",
+    "ABBY_gpp": "abf1d62a02791c36258330206da4c142527ba1ea5a8b1922122ac3e2cb155503",
+    "ABBY_raw_soil": "cf74b4002fe3902612571837e660c4e73bfe2ce8ff9fb4171b3f55862849a69b",
+    "ABBY_sr": "e5f7b6795616e3dbb2f24ef351d84f79da29847e82729db09d8756b3d9a1fdb2",
+    "JERC_annual": "4417b47267a309ed97abedd4723a66cc69b3fef964c74d83b814f5157a723461",
+    "JERC_depth": "c6fa8500db6bf21387dfc5d875c997e70112db2fe5ddadd09c3760a679f9df61",
+    "JERC_gpp": "ac4df46f8b0bb6bc0dd4eba66c8dc1e19a5775e4424cd82965635471ee70ace2",
+    "JERC_raw_soil": "065246b5756cf1c5f7dd4afaaffdab1fd349a2b027d49371bd27bfbe1a7368e5",
+    "JERC_sr": "a5507878801b83c14a1583a4b9f69a039bee748d8a2da2c50073e5fb94ab2c1f",
+    "forcing_snapshot": "39b05495a57bfc9f323df67b47c0110dadfbf508b3159cde7ce1a6c59dfd187a",
+    "gpp_script": "2317243faca7c6677b46f4741d8c960836c92079aaff41af5f2722fc46e0d5ba",
+    "release_catalog": "89a636b98b3866d6721e663c5b7ee3a9a7698248c8355dde0d9d4fe1fd4285da",
+    "release_manifest": "4bdc91e2eed6ad8b8228bbc814767fe739a649599c197fade4bf9256ceab543a",
+    "soil_csv": "1869761ef73ac9b7c7789d29c516523cfd0895d6c0c53031e6bf4a147ac22afa",
+    "soil_script": "9cd8166c8573adda5800a7ff30aac7a1295cf171a795817948f42928b70a05e0",
+    "uncertainty_handoff": "c9282bbad9abc2d6519329018ca9be026171f071e6e689a44fb2af102784f436",
+    "uncertainty_manifest": "293277a89bfa55bed100bf2e00476d26c39614e22dfb1a81eb3953c823df77e9",
+    "uncertainty_validation": "fed360f89b181dfb70166cdf05b18b91deb167737d022a9f6369cc0641dee2b6"
+  }
+}
