@@ -2,7 +2,7 @@
 
 This area holds reusable observation products, their concise source/method descriptions, and complete identified calibration observation releases. Start with [OBSERVATION_INVENTORY.md](OBSERVATION_INVENTORY.md) for the known storage locations and derivation notes.
 
-**Availability:** the inventory and the [soil C/N table and description](soil_cn/README.md) are present in this local contribution. Other families remain documented holdings pending payload preparation; their locations have not been newly audited.
+**Availability:** the inventory and the [soil C/N table and description](soil_cn/README.md) are published in the hub. Other families remain documented holdings pending payload preparation; their locations have not been newly audited.
 
 ## Retained product families
 

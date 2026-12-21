@@ -1,10 +1,10 @@
 # Observation data inventory
 
-**Updated: December 20, 2026. Status: observation scope and model-input ownership accepted; ready for incremental hub preparation.**
+**Scope and model-input ownership accepted: December 20, 2026. Publication status updated: December 21, 2026.** Soil C/N is published; the remaining agreed products are being prepared incrementally.
 
 **Intended hub location:** `observations/OBSERVATION_INVENTORY.md`.
 
-This is a compact guide to the observation products we can locate and use. It records the files to retain, where they are stored and how they were derived. Tianyi has confirmed the source/storage information below. The supplied source catalog and linked code were inspected; HPC directories and data payloads were not accessed or copied into the hub during that December 20 inventory. On December 21, 2026, the Puma soil C/N table, script and nine relevant source tables were inspected and the unchanged stock CSV was included in this local contribution; other families retain the earlier evidence dates and limitations.
+This is a compact guide to the observation products we can locate and use. It records the files to retain, where they are stored and how they were derived. Tianyi has confirmed the source/storage information below. The supplied source catalog and linked code were inspected; HPC directories and data payloads were not accessed or copied into the hub during that December 20 inventory. On December 21, 2026, the Puma soil C/N table, script and nine relevant source tables were inspected and the unchanged stock CSV and description were published in the hub; other families retain the earlier evidence dates and limitations.
 
 ## 1. Observation products in scope
 
@@ -116,7 +116,7 @@ The [retained soil C/N table and method description](soil_cn/README.md) were pre
 | **Site source files** | `<SITE>_surfaceData.csv` under the corresponding soil root |
 | **Integrated-stock product on Puma** | `NEON_soilC_N_CN.csv`, containing site ID, C stock, N stock, C:N and effective depth |
 | **Recorded processing script on Puma** | `calc_neon_soilCN.py` in the same directory; inspected and untracked in ESCOMP/CTSM, branch `ctsm5.4.002_test`, HEAD `a00a45929ba7b703d228bbb0aae05042ab57d3eb`; historical generating revision unknown |
-| **Hub availability** | [CSV](soil_cn/NEON_soilC_N_CN.csv) and [description](soil_cn/README.md) included locally from the exact Puma root above. Upstream tables and code remain on HPC; source vintage and Perlmutter equivalence unverified. See the description for units, repeated TEAK horizons and method limitations. |
+| **Hub availability** | [CSV](soil_cn/NEON_soilC_N_CN.csv) and [description](soil_cn/README.md) published in the hub from the exact Puma root above. Upstream tables and code remain on HPC; source vintage and Perlmutter equivalence unverified. See the description for units, repeated TEAK horizons and method limitations. |
 
 These soil-source CSVs belong with observations because they supply observed soil properties/stock constraints. A generated model surface NetCDF is a model input and is covered by the accepted experiment-record boundary below. Reuse the soil source record across both uses.
 
@@ -165,4 +165,4 @@ An experiment's input description needs only the source/version, actual forcing 
 
 For each retained observation family, copy the agreed useful final files and provide one short README stating purpose, sites/time coverage, actual variables/units, source locations, derivation and material provenance limitations. Existing calibration releases keep their own descriptions. No additional report or per-intermediate registry is needed.
 
-The observation source inventory and forcing/surface ownership are accepted. Observation products belong in the observations area; atmospheric forcing and generated surface inputs are documented with model experiments, with shared-source cross-references. Hub preparation can proceed incrementally. Exact payload preparation and any readily recoverable metadata can be completed incrementally through the agreed contribution process; the December 20 inventory itself transferred no payload. The December 21 soil contribution now includes the unchanged stock CSV and description locally, awaiting Tianyi’s push; all other families remain pending.
+The observation source inventory and forcing/surface ownership are accepted. Observation products belong in the observations area; atmospheric forcing and generated surface inputs are documented with model experiments, with shared-source cross-references. Hub preparation can proceed incrementally. Exact payload preparation and any readily recoverable metadata can be completed incrementally through the agreed contribution process; the December 20 inventory itself transferred no payload. The unchanged stock CSV and description were published in the December 21 soil contribution; all other families remain pending.
