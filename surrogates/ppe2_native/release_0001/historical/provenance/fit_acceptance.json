@@ -1,0 +1,29 @@
+{
+  "additional_fitting": false,
+  "artifact_manifest_sha256": "67392f6f3d5b7066ab06c5501ad77555b4727fa180be5f55af9eb7bbb7bf50cc",
+  "elapsed_seconds": 36207.99159053061,
+  "fit_report_sha256": "bddb2b050e707108a3a2fd4e1d792457a0e6db817ee708645b3d4219a9cc0e86",
+  "fixed_test_access": false,
+  "replay": {
+    "direct_chunk_tolerance": {
+      "atol": 1e-06,
+      "rtol": 1e-06
+    },
+    "fixture_only": false,
+    "gate_exact": true,
+    "members": [
+      "g00314",
+      "g00791"
+    ],
+    "result": "pass",
+    "sites": [
+      "ABBY",
+      "JERC",
+      "OSBS",
+      "SOAP"
+    ],
+    "witness_sha256": "79295264234a1c94b327d9a254dcbc35464033fac0756d357497aa06ccb73be8"
+  },
+  "result": "pass",
+  "schema": "three-stage-iter024-fit-acceptance-v1"
+}

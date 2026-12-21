@@ -1,0 +1,19 @@
+{
+  "MCMC_compact_extraction": "pass",
+  "cn_occurrences": 13120,
+  "fixed_test_access": false,
+  "hourly_model_replay": false,
+  "member_balanced_rows": 3276,
+  "metric_rows": 1600,
+  "products_manifest_sha256": "9beec32fd523262b4f80b4571542ac7bc81490e253a06b6f307d2eb59983d703",
+  "repetitions": 20,
+  "result": "pass",
+  "schema": "three-stage-ppe2-iter023-final-validation-v1",
+  "sites": [
+    "ABBY",
+    "JERC",
+    "OSBS",
+    "SOAP"
+  ],
+  "uncertainty_handoff_sha256": "d21b5b73a25d8af788d895960900fdabdf8577a851bdc473606bd57917c86178"
+}

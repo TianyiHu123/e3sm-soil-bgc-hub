@@ -1,0 +1,5 @@
+site,row_target,column_target,member_balanced_log_error_covariance,member_balanced_log_error_correlation,equal_weight_members
+pooled,TOTSOMC,TOTSOMC,0.3308282032561259,1.0,3276
+pooled,TOTSOMC,TOTSOMN,0.3280653782006944,0.9902716495382389,3276
+pooled,TOTSOMN,TOTSOMC,0.3280653782006944,0.990271649538239,3276
+pooled,TOTSOMN,TOTSOMN,0.33174896965017964,1.0,3276

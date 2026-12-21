@@ -1,0 +1,16 @@
+{
+  "mcmc_integration_or_depth_operator_performed": false,
+  "member_balancing": "819 members per site, mean over four or five held-out occurrences, covariance ddof=0",
+  "ordered_cn_targets": [
+    "TOTSOMC",
+    "TOTSOMN"
+  ],
+  "release": "release_0001",
+  "schema": "three-stage-ppe2-mcmc-handoff-v1",
+  "supplemental_depth_diagnostic": "uncertainty/supplemental_depth",
+  "surrogate_uncertainty_changed": false,
+  "uncertainty_handoff": "uncertainty/handoff/uncertainty_handoff.json",
+  "uncertainty_partition": "development_only",
+  "uncertainty_root": "uncertainty/products",
+  "uncertainty_source_iteration": "iter023"
+}

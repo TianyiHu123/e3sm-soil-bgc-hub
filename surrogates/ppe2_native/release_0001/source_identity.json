@@ -1,0 +1,693 @@
+{
+  "checked_date": "2026-12-21",
+  "artifact": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001",
+  "snapshot": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_input_data",
+  "run_evidence": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter024_ppe2_four_site_final_release",
+  "repository": "https://github.com/TianyiHu123/elm-olmt",
+  "branch": "feature/three-stage-surrogate",
+  "launch_HEAD": "0c97bb4e5daa5bc9f749b2811f1faabc745930a7",
+  "closeout_revision": "502c362de12b110fb51e297d208e5cea483d3437",
+  "inference_evaluation_base": "a3fef55e40ec356501bf9e5190362e536554c24b",
+  "training_source_records": [
+    {
+      "path": "development/three_stage_surrogate/slurm/iter024/run_iter024.py",
+      "executed_sha256": "b5bcb92963657581854e47661a5e956e688a53c22f982ef5ac6c9d0d5f4201ae",
+      "current_matches": true,
+      "launch_commit_matches": false,
+      "current_sha256": "b5bcb92963657581854e47661a5e956e688a53c22f982ef5ac6c9d0d5f4201ae"
+    },
+    {
+      "path": "development/three_stage_surrogate/slurm/iter024/evaluate_iter024.py",
+      "executed_sha256": "cbb8c66d01c2484797259acc672f15f2226198fb92eac64f2b78d22d89b250a9",
+      "current_matches": false,
+      "launch_commit_matches": false,
+      "current_sha256": "3ae94ccdd4c91707678698b50c85aa9336edeb32b86f4651a21de9bc2e90212d"
+    },
+    {
+      "path": "development/three_stage_surrogate/slurm/iter024/release_iter024.py",
+      "executed_sha256": "b0df30abec42174e5f9078f065b7012d811fe310354291f6981120b91bc7641c",
+      "current_matches": true,
+      "launch_commit_matches": false,
+      "current_sha256": "b0df30abec42174e5f9078f065b7012d811fe310354291f6981120b91bc7641c"
+    },
+    {
+      "path": "development/three_stage_surrogate/slurm/iter024/validate_iter024.py",
+      "executed_sha256": "be628a18a5743e9494119dae0032ce7d27b3dc8944b9613cee60124dc349da8f",
+      "current_matches": true,
+      "launch_commit_matches": false,
+      "current_sha256": "be628a18a5743e9494119dae0032ce7d27b3dc8944b9613cee60124dc349da8f"
+    },
+    {
+      "path": "development/three_stage_surrogate/slurm/iter020/evaluate_iter020.py",
+      "executed_sha256": "2249add6b13af1926ca360c93242704f867511642d1106f08f9f534dae7d29ee",
+      "current_matches": true,
+      "launch_commit_matches": true,
+      "current_sha256": "2249add6b13af1926ca360c93242704f867511642d1106f08f9f534dae7d29ee"
+    },
+    {
+      "path": "development/three_stage_surrogate/slurm/iter023/compact_iter023.py",
+      "executed_sha256": "67d8947f9e758e9db44213036b0d9a9e974da986c440e55eac84481e3c85d4e1",
+      "current_matches": true,
+      "launch_commit_matches": true,
+      "current_sha256": "67d8947f9e758e9db44213036b0d9a9e974da986c440e55eac84481e3c85d4e1"
+    },
+    {
+      "path": "model_ELM/three_stage_general.py",
+      "executed_sha256": "62e2449d2c99edb4c474927caf6b72ddaceeffbc7830fe3dbd24104712cb1a02",
+      "current_matches": true,
+      "launch_commit_matches": true,
+      "current_sha256": "62e2449d2c99edb4c474927caf6b72ddaceeffbc7830fe3dbd24104712cb1a02"
+    },
+    {
+      "path": "model_ELM/three_stage_data.py",
+      "executed_sha256": "9a48353ea33cdd7dceb020e792e8f5745178a81ef2e6e517374873574b7941c5",
+      "current_matches": true,
+      "launch_commit_matches": true,
+      "current_sha256": "9a48353ea33cdd7dceb020e792e8f5745178a81ef2e6e517374873574b7941c5"
+    },
+    {
+      "path": "model_ELM/three_stage_inference.py",
+      "executed_sha256": "07807e195b9166227ba7f294b7a5062eff51c53050cdb20e0ab4a70f6c41a53d",
+      "current_matches": true,
+      "launch_commit_matches": true,
+      "current_sha256": "07807e195b9166227ba7f294b7a5062eff51c53050cdb20e0ab4a70f6c41a53d"
+    },
+    {
+      "path": "model_ELM/three_stage_spinup.py",
+      "executed_sha256": "f16b4699dde22310b0ad32d86d3ddad342c4021fc38fee53d451df60d2caf72c",
+      "current_matches": true,
+      "launch_commit_matches": true,
+      "current_sha256": "f16b4699dde22310b0ad32d86d3ddad342c4021fc38fee53d451df60d2caf72c"
+    },
+    {
+      "path": "model_ELM/three_stage_gpp.py",
+      "executed_sha256": "e2c22e556a2b23901dc6ca38feadcac9b8c7a7d96032c8de07f37d486bc3a818",
+      "current_matches": true,
+      "launch_commit_matches": true,
+      "current_sha256": "e2c22e556a2b23901dc6ca38feadcac9b8c7a7d96032c8de07f37d486bc3a818"
+    },
+    {
+      "path": "model_ELM/three_stage_sr.py",
+      "executed_sha256": "b1db611c3fa3592623f7fdddf515b67331a42fb210001461a11bee511fb38710",
+      "current_matches": true,
+      "launch_commit_matches": true,
+      "current_sha256": "b1db611c3fa3592623f7fdddf515b67331a42fb210001461a11bee511fb38710"
+    },
+    {
+      "path": "model_ELM/three_stage_spinup_release.py",
+      "executed_sha256": "7a1009b189f3be3cadd8a7977a64794f1466374c874248e2744536b586b3a303",
+      "current_matches": true,
+      "launch_commit_matches": true,
+      "current_sha256": "7a1009b189f3be3cadd8a7977a64794f1466374c874248e2744536b586b3a303"
+    },
+    {
+      "path": "model_ELM/three_stage_gpp_release.py",
+      "executed_sha256": "9219a703acc2fa229304bd54dfd45d765e2ca974219b0526768989566e93d203",
+      "current_matches": true,
+      "launch_commit_matches": true,
+      "current_sha256": "9219a703acc2fa229304bd54dfd45d765e2ca974219b0526768989566e93d203"
+    },
+    {
+      "path": "model_ELM/three_stage_sr_release.py",
+      "executed_sha256": "2d9b25797768677ceb01e54e13acd11230b6ee831d68e14144f823bfa196df0b",
+      "current_matches": true,
+      "launch_commit_matches": true,
+      "current_sha256": "2d9b25797768677ceb01e54e13acd11230b6ee831d68e14144f823bfa196df0b"
+    }
+  ],
+  "training_diff": "Core model_ELM modules match launch HEAD and current source. Iteration-specific uncommitted training driver/configuration is preserved in the closeout revision and bound by the executed manifest. Native evaluation serializer was corrected after fit; its passing evaluation uses attempt_2. EFC consumer HEAD repin did not alter fit or inference. Auxiliary files whose hashes differ are not claimed reconstructed from current source.",
+  "historical_copy_count": 94,
+  "historical_copies": [
+    {
+      "path": "historical/release_manifest.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/release_manifest.json",
+      "size_bytes": 14705,
+      "sha256": "be9950efeb8644e2226df23be3c3fecb656880e40bafc3a11deac63628acc3ff"
+    },
+    {
+      "path": "historical/evaluation/heatmap_totsomc_natural_log.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/heatmap_totsomc_natural_log.png",
+      "size_bytes": 355847,
+      "sha256": "888cc6d5fa68e2655560bcfc1292e09f00230b08615d6c36924dca73fa7e98c8"
+    },
+    {
+      "path": "historical/evaluation/heatmap_sr_hourly.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/heatmap_sr_hourly.png",
+      "size_bytes": 346674,
+      "sha256": "e1c5e4696fe2b9b45179dd60f27c6aa3827782d683bb9b1a53c1f2fdb8949e1c"
+    },
+    {
+      "path": "historical/evaluation/training_testing_gaps.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/training_testing_gaps.csv",
+      "size_bytes": 5051,
+      "sha256": "1c39d61b34059e47b632cbad91ce64ba20155876e80ca43b69830f0d2aa5699c"
+    },
+    {
+      "path": "historical/evaluation/member_flux_stats.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/member_flux_stats.csv",
+      "size_bytes": 2735216,
+      "sha256": "c290cb0e873e9e7b6776d9d44bb41fc3811fbb41618cdaa47cdd3e45b0fa76b7"
+    },
+    {
+      "path": "historical/evaluation/heatmap_totsomn_natural_log.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/heatmap_totsomn_natural_log.png",
+      "size_bytes": 354128,
+      "sha256": "871ac103f0f9c9e99a25d616b17d97f565e83c44d8117ec5e8a17a8ad949f7d2"
+    },
+    {
+      "path": "historical/evaluation/low_stock_metrics.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/low_stock_metrics.csv",
+      "size_bytes": 16342,
+      "sha256": "72f546698947cfe7d16e729d58c5c335a14262c64b804368b2a4aca752173004"
+    },
+    {
+      "path": "historical/evaluation/metrics.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/metrics.csv",
+      "size_bytes": 29166,
+      "sha256": "3e4ec287707cfc68ca8a6ef07d3f113dc79af80a77cc3a89ce905c773b6195b5"
+    },
+    {
+      "path": "historical/evaluation/gpp_sr_joint_density_counts.npz",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/gpp_sr_joint_density_counts.npz",
+      "size_bytes": 472684,
+      "sha256": "db8b45d015fc950d017f8dfd054fa223396c6a46f801cb509c186eebb6d4988f"
+    },
+    {
+      "path": "historical/evaluation/gpp_gate_diagnostics.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/gpp_gate_diagnostics.csv",
+      "size_bytes": 2925,
+      "sha256": "62b91a2981c0e05e9eae62848b402a87f0c8ef8d28ae8f395111724ee8239904"
+    },
+    {
+      "path": "historical/evaluation/heatmap_totsomc_physical.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/heatmap_totsomc_physical.png",
+      "size_bytes": 331367,
+      "sha256": "d45ff2eb37f0eeb7b58a67177d46062d95d928f520f9f6bc4c938859d6d0a977"
+    },
+    {
+      "path": "historical/evaluation/training_low_stock_thresholds.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/training_low_stock_thresholds.json",
+      "size_bytes": 339,
+      "sha256": "4065991bd99929d4f8d95924c3faa42dd973c1ad14b3d00e24e09378f701ed66"
+    },
+    {
+      "path": "historical/evaluation/heatmap_sr_daily.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/heatmap_sr_daily.png",
+      "size_bytes": 348086,
+      "sha256": "2960cef0492817d030fb5aee6b8a37bcb6d173ff1b3fafd35085205d639c3979"
+    },
+    {
+      "path": "historical/evaluation/heatmap_gpp_daily.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/heatmap_gpp_daily.png",
+      "size_bytes": 329426,
+      "sha256": "6b182083529ccefe70b12d5dc207d9908e6dec63e81d84c10dc907ea91096ef3"
+    },
+    {
+      "path": "historical/evaluation/evaluation_report.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/evaluation_report.json",
+      "size_bytes": 10195,
+      "sha256": "c153d560a07656f4f881bf869fca3f9102a6e6b0f80e3d558959322d18febb79"
+    },
+    {
+      "path": "historical/evaluation/cn_pairs.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/cn_pairs.csv",
+      "size_bytes": 718152,
+      "sha256": "9bc37f14407ac3fca10ff7f9750adaeb199dcb9c0c65356c4ed2391655f20e8b"
+    },
+    {
+      "path": "historical/evaluation/heatmap_totsomn_physical.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/heatmap_totsomn_physical.png",
+      "size_bytes": 326994,
+      "sha256": "5238edec1a6a4bb7a4de475594633c0dc45a956930a2aa25c4857e09da31a220"
+    },
+    {
+      "path": "historical/evaluation/cn_parity.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/cn_parity.png",
+      "size_bytes": 220794,
+      "sha256": "3c6c4cbe631d2d075047061cadeeb0f8d74504151717a7b09fa31fed16267a90"
+    },
+    {
+      "path": "historical/evaluation/negative_sr_diagnostics.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/negative_sr_diagnostics.csv",
+      "size_bytes": 2481,
+      "sha256": "aba1d9a80f86e100dfbdf319dd177e07b079534ca497b2503fa89a7824fd3e67"
+    },
+    {
+      "path": "historical/evaluation/gpp_sr_joint_density.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/gpp_sr_joint_density.png",
+      "size_bytes": 1279388,
+      "sha256": "e31173fdc70b2e98c4beb991d09eda856fbae1c518b455c00e42f4f6a047b04b"
+    },
+    {
+      "path": "historical/evaluation/flux_parity.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/flux_parity.png",
+      "size_bytes": 449834,
+      "sha256": "a68d4fbcf140ed60ffe12d553b3106b471af27a09e5e7c664be20199399ed317"
+    },
+    {
+      "path": "historical/evaluation/heatmap_gpp_hourly.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/evaluation/heatmap_gpp_hourly.png",
+      "size_bytes": 332099,
+      "sha256": "417fdd75c24966cbe2a2298205e58a3ed1be00890b8ca02fdc9073320702c700"
+    },
+    {
+      "path": "historical/provenance/evaluation_identity.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/provenance/evaluation_identity.json",
+      "size_bytes": 14919,
+      "sha256": "3df40bac0ff289ae9ae4033fa2e41362451e73c12fd60a113860fe842572b74d"
+    },
+    {
+      "path": "historical/provenance/iter024_config.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/provenance/iter024_config.json",
+      "size_bytes": 16637,
+      "sha256": "65b4a9e9b3f356052c75207e828c156d856ef3a08f5e52085770c2e0d83eb7ef"
+    },
+    {
+      "path": "historical/provenance/fit_acceptance.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/provenance/fit_acceptance.json",
+      "size_bytes": 759,
+      "sha256": "d5910d7e087dec53a9e016150e3c99652db586125b7f53439ab6b89a72fdcc03"
+    },
+    {
+      "path": "historical/provenance/fit_report.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/provenance/fit_report.json",
+      "size_bytes": 33112,
+      "sha256": "bddb2b050e707108a3a2fd4e1d792457a0e6db817ee708645b3d4219a9cc0e86"
+    },
+    {
+      "path": "historical/interface/mcmc_compatibility.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/interface/mcmc_compatibility.json",
+      "size_bytes": 629,
+      "sha256": "aab8eafbc9e2ab7909c702223f98a943f250f5de435439971f3dcd6c38b8cb8a"
+    },
+    {
+      "path": "historical/interface/parameter_support.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/interface/parameter_support.json",
+      "size_bytes": 9597,
+      "sha256": "b24e63afdda43cc832e62db39b17a0724e4896c62d53ec92e03de04d046834f0"
+    },
+    {
+      "path": "historical/interface/feature_schema.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/interface/feature_schema.json",
+      "size_bytes": 2303,
+      "sha256": "caab6e144243f643c0ec535af4d42ad1b2fd23688709d17a2e400c0fd0293362"
+    },
+    {
+      "path": "historical/interface/inference_contract.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/interface/inference_contract.json",
+      "size_bytes": 1185,
+      "sha256": "ce27982e54900d2a1cf4218e77b1e48b5a7017eaf2ebb000a9cc50e03358a5de"
+    },
+    {
+      "path": "historical/artifact/coupled_artifacts/artifact_manifest.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/artifact/coupled_artifacts/artifact_manifest.json",
+      "size_bytes": 15791,
+      "sha256": "67392f6f3d5b7066ab06c5501ad77555b4727fa180be5f55af9eb7bbb7bf50cc"
+    },
+    {
+      "path": "historical/uncertainty/handoff/final_validation_report.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/handoff/final_validation_report.json",
+      "size_bytes": 548,
+      "sha256": "aacc80c439cc93726e3093b23b2c15546f11d7420904843f5c1fa66343f4da5e"
+    },
+    {
+      "path": "historical/uncertainty/handoff/uncertainty_handoff.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/handoff/uncertainty_handoff.json",
+      "size_bytes": 3238,
+      "sha256": "d21b5b73a25d8af788d895960900fdabdf8577a851bdc473606bd57917c86178"
+    },
+    {
+      "path": "historical/uncertainty/handoff/products_manifest.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/handoff/products_manifest.json",
+      "size_bytes": 5816,
+      "sha256": "9beec32fd523262b4f80b4571542ac7bc81490e253a06b6f307d2eb59983d703"
+    },
+    {
+      "path": "historical/uncertainty/supplemental_depth/supplement_manifest.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/supplemental_depth/supplement_manifest.json",
+      "size_bytes": 1013,
+      "sha256": "11b3e840b9d384f64d5c8de2f1a46d9c566692de0dcd91bb6fdaf8b6f546aa68"
+    },
+    {
+      "path": "historical/uncertainty/supplemental_depth/depth_prediction_error_covariance_by_split.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/supplemental_depth/depth_prediction_error_covariance_by_split.csv",
+      "size_bytes": 229593,
+      "sha256": "d29c0fb309c704d339e5f72039ec8ccaa308baa3a99d22a7ce44e4bd28ca9ede"
+    },
+    {
+      "path": "historical/uncertainty/supplemental_depth/depth_prediction_error_covariance_member_balanced.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/supplemental_depth/depth_prediction_error_covariance_member_balanced.csv",
+      "size_bytes": 7178,
+      "sha256": "0b92a1b8b8f99f70315fa357d6f475c3e6ae73a8b1b2352e8191d524ec2faed1"
+    },
+    {
+      "path": "historical/uncertainty/products/cn_member_balanced_summary.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/cn_member_balanced_summary.csv",
+      "size_bytes": 8463,
+      "sha256": "b6129b47d637ff5f02849fa323f7d506bec9ebdc0dc98660b1823f0854c6c8ab"
+    },
+    {
+      "path": "historical/uncertainty/products/metric_distribution.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/metric_distribution.png",
+      "size_bytes": 79008,
+      "sha256": "24c34cef584422921afb746cc0d0e50dc4ee83c22c560119a746d55ff00e38c0"
+    },
+    {
+      "path": "historical/uncertainty/products/error_propagation_correlation_summary.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/error_propagation_correlation_summary.csv",
+      "size_bytes": 2955,
+      "sha256": "14cf36a8ecd991e364fdb1bc350165f489e5d7d2c883eb205e5856e55f0b5dec"
+    },
+    {
+      "path": "historical/uncertainty/products/member_flux_stats.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/member_flux_stats.csv",
+      "size_bytes": 8406547,
+      "sha256": "3be032488c0667bdec3c05f2cb38db0d9cf7a00915e2e14944d3c2b210cd5c7b"
+    },
+    {
+      "path": "historical/uncertainty/products/training_validation_gaps.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/training_validation_gaps.csv",
+      "size_bytes": 105221,
+      "sha256": "896cbf371ae46ff678c19bbb644cf60ae78ea23abb2f9b91729567a8fc72c8ac"
+    },
+    {
+      "path": "historical/uncertainty/products/stock_error_contributions.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/stock_error_contributions.csv",
+      "size_bytes": 243866,
+      "sha256": "1e796b0ee7792d73ace3b0c1c58cffb15226e0399b4240f60d4afe754d2caffd"
+    },
+    {
+      "path": "historical/uncertainty/products/cn_ratio_log_errors.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/cn_ratio_log_errors.csv",
+      "size_bytes": 473298,
+      "sha256": "5c12cb895d604cee1d76be6b5381abca905b1e1968052b755e1d16ef7c26a5e6"
+    },
+    {
+      "path": "historical/uncertainty/products/gpp_gate_summary.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/gpp_gate_summary.csv",
+      "size_bytes": 4515,
+      "sha256": "790c2bf1fa4fac070ba5939289133a9b36ca657a8f93b6bad809c04f9412f157"
+    },
+    {
+      "path": "historical/uncertainty/products/gpp_gate_distribution.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/gpp_gate_distribution.csv",
+      "size_bytes": 29405,
+      "sha256": "6c3501a46b9cee15206b01bb950f6bd82f394fa84a765e0be6b008d59ce4a3e0"
+    },
+    {
+      "path": "historical/uncertainty/products/error_propagation_member_balanced.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/error_propagation_member_balanced.csv",
+      "size_bytes": 237088,
+      "sha256": "4c922576ede3251747fc0ea01b31c7d00054e99e2bdee22cff3ff720e0f323ec"
+    },
+    {
+      "path": "historical/uncertainty/products/cn_member_balanced_covariance.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/cn_member_balanced_covariance.csv",
+      "size_bytes": 1042,
+      "sha256": "2b3fa7be26b4d3430ed3fc57b4c91a27cbf7cbfbb86dc0e3b7671380f3e8d24e"
+    },
+    {
+      "path": "historical/uncertainty/products/metric_distribution.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/metric_distribution.csv",
+      "size_bytes": 529552,
+      "sha256": "ea37053b3b1ab566c306b36c66c85b369e77d1db72dd98738ed68cce0688f68d"
+    },
+    {
+      "path": "historical/uncertainty/products/gpp_sr_correlation_summary.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/gpp_sr_correlation_summary.csv",
+      "size_bytes": 1996,
+      "sha256": "782577672454536878f10d9605348a95d47b5cc9984336aa87d5b1954cfb25d0"
+    },
+    {
+      "path": "historical/uncertainty/products/metric_summary.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/metric_summary.csv",
+      "size_bytes": 89015,
+      "sha256": "80f0b4039ba278ec9d83d19733917638be5bc593974ebd482ca720e9677729f6"
+    },
+    {
+      "path": "historical/uncertainty/products/hourly_residual_histograms.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/hourly_residual_histograms.csv",
+      "size_bytes": 2065632,
+      "sha256": "cee96be0476eae31c298f3746078dd30109c1df635c947d63d00e4c949e2ec77"
+    },
+    {
+      "path": "historical/uncertainty/products/depth_member_balanced_covariance.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/depth_member_balanced_covariance.csv",
+      "size_bytes": 4403,
+      "sha256": "e796adcce70db08070286fa4bb7fd4f4d753e84b33a1cd809b2a2dfa2a3d476e"
+    },
+    {
+      "path": "historical/uncertainty/products/depth_error_summary.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/depth_error_summary.csv",
+      "size_bytes": 27210,
+      "sha256": "4e50f7558d6f3fd14bf4ff386d30065e9f2fbcb43a17a51e4d3799c68354742f"
+    },
+    {
+      "path": "historical/uncertainty/products/cn_ratio_log_error_summary.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/cn_ratio_log_error_summary.csv",
+      "size_bytes": 930,
+      "sha256": "9c23b52dd51182a675ea785ad507635b06fb7d190ef7eda23455572a791919b1"
+    },
+    {
+      "path": "historical/uncertainty/products/gpp_sr_joint_split00.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/gpp_sr_joint_split00.png",
+      "size_bytes": 548697,
+      "sha256": "ffdb529a0d00469ae66399f94fcd63f296976b63a004828dda7ea6f255b70ec5"
+    },
+    {
+      "path": "historical/uncertainty/products/error_propagation_members.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/error_propagation_members.csv",
+      "size_bytes": 957269,
+      "sha256": "cb72614de1bb19fa2e43b734c18f49ab5026a6b5a6aff783116636988ce2a1d2"
+    },
+    {
+      "path": "historical/uncertainty/products/cn_member_balanced.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/cn_member_balanced.csv",
+      "size_bytes": 555775,
+      "sha256": "f49321626db2c47c8e7dd246af760b4bb90349bd320237433bd113844a75c942"
+    },
+    {
+      "path": "historical/uncertainty/products/stock_thresholds.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/stock_thresholds.csv",
+      "size_bytes": 61901,
+      "sha256": "89f351b253aaafc7c370137bf944f5dfca3643c38393fc2a5bf3315256bf3c04"
+    },
+    {
+      "path": "historical/uncertainty/products/depth_error_distribution.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/depth_error_distribution.csv",
+      "size_bytes": 173874,
+      "sha256": "32d4aad1c61083467b372c010afc7a4751604621507de94965b4cc4cb6dbe32f"
+    },
+    {
+      "path": "historical/uncertainty/products/gpp_sr_correlations.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/gpp_sr_correlations.csv",
+      "size_bytes": 8764,
+      "sha256": "349340c6b86f4aa98eecf41732e8706f147d007c5a3ec5b130b92c88c816d3ba"
+    },
+    {
+      "path": "historical/uncertainty/products/error_propagation_correlations.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/error_propagation_correlations.csv",
+      "size_bytes": 22150,
+      "sha256": "0d8baf65238dc38b93a3affa115c0de4a7cecc175ec31a99c6f3a22654f4e255"
+    },
+    {
+      "path": "historical/uncertainty/products/stock_error_contributions.png",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/stock_error_contributions.png",
+      "size_bytes": 93751,
+      "sha256": "086a2cc803d97ac7e8c1cf6e825356831e64e45de5fc18736b80153912805c0e"
+    },
+    {
+      "path": "historical/uncertainty/products/error_propagation_member_balanced_summary.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/error_propagation_member_balanced_summary.csv",
+      "size_bytes": 3147,
+      "sha256": "51099a40acd9cfb37f7b7e448c6b64b4da0d7afb61a31cadb2d1275acc5f4063"
+    },
+    {
+      "path": "historical/uncertainty/products/provenance.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/provenance.json",
+      "size_bytes": 6879,
+      "sha256": "177862ae363b8076fb31f9f083156e9dc8bd5bd612e8f649dcdc4bab3ff7d866"
+    },
+    {
+      "path": "historical/uncertainty/products/training_validation_gap_summary.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/training_validation_gap_summary.csv",
+      "size_bytes": 48631,
+      "sha256": "bf4aeb5462e024c0f44efb0ba00d084d8e08ca522630db22ba5a30bd77dd1ace"
+    },
+    {
+      "path": "historical/uncertainty/products/pooled_cn_member_balanced_covariance.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/pooled_cn_member_balanced_covariance.csv",
+      "size_bytes": 365,
+      "sha256": "ddfea21c208fa38de0d59e1e97a2dbae53a7642d39fa76cecd5b15e614a51752"
+    },
+    {
+      "path": "historical/uncertainty/products/cn_log_covariance.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/cn_log_covariance.csv",
+      "size_bytes": 19717,
+      "sha256": "afcea70bfc1dd05c0d5f1284dc5ae1b1cda100e06141ce8d3e927f5ecded6ccf"
+    },
+    {
+      "path": "historical/uncertainty/products/uncertainty_handoff.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/uncertainty_handoff.json",
+      "size_bytes": 3238,
+      "sha256": "d21b5b73a25d8af788d895960900fdabdf8577a851bdc473606bd57917c86178"
+    },
+    {
+      "path": "historical/uncertainty/products/negative_sr_diagnostics.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/negative_sr_diagnostics.csv",
+      "size_bytes": 9697,
+      "sha256": "919f169aa5811329d90b45c616266fe9ba34c0b4341d17fac3bb1ed51207ce75"
+    },
+    {
+      "path": "historical/uncertainty/products/cn_depth_member_errors.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/cn_depth_member_errors.csv",
+      "size_bytes": 2135914,
+      "sha256": "d167ef28b05a0c1f0648d6832321162d56ebf9625099bc9e9f575681a43dfa7c"
+    },
+    {
+      "path": "historical/uncertainty/products/products_manifest.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/products_manifest.json",
+      "size_bytes": 5816,
+      "sha256": "9beec32fd523262b4f80b4571542ac7bc81490e253a06b6f307d2eb59983d703"
+    },
+    {
+      "path": "historical/uncertainty/products/error_propagation_member_balanced_correlations.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/error_propagation_member_balanced_correlations.csv",
+      "size_bytes": 1302,
+      "sha256": "73cd670c2ce8096e376251e9b63222bb73326675257dacdf89645112f96c01f9"
+    },
+    {
+      "path": "historical/uncertainty/products/cn_member_errors.csv",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/release_0001/uncertainty/products/cn_member_errors.csv",
+      "size_bytes": 2198150,
+      "sha256": "aeff5012d584d71fa1207452f38136d65322b2833464074cac3fbffd3186c1db"
+    },
+    {
+      "path": "historical/catalog.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_products/three_stage_abby_jerc_osbs_soap/catalog.json",
+      "size_bytes": 569,
+      "sha256": "fb46b29747343fc96044edb384a0361656ea8ac2d1cb5000d9973d12211103d3"
+    },
+    {
+      "path": "inputs/scientific_scan.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_input_data/manifests/scientific_scan.json",
+      "size_bytes": 2152,
+      "sha256": "27f3bcf5ee5275887ed8a4f16f1a15c2868e2d48c401235b85a71f85e06a6b9f"
+    },
+    {
+      "path": "inputs/dataset_snapshot_r0001.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_input_data/manifests/dataset_snapshot_r0001.json",
+      "size_bytes": 108104,
+      "sha256": "469bd37871f1ba88bf74b7fd670291c8645548b1cbec550017d63f339cbcd334"
+    },
+    {
+      "path": "inputs/sources/SOAP_v1.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_input_data/manifests/sources/SOAP_v1.json",
+      "size_bytes": 25856,
+      "sha256": "fe890aa75f8a4d5acdb323f1c2835c4ce1047ae68bf3785d19cc03e05b9a943c"
+    },
+    {
+      "path": "inputs/sources/JERC_v1.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_input_data/manifests/sources/JERC_v1.json",
+      "size_bytes": 25856,
+      "sha256": "e1956d6ec59681c78fc1df0de736e6029ce4b48a3d1b896ba275cbd455f73004"
+    },
+    {
+      "path": "inputs/sources/ABBY_v1.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_input_data/manifests/sources/ABBY_v1.json",
+      "size_bytes": 25856,
+      "sha256": "defef1618cef866a6e160861a8fa4770685e6db16e59adf36cdba16280a1d14f"
+    },
+    {
+      "path": "inputs/sources/OSBS_v1.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_input_data/manifests/sources/OSBS_v1.json",
+      "size_bytes": 25856,
+      "sha256": "38816fba2664afedafc573773bde6944f9a6312e5bfd4b47ff0a2b37ef6469ff"
+    },
+    {
+      "path": "inputs/sources/common_v1.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_input_data/manifests/sources/common_v1.json",
+      "size_bytes": 9470,
+      "sha256": "e7ca9745b2fdcbf10a761390440331b022403b8c7d6e3a184557a26cdbd5ffae"
+    },
+    {
+      "path": "inputs/global_split.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_input_data/splits/member_split.json",
+      "size_bytes": 29355,
+      "sha256": "27ac2e43bc531b73359233a56c5cc57a139531626db17f2b3247c50381216936"
+    },
+    {
+      "path": "inputs/parameter_sources.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/surrogate_input_data/manifests/sources/common_v1.json",
+      "size_bytes": 9470,
+      "sha256": "e7ca9745b2fdcbf10a761390440331b022403b8c7d6e3a184557a26cdbd5ffae"
+    },
+    {
+      "path": "inputs/ABBY.cfg",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/ABBY/config/ABBY_ppe2_vertc.cfg",
+      "size_bytes": 3412,
+      "sha256": "1e8310556dd8482ab7fc5552ce7d18fcbc4f3b0ae107ea57ca43a7318e9266b9"
+    },
+    {
+      "path": "inputs/JERC.cfg",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/JERC/config/JERC_ppe2_vertc.cfg",
+      "size_bytes": 3157,
+      "sha256": "b1bc377a3f159288ba166b5f7e7ebab9624d4a2082a96c36a5eef15317f24068"
+    },
+    {
+      "path": "inputs/OSBS.cfg",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/OSBS/config/OSBS_ppe2_vertc.cfg",
+      "size_bytes": 3511,
+      "sha256": "bf803d18abdf468def6cdec7b88722d86495cd18049471fe7bf3630fbcb86b11"
+    },
+    {
+      "path": "inputs/SOAP.cfg",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/SOAP/config/SOAP_ppe2_vertc.cfg",
+      "size_bytes": 3544,
+      "sha256": "22523c94d9c9994c2dab0a32fa8a9361775f208770005d7f5fc40a6be7c17c50"
+    },
+    {
+      "path": "inputs/repeated_split_manifest.json",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter023_ppe2_four_site_full_chain_robustness/manifests/repeated_split_manifest.json",
+      "size_bytes": 364611,
+      "sha256": "592c9efa5e95a9365141637487cfcb8979dfeab2f088c03a6a58884b5741af48"
+    },
+    {
+      "path": "historical/fit_execution_manifest.sha256",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter024_ppe2_four_site_final_release/runs/fit/attempt_1/execution_manifest.sha256",
+      "size_bytes": 4588,
+      "sha256": "da208c158709b706f7a8441f9704a0208324daa5855baef1042cb95a827bd144"
+    },
+    {
+      "path": "historical/evaluation_execution_manifest.sha256",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/three_stage_surrogate/iter024_ppe2_four_site_final_release/runs/evaluation/attempt_2/execution_manifest.sha256",
+      "size_bytes": 4588,
+      "sha256": "82ea020972d365519371e69f0ab35ef583075b6c574759b10241909f6bb3d2ad"
+    },
+    {
+      "path": "inputs/sobol18_1024.txt",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/sobol18_1024.txt",
+      "size_bytes": 283090,
+      "sha256": "fc5524902e98b801f5130147779eb38f44695143b1f30e10555e7a8156905b23"
+    },
+    {
+      "path": "inputs/sobol18_1024_names.txt",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/sobol18_1024_names.txt",
+      "size_bytes": 121,
+      "sha256": "828532016d779aafa817e0b3b11dee39544da9cd80f4ecb0e94182e41aed6abe"
+    },
+    {
+      "path": "inputs/parameter_bounds.txt",
+      "source": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/NEON_ppe2_vertc_parmfile",
+      "size_bytes": 477,
+      "sha256": "77faf93901e6cb0d7a8d8f31ed161161d573ac26f12515b36e61f979ecea87bf"
+    }
+  ],
+  "models_in_hub": false,
+  "parent_experiment_note": "Authoritative original per-site ELM configs and source manifests are retained in inputs; Perlmutter raw execution evidence remains external. No full Perlmutter package is a prerequisite.",
+  "reporting_code_commit": "d392bef5c5f585a16b9e0b7a2ccdbe600bc65cfa",
+  "reporting_code_directory": "/xdisk/chopinsong/tianyihu/elm-olmt/development/three_stage_surrogate/tools/hub_publication",
+  "reporting_code_state": "local commit on feature/three-stage-surrogate; not pushed",
+  "numerical_export_executed_sha256": "a8d0118cc44e7f7b1f2f1b32d7c775b6c3220250e0556db64f531731f40fab4c",
+  "executed_reporting_source_diff": "Numerical export source is preserved externally at verification.numerical_export_executed_source; reverse the committed plot_compatibility.patch against export_release.py to recover it exactly. The patch changes the boxplot keyword and RMSE unit labels only; no inference/scoring difference."
+}

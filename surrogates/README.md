@@ -2,16 +2,16 @@
 
 This area records released predictive models: their training data, inputs/outputs, training/testing performance, robustness, key figures and usable artifact references. Use the [surrogate template](../templates/surrogate_release.md).
 
-**Availability:** this is a source inventory. Hub reports, compact data exports and trained artifacts have not been added. The entries below come from the December 15 pinned review recorded in the [organization checkpoint](https://chatgpt.com/library?file_id=libfile_e92f1e7aea488191a28b136f230e04bd&account_id=personal); they do not establish current HPC availability.
+**Hub contents, December 21, 2026:** the [native PPE2 package](ppe2_native/release_0001/README.md) is prepared locally with readable reports, metrics, figures, compact data and artifact-use references; it awaits Tianyi's push and coordination review. Trained artifacts remain on Puma. Fixed-EFC PPE2 preparation is continuing; PPE1 remains a source lead.
 
-**Current publication priority, December 21:** prepare the native and fixed-EFC PPE2 full-chain packages below on Puma. The [observation collection](../observations/README.md) is published and has passed coordination review. Check each frozen release and its consumed transferred pickle / `spinup_preprocessing` inputs on Puma during preparation; exact parent-experiment references remain sufficient until the full model-experiment packages are prepared on Perlmutter. This publication work preserves the existing releases and proceeds alongside Session 2's extraction work.
+The native frozen release and consumed Puma inputs passed current byte/hash and representative replay checks. The [observation collection](../observations/README.md) remains published and reviewed. Preserve exact parent-experiment sources until the full experiment packages follow on Perlmutter; Session 2 extraction remains separate.
 
 ## Principal full-chain baselines
 
 | Scientific family | Sites | Recorded release evidence | Hub preparation |
 | --- | --- | --- | --- |
 | Native PPE1: soil C/N → GPP → SR | ABBY, JERC | [Iter016 released chain](https://github.com/TianyiHu123/elm-olmt/blob/a3fef55e40ec356501bf9e5190362e536554c24b/development/three_stage_surrogate/summaries/iter016/summary.md), family-local `release_0001` | Pending |
-| Native PPE2: soil C/N → GPP → SR | ABBY, JERC, OSBS, SOAP | [Iter024 released chain](https://github.com/TianyiHu123/elm-olmt/blob/a3fef55e40ec356501bf9e5190362e536554c24b/development/three_stage_surrogate/summaries/iter024/summary.md), family-local `release_0001` | Next: prepare on Puma |
+| Native PPE2: soil C/N → GPP → SR | ABBY, JERC, OSBS, SOAP | [Iter024 released chain](https://github.com/TianyiHu123/elm-olmt/blob/a3fef55e40ec356501bf9e5190362e536554c24b/development/three_stage_surrogate/summaries/iter024/summary.md), family-local `release_0001` | [Prepared package](ppe2_native/release_0001/README.md); local, not pushed |
 | Fixed EFC LITR3+SOIL3 PPE2 chain | ABBY, JERC, OSBS, SOAP | [Iter025 released chain](https://github.com/TianyiHu123/elm-olmt/blob/a3fef55e40ec356501bf9e5190362e536554c24b/development/three_stage_surrogate/summaries/iter025/summary.md), family-local `release_0001` | Next: prepare on Puma |
 
 Family, treatment and site coverage are part of the identity: `release_0001` alone is ambiguous. These families coexist; an EFC release does not automatically replace its native counterpart. The iteration links identify release evidence in the owning repository; they do not import routine development history into the hub.

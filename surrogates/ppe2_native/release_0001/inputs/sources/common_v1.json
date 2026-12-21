@@ -1,0 +1,304 @@
+{
+  "dataset_id": "NEON_ppe2_vertc",
+  "fixture_only": false,
+  "member_mapping": "sample row 0 = g00001; sample row 1023 = g01024",
+  "parameter_names": [
+    "k_l1",
+    "k_l2",
+    "k_l3",
+    "k_s1",
+    "k_s2",
+    "k_s3",
+    "k_s4",
+    "k_frag",
+    "rf_l1s1",
+    "rf_l2s2",
+    "rf_l3s3",
+    "rf_s1s2",
+    "rf_s2s3",
+    "rf_s3s4",
+    "act25",
+    "leaf_long",
+    "leafcn",
+    "frootcn"
+  ],
+  "sampling_metadata": {
+    "base2": true,
+    "cn_constraint": {
+      "enabled": true,
+      "frootcn_index": 17,
+      "gap": 0.5,
+      "leafcn_index": 16,
+      "livewoodcn": 50.0,
+      "mcmc_support": "Reject or assign -inf log-prior unless leafcn + gap <= frootcn <= min(frootcn_max, livewoodcn - gap) and leafcn, frootcn stay inside their parm-list bounds.",
+      "rule": "frootcn ~ Uniform(max(frootcn_min, leafcn + gap), min(frootcn_max, livewoodcn - gap)) conditional on leafcn"
+    },
+    "created_utc": "2026-11-20T07:42:58Z",
+    "dataset_id": "NEON_ppe2_vertc",
+    "generator": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/generate_scramble_sobol.py",
+    "ks4_constraint": {
+      "enabled": true,
+      "high_cap": 0.001,
+      "ks3_index": 5,
+      "ks4_index": 6,
+      "low": 8e-05,
+      "mcmc_support": "Reject or assign -inf log-prior unless low <= k_s4 <= min(high_cap, k_s3). Use log-uniform density on that conditional interval; its width depends on k_s3.",
+      "rule": "k_s4 ~ LogUniform(low, min(high_cap, k_s3)) conditional on k_s3; exp(log(low) + u_ks4 * (log(min(high_cap, k_s3)) - log(low)))"
+    },
+    "log_params": [
+      "k_frag",
+      "k_l1",
+      "k_l2",
+      "k_l3",
+      "k_s1",
+      "k_s2",
+      "k_s3",
+      "k_s4"
+    ],
+    "mcmc_notes": {
+      "cn_constraint": "Reject or assign -inf log-prior unless leafcn + gap <= frootcn <= min(frootcn_max, livewoodcn - gap) and leafcn, frootcn stay inside their parm-list bounds.",
+      "column_order": "Must match parameter_names exactly.",
+      "k_star": "Use log-uniform priors on k_l1,k_l2,k_l3,k_s1,k_s2,k_s3,k_frag. Natural-log and log10 interpolation are equivalent for these bounds. k_s4 is conditional on k_s3; see ks4_constraint.",
+      "ks4_constraint": "Reject or assign -inf log-prior unless low <= k_s4 <= min(high_cap, k_s3). Use log-uniform density on that conditional interval; its width depends on k_s3.",
+      "linear_params": "Use independent uniform priors on rf_*, act25, leaf_long, leafcn, and frootcn unless the CN constraint is enabled.",
+      "sites": "Use this same sample file for ABBY and JERC so member i is identical."
+    },
+    "method": "scipy.stats.qmc.Sobol",
+    "n_log2": 10,
+    "n_parameters": 18,
+    "n_samples": 1024,
+    "names_file": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/sobol18_1024_names.txt",
+    "numpy_version": "1.26.4",
+    "olmt_layout": "rows=members, cols=parameters in parm_list order, whitespace, no header",
+    "olmt_load": "setup_ensemble transposes smart_loadtxt(ensemble_file); set nsamples to n_samples",
+    "parameter_names": [
+      "k_l1",
+      "k_l2",
+      "k_l3",
+      "k_s1",
+      "k_s2",
+      "k_s3",
+      "k_s4",
+      "k_frag",
+      "rf_l1s1",
+      "rf_l2s2",
+      "rf_l3s3",
+      "rf_s1s2",
+      "rf_s2s3",
+      "rf_s3s4",
+      "act25",
+      "leaf_long",
+      "leafcn",
+      "frootcn"
+    ],
+    "parm_list": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/NEON_ppe2_vertc_parmfile",
+    "pft_indices": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "sample_file": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/sobol18_1024.txt",
+    "sample_shape": [
+      1024,
+      18
+    ],
+    "scipy_version": "1.17.1",
+    "scramble": true,
+    "seed": 2026,
+    "transforms": [
+      {
+        "lower": 0.2,
+        "name": "k_l1",
+        "pft_index": 0,
+        "prior": "log_uniform",
+        "unit_map": "exp(log(lower) + u * (log(upper) - log(lower)))",
+        "upper": 3.6
+      },
+      {
+        "lower": 0.01,
+        "name": "k_l2",
+        "pft_index": 0,
+        "prior": "log_uniform",
+        "unit_map": "exp(log(lower) + u * (log(upper) - log(lower)))",
+        "upper": 0.15
+      },
+      {
+        "lower": 0.003,
+        "name": "k_l3",
+        "pft_index": 0,
+        "prior": "log_uniform",
+        "unit_map": "exp(log(lower) + u * (log(upper) - log(lower)))",
+        "upper": 0.03
+      },
+      {
+        "lower": 0.01,
+        "name": "k_s1",
+        "pft_index": 0,
+        "prior": "log_uniform",
+        "unit_map": "exp(log(lower) + u * (log(upper) - log(lower)))",
+        "upper": 0.2
+      },
+      {
+        "lower": 0.003,
+        "name": "k_s2",
+        "pft_index": 0,
+        "prior": "log_uniform",
+        "unit_map": "exp(log(lower) + u * (log(upper) - log(lower)))",
+        "upper": 0.03
+      },
+      {
+        "lower": 0.0003,
+        "name": "k_s3",
+        "pft_index": 0,
+        "prior": "log_uniform",
+        "unit_map": "exp(log(lower) + u * (log(upper) - log(lower)))",
+        "upper": 0.003
+      },
+      {
+        "lower": 8e-05,
+        "name": "k_s4",
+        "pft_index": 0,
+        "prior": "conditional_log_uniform_ks4",
+        "unit_map": "k_s4 ~ LogUniform(low, min(high_cap, k_s3)) conditional on k_s3; exp(log(low) + u_ks4 * (log(min(high_cap, k_s3)) - log(low)))",
+        "upper": 0.001
+      },
+      {
+        "lower": 0.0002,
+        "name": "k_frag",
+        "pft_index": 0,
+        "prior": "log_uniform",
+        "unit_map": "exp(log(lower) + u * (log(upper) - log(lower)))",
+        "upper": 0.002
+      },
+      {
+        "lower": 0.1,
+        "name": "rf_l1s1",
+        "pft_index": 0,
+        "prior": "uniform",
+        "unit_map": "lower + u * (upper - lower)",
+        "upper": 0.9
+      },
+      {
+        "lower": 0.1,
+        "name": "rf_l2s2",
+        "pft_index": 0,
+        "prior": "uniform",
+        "unit_map": "lower + u * (upper - lower)",
+        "upper": 0.9
+      },
+      {
+        "lower": 0.1,
+        "name": "rf_l3s3",
+        "pft_index": 0,
+        "prior": "uniform",
+        "unit_map": "lower + u * (upper - lower)",
+        "upper": 0.9
+      },
+      {
+        "lower": 0.1,
+        "name": "rf_s1s2",
+        "pft_index": 0,
+        "prior": "uniform",
+        "unit_map": "lower + u * (upper - lower)",
+        "upper": 0.9
+      },
+      {
+        "lower": 0.1,
+        "name": "rf_s2s3",
+        "pft_index": 0,
+        "prior": "uniform",
+        "unit_map": "lower + u * (upper - lower)",
+        "upper": 0.9
+      },
+      {
+        "lower": 0.1,
+        "name": "rf_s3s4",
+        "pft_index": 0,
+        "prior": "uniform",
+        "unit_map": "lower + u * (upper - lower)",
+        "upper": 0.9
+      },
+      {
+        "lower": 3.6,
+        "name": "act25",
+        "pft_index": 1,
+        "prior": "uniform",
+        "unit_map": "lower + u * (upper - lower)",
+        "upper": 10.0
+      },
+      {
+        "lower": 1.0,
+        "name": "leaf_long",
+        "pft_index": 1,
+        "prior": "uniform",
+        "unit_map": "lower + u * (upper - lower)",
+        "upper": 10.0
+      },
+      {
+        "lower": 15.0,
+        "name": "leafcn",
+        "pft_index": 1,
+        "prior": "uniform",
+        "unit_map": "lower + u * (upper - lower)",
+        "upper": 40.0
+      },
+      {
+        "lower": 40.0,
+        "name": "frootcn",
+        "pft_index": 1,
+        "prior": "conditional_uniform_cn",
+        "unit_map": "frootcn ~ Uniform(max(frootcn_min, leafcn + gap), min(frootcn_max, livewoodcn - gap)) conditional on leafcn",
+        "upper": 60.0
+      }
+    ],
+    "unit_file": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/sobol18_1024_unit.txt"
+  },
+  "schema": "three-stage-source-manifest-v2",
+  "sources": {
+    "NEON_ppe2_vertc_parmfile": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/NEON_ppe2_vertc_parmfile",
+      "sha256": "77faf93901e6cb0d7a8d8f31ed161161d573ac26f12515b36e61f979ecea87bf",
+      "size_bytes": 477
+    },
+    "SAMPLING.md": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/SAMPLING.md",
+      "sha256": "8e3b20ab195ee243636e6b5c8d7e9c459ec81e2671ebfd050d66a95634d9edde",
+      "size_bytes": 7961
+    },
+    "sobol18_1024.txt": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/sobol18_1024.txt",
+      "sha256": "fc5524902e98b801f5130147779eb38f44695143b1f30e10555e7a8156905b23",
+      "size_bytes": 283090
+    },
+    "sobol18_1024_meta.json": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/sobol18_1024_meta.json",
+      "sha256": "b4f155806042e11e4f7de68f020bd4b2a3349dd1b2f24b48820b345ec49336db",
+      "size_bytes": 6876
+    },
+    "sobol18_1024_names.txt": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/sobol18_1024_names.txt",
+      "sha256": "828532016d779aafa817e0b3b11dee39544da9cd80f4ecb0e94182e41aed6abe",
+      "size_bytes": 121
+    },
+    "sobol18_1024_unit.txt": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/sobol18_1024_unit.txt",
+      "sha256": "18587ea351008ba4eff6f6b68ed83a619bd18c42ac6f3118cdea2e170185addc",
+      "size_bytes": 276456
+    }
+  }
+}

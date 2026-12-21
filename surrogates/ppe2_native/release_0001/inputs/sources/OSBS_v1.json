@@ -1,0 +1,576 @@
+{
+  "dataset_id": "NEON_ppe2_vertc",
+  "flux_unit_provenance": {
+    "factor": 86400,
+    "historical_contract": "Iter001 GPP/SR postprocessed units gC/m^2/day",
+    "input_units": "gC/m^2/s",
+    "postprocessing_frequency": "hourly",
+    "raw_history_files_transferred": false,
+    "repository_code": [
+      "model_ELM/postprocess.py",
+      "manage_postproc.py",
+      "model_ELM/set_histvars.py"
+    ],
+    "stored_units": "gC/m^2/day"
+  },
+  "raw_forcing_files": [
+    "forcing_raw/OSBS/2018-01.nc",
+    "forcing_raw/OSBS/2018-02.nc",
+    "forcing_raw/OSBS/2018-03.nc",
+    "forcing_raw/OSBS/2018-04.nc",
+    "forcing_raw/OSBS/2018-05.nc",
+    "forcing_raw/OSBS/2018-06.nc",
+    "forcing_raw/OSBS/2018-07.nc",
+    "forcing_raw/OSBS/2018-08.nc",
+    "forcing_raw/OSBS/2018-09.nc",
+    "forcing_raw/OSBS/2018-10.nc",
+    "forcing_raw/OSBS/2018-11.nc",
+    "forcing_raw/OSBS/2018-12.nc",
+    "forcing_raw/OSBS/2019-01.nc",
+    "forcing_raw/OSBS/2019-02.nc",
+    "forcing_raw/OSBS/2019-03.nc",
+    "forcing_raw/OSBS/2019-04.nc",
+    "forcing_raw/OSBS/2019-05.nc",
+    "forcing_raw/OSBS/2019-06.nc",
+    "forcing_raw/OSBS/2019-07.nc",
+    "forcing_raw/OSBS/2019-08.nc",
+    "forcing_raw/OSBS/2019-09.nc",
+    "forcing_raw/OSBS/2019-10.nc",
+    "forcing_raw/OSBS/2019-11.nc",
+    "forcing_raw/OSBS/2019-12.nc",
+    "forcing_raw/OSBS/2020-01.nc",
+    "forcing_raw/OSBS/2020-02.nc",
+    "forcing_raw/OSBS/2020-03.nc",
+    "forcing_raw/OSBS/2020-04.nc",
+    "forcing_raw/OSBS/2020-05.nc",
+    "forcing_raw/OSBS/2020-06.nc",
+    "forcing_raw/OSBS/2020-07.nc",
+    "forcing_raw/OSBS/2020-08.nc",
+    "forcing_raw/OSBS/2020-09.nc",
+    "forcing_raw/OSBS/2020-10.nc",
+    "forcing_raw/OSBS/2020-11.nc",
+    "forcing_raw/OSBS/2020-12.nc",
+    "forcing_raw/OSBS/2021-01.nc",
+    "forcing_raw/OSBS/2021-02.nc",
+    "forcing_raw/OSBS/2021-03.nc",
+    "forcing_raw/OSBS/2021-04.nc",
+    "forcing_raw/OSBS/2021-05.nc",
+    "forcing_raw/OSBS/2021-06.nc",
+    "forcing_raw/OSBS/2021-07.nc",
+    "forcing_raw/OSBS/2021-08.nc",
+    "forcing_raw/OSBS/2021-09.nc",
+    "forcing_raw/OSBS/2021-10.nc",
+    "forcing_raw/OSBS/2021-11.nc",
+    "forcing_raw/OSBS/2021-12.nc",
+    "forcing_raw/OSBS/2022-01.nc",
+    "forcing_raw/OSBS/2022-02.nc",
+    "forcing_raw/OSBS/2022-03.nc",
+    "forcing_raw/OSBS/2022-04.nc",
+    "forcing_raw/OSBS/2022-05.nc",
+    "forcing_raw/OSBS/2022-06.nc",
+    "forcing_raw/OSBS/2022-07.nc",
+    "forcing_raw/OSBS/2022-08.nc",
+    "forcing_raw/OSBS/2022-09.nc",
+    "forcing_raw/OSBS/2022-10.nc",
+    "forcing_raw/OSBS/2022-11.nc",
+    "forcing_raw/OSBS/2022-12.nc",
+    "forcing_raw/OSBS/2023-01.nc",
+    "forcing_raw/OSBS/2023-02.nc",
+    "forcing_raw/OSBS/2023-03.nc",
+    "forcing_raw/OSBS/2023-04.nc",
+    "forcing_raw/OSBS/2023-05.nc",
+    "forcing_raw/OSBS/2023-06.nc",
+    "forcing_raw/OSBS/2023-07.nc",
+    "forcing_raw/OSBS/2023-08.nc",
+    "forcing_raw/OSBS/2023-09.nc",
+    "forcing_raw/OSBS/2023-10.nc",
+    "forcing_raw/OSBS/2023-11.nc",
+    "forcing_raw/OSBS/2023-12.nc",
+    "forcing_raw/OSBS/2024-01.nc",
+    "forcing_raw/OSBS/2024-02.nc",
+    "forcing_raw/OSBS/2024-03.nc",
+    "forcing_raw/OSBS/2024-04.nc",
+    "forcing_raw/OSBS/2024-05.nc",
+    "forcing_raw/OSBS/2024-06.nc",
+    "forcing_raw/OSBS/2024-07.nc",
+    "forcing_raw/OSBS/2024-08.nc",
+    "forcing_raw/OSBS/2024-09.nc",
+    "forcing_raw/OSBS/2024-10.nc",
+    "forcing_raw/OSBS/2024-11.nc",
+    "forcing_raw/OSBS/2024-12.nc"
+  ],
+  "raw_forcing_sources": [
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2018-01.nc",
+      "sha256": "e657c626b6da01f37f7e613955273458125cdec1266cf4ae998ddfab07a99218",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2018-02.nc",
+      "sha256": "0997fec2aac77dd81150ee47316b854a6f2d37593127552f4f71435a1903c7aa",
+      "size_bytes": 139120
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2018-03.nc",
+      "sha256": "132a7cb6c88cefa47395a93e2a7ac098b43843459b8d28b35aa13a66bbfa0fce",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2018-04.nc",
+      "sha256": "f748cc99c3f11710fdacac5a4997aaa7c128c04dbab2d7ae384861ffa29ea9a6",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2018-05.nc",
+      "sha256": "837f2db128346890f9286353945b545c5ee57ea75e9da0c609d7b20f5f2b5830",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2018-06.nc",
+      "sha256": "e2a0c4c280c79cfeb70d63fed460d9c7a300cf514ae274aefe47cc13e7704db1",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2018-07.nc",
+      "sha256": "fe1e77599da37b048667c89419e8c005f65a8ef6058316d25f75331f4f099c50",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2018-08.nc",
+      "sha256": "a79823401fbd55698470644e554a36ad1be1b9a5bec1c9d040748015c1086137",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2018-09.nc",
+      "sha256": "83c6567977b3709efac658e00704a93efd933896a910d5fe425a0862d11c9f49",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2018-10.nc",
+      "sha256": "0bfe33852f196d56536118790e47142b558a63eb2fa854d5470abe5c7e0c5037",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2018-11.nc",
+      "sha256": "c4927ca2e191f5cb1a0503c84488acd703abdd946a5b3d74f30669c2087889f4",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2018-12.nc",
+      "sha256": "044ce3efd4354403e0ff7ccce1e898942362487f20a00556aaa734ebb0f0a59a",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2019-01.nc",
+      "sha256": "e3b1a8d9e3527fd2e7b63aaca2755238259febe88d7499246e0e13382fe95cc2",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2019-02.nc",
+      "sha256": "f16caa24c6c65f7548a378101d4a5cc34c85742a17f8336eddbddda88a7d77bd",
+      "size_bytes": 139120
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2019-03.nc",
+      "sha256": "3ced254ff05738b38f8a144c4aa8597bc3c34331ee9cc022bba09cc7a71f85b6",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2019-04.nc",
+      "sha256": "8cbc03c131e6643ed3fadcdb5a53d720289ae0f8fa3a098a067880a689791286",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2019-05.nc",
+      "sha256": "47789a8fedebb0b91e95bae0b57fe28a55e2f5f5e32c5ab7abfa139aedd5ed22",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2019-06.nc",
+      "sha256": "106c69911ef0175deabbf39af7726f1f889d69a90fbd7f68c99e866c9ca767f7",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2019-07.nc",
+      "sha256": "027d360209ebd0b36db82eb94067274c501cf5df1ef7d1a3c82e95aa66e19ca6",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2019-08.nc",
+      "sha256": "9b92c5764139ae3e4baff5c4dfcacb7cd31f1fdb284e6f388eac63e64e73b2fa",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2019-09.nc",
+      "sha256": "0847fd0422e30e2124899cc8c327abbba8a3b7cb578f870bc936c14695f8c5bf",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2019-10.nc",
+      "sha256": "83d4d96311be102ffb81f4190eaae54e7d8648cdfc0999311127bf1742c573dd",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2019-11.nc",
+      "sha256": "3ea6e816a53f0ae91fdb2e70d66705d1cf9fb2a98c7e405500645c5a270c0032",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2019-12.nc",
+      "sha256": "6d71299aab672dd0f0e4bb006c40644a4a319d78315edaf1fe87c380aca0b0d8",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2020-01.nc",
+      "sha256": "e3684f771eab7297cc23f958a1251e75b3e66946496e5c82ca5ad49e8ff70e18",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2020-02.nc",
+      "sha256": "b351b78fdc184caf5b9e4df3353c855e529701604e2e6b7a1b3739586d317a3c",
+      "size_bytes": 143920
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2020-03.nc",
+      "sha256": "b4fcba223e7ae4f70bf9649885d30d24840839d04f44ab6acbc63ec9ea7ca6eb",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2020-04.nc",
+      "sha256": "ddf84b3d05063687463391f3706c75d9b7b9162131941b40f463c41a55d0ab6a",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2020-05.nc",
+      "sha256": "95d3fd6a69eb6610dd76b24591a0804edc053b6ecbb47128b10e05c9955e7c55",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2020-06.nc",
+      "sha256": "a2c3bc12aca40cafdab62e7de8748884512b582ed28e5a68d5f1996daf7a3eee",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2020-07.nc",
+      "sha256": "3ed8d3621e922c013f0128e4e7dd220b5d317ff04b4d4ed2241764bd81e62e3c",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2020-08.nc",
+      "sha256": "99ff0b557175a9b33b6b4999ac3e1315a30d86d98b9eaba58cccbc1e0a626e88",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2020-09.nc",
+      "sha256": "94c3027c45a40d6fbefc5b9eb5b1f439769dd47122241589781fc15a7bed3f0c",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2020-10.nc",
+      "sha256": "04ad3fb1159799fd7af8e9f63f5869d7fe9f0604fe931f83bc2d1d04fc4d94cf",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2020-11.nc",
+      "sha256": "927d94533fd0ee3a86ad465a5b069d53319cf6f58530af3445ce72e1a3f441dc",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2020-12.nc",
+      "sha256": "eef56d85111f8aac03197316e1c9daa558bb2f21e08dbcb022cec4293b693d02",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2021-01.nc",
+      "sha256": "2ae9bc3be610c9046702a93fbdeefda514136570403fa9086346a0b2fec210c2",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2021-02.nc",
+      "sha256": "9bdaa853326a5f4cad95d38c437cc5b0ebd3df2079c1d1ff6b4b99fa9e21ac5b",
+      "size_bytes": 139120
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2021-03.nc",
+      "sha256": "5320c5175c2a6b79b45517da71e856cb596dd1a2769ca58995abe7a75848d59c",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2021-04.nc",
+      "sha256": "4fcfb242f423388856efb28bf38e25d68fbcaa0b615c7a32416c6a87b0b8b67f",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2021-05.nc",
+      "sha256": "02b3c38aed99a768b7c50dc0029c997f49e2462b162c09ff8d8e90953497bf5e",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2021-06.nc",
+      "sha256": "651cc8fdd871125eebfa8b4018fcff3b3f82a0ca77d878832620375a4a7f8456",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2021-07.nc",
+      "sha256": "a7206cbfec53c4031d5ba24a400a495754e5bea2f413f27284d52bf6bccc490f",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2021-08.nc",
+      "sha256": "062581a3afce6ccd9909e49e4d978cdb43767dee20dc7722a9d96dd4244ccd0d",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2021-09.nc",
+      "sha256": "9f1220850766eaca06cf3056e7fb4adcb1595e32475a2f09c4845ab472096027",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2021-10.nc",
+      "sha256": "3f5a81cb41dc1943f9349ec84b96a7af2c007bede47c8df6aead6ed50845b6df",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2021-11.nc",
+      "sha256": "49d2b4093483170e2c8a8a8374e1496a6b1603802e172444bfd086bd6611e95d",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2021-12.nc",
+      "sha256": "c2362cf4b7c055689b5d603b15f77cd560c380be8055240b85dd56ed97ddaaa9",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2022-01.nc",
+      "sha256": "450e422070f0c527fa292525f1723b5c1a8236be8c787287ea698dcbec814353",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2022-02.nc",
+      "sha256": "e1065988b7737f47c0f5c7b4ee84fa2e8001a68034392eb01f382935c2a59f0a",
+      "size_bytes": 139120
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2022-03.nc",
+      "sha256": "cc7b92d9a49fa92a10333c34d55d58e622bc7ce00aeca3c432148e402ee79fb0",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2022-04.nc",
+      "sha256": "b1717876090117383b881cd84797b23083f10be7840ad5e841d48fd2d736d2e8",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2022-05.nc",
+      "sha256": "c5c2204608a5ac7642761c5da90e65904fcc25aff1290eab7ba0b100cbcbc720",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2022-06.nc",
+      "sha256": "05e8c04843306c1bf593ccba59152a3a3ae1150325267a5d4bd613553d06bf9e",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2022-07.nc",
+      "sha256": "a60cfba9453310982c13ad3f42c389b34fd5063397bafc0f73b60f8a4cd1e6d4",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2022-08.nc",
+      "sha256": "7bfe874cffdf991f928bd41e5f67e0944390642d5c03af9c7dd3eeaf81d205ff",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2022-09.nc",
+      "sha256": "ab971b54f5800bbe76c52f17cf0ea2dfd2dae08196b7cab304f276de9bba78f9",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2022-10.nc",
+      "sha256": "eba1f13cd70e698192c7473d45167363eae635a8c9a83bbd2b11e3f1e32e938e",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2022-11.nc",
+      "sha256": "a96d014e0e0d7ac4cd14c47764490529905d694d322e59f93d82f2ff305a0cb8",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2022-12.nc",
+      "sha256": "41c4167fd302b1ab1f64cea247320d591db9792697979d04efcc57a35bb08906",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2023-01.nc",
+      "sha256": "c6320e5b0c6d65dff5e9daaf83b197fddc3f175c9287ce5c8f78f9b57e474a0c",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2023-02.nc",
+      "sha256": "a60b8b9066967f1ac16b6a3e94067b7f6580aafe2feb2de71193ed11ecad753e",
+      "size_bytes": 139120
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2023-03.nc",
+      "sha256": "670178e80b89553133cca2874a1d512b907e16858c8a2dba4ac89636b95f4d0d",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2023-04.nc",
+      "sha256": "3f1a49174f9a1f2e498d24dc6064ce902634c2fc9aeb0998587b90606e630aad",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2023-05.nc",
+      "sha256": "ddc4c1e50d4b7bca1bda077293515666b32e7a3b22313e4b4bc1c5189d097324",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2023-06.nc",
+      "sha256": "f85ef6d3020dfe822e3989933e82e94c8b85aaa362f8fb6c9f7139c1774a2310",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2023-07.nc",
+      "sha256": "7fcbf38bb76a1399c1c1bf607630c679842ca586c26c92cb4da4527f06a3ea56",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2023-08.nc",
+      "sha256": "d0033989199fa2f629fa79a0ff44c93ab305861d3fe1ac971fafce9151aee142",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2023-09.nc",
+      "sha256": "e8fecc914bb65aafe10e35f7fbc4d054581292e4ead8326ca1a789310a4781f3",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2023-10.nc",
+      "sha256": "5ee8138954c1a3ca379fae4be61714191ff537de8dc8208d246627a0962d97b6",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2023-11.nc",
+      "sha256": "ab0936d3b358e985cbb397583e7863faea05b3398b7e6fe217f1369708f01f94",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2023-12.nc",
+      "sha256": "c97131f4d1e46a3769c2a2f68a80f54300f3c50893cb17dfe78c8a0032954f87",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2024-01.nc",
+      "sha256": "edabd6d5aaf18ba4f238c7a7ce147ea81ffac31309ad5825756d428dafc79aa5",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2024-02.nc",
+      "sha256": "d21013fb7068e47d0e2836c18121dd148e01a9a09fb70968f13626a5152aa536",
+      "size_bytes": 143920
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2024-03.nc",
+      "sha256": "009c5289503b3762f655465bf6258692b51036c0fb114b55ce6e0ae807ac097d",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2024-04.nc",
+      "sha256": "753e15cc1140ed95013e6fa7f5e756fdcddc3de4175c801a0c8ad34767de2a6c",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2024-05.nc",
+      "sha256": "2abab094bba2d0bf688f59d864decc3a82f2f936afa6261d662403b8687f2761",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2024-06.nc",
+      "sha256": "95a42d05dba7ace8d1da119161196f87eccba2ff3f7f27d762c88d5170b4f947",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2024-07.nc",
+      "sha256": "04554199fea7e4891b43345b1a2640ed70c0fb7985c464c4debd230fcf72b85f",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2024-08.nc",
+      "sha256": "0f538339914815436c8a3c95409e73f94390935bbdd069353c6251775b3662f9",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2024-09.nc",
+      "sha256": "f1f045f01b9ad43240328c016f59ff83b58564dbf023bb1eee1f8ac97b9206ec",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2024-10.nc",
+      "sha256": "15559bbf1468af5ce9ff9e47ec2e5b34033625945eb7bcf0e3dc234b2310ca5d",
+      "size_bytes": 153520
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2024-11.nc",
+      "sha256": "5b77c5cb962fda9e8d0155f225c3d53bb6ed94afa518142e0d39d90eca1d5dec",
+      "size_bytes": 148720
+    },
+    {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/1x1pt_OSBS/CLM1PT_data/2024-12.nc",
+      "sha256": "52f760ec5adb2ba2d6f2282544e2a1d37dcf5af0ebcb319c1eae42b399e00832",
+      "size_bytes": 153520
+    }
+  ],
+  "resolved_time": {
+    "flux_shape": {
+      "GPP": [
+        61320,
+        1024
+      ],
+      "SR": [
+        61320,
+        1024
+      ]
+    },
+    "hour_count": 61320,
+    "member_count": 1024,
+    "member_mapping": "postprocess.py output[:,ens_num-1] = values_out",
+    "model_hours": 60600,
+    "model_window": [
+      720,
+      61320
+    ],
+    "origin": "2018-01-01T00:00:00",
+    "site": "OSBS"
+  },
+  "schema": "three-stage-source-manifest-v2",
+  "site": "OSBS",
+  "sources": {
+    "config": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/OSBS/config/OSBS_ppe2_vertc.cfg",
+      "sha256": "bf803d18abdf468def6cdec7b88722d86495cd18049471fe7bf3630fbcb86b11",
+      "size_bytes": 3511
+    },
+    "spinup": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/spinup_preprocessing/OSBS/OSBS_spinup_preprocessing.nc",
+      "sha256": "f02c7e69671f8ab83924282d7b5d6f54b69005f64ba43dc0ec323259bf4d73fd",
+      "size_bytes": 327631
+    },
+    "spinup_preprocessing": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/spinup_preprocessing/OSBS/OSBS_spinup_preprocessing.nc",
+      "path": "auxiliary/OSBS_spinup_preprocessing.nc",
+      "sha256": "f02c7e69671f8ab83924282d7b5d6f54b69005f64ba43dc0ec323259bf4d73fd",
+      "size_bytes": 327631
+    },
+    "surface": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/surfdata_1x1_NEON_OSBS_hist_2000_c260408.nc",
+      "sha256": "553e8c331d61ad58cc0491f92e3ba25ed3f397abd675f4d9f749d2c44b2b2eba",
+      "size_bytes": 70900
+    },
+    "transient": {
+      "origin_path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/pkfiles/OSBS_ppe2_vertc_I20TRCNPRDCTCBC.pkl",
+      "sha256": "9703306bd1014621ca892dcfb446c3ff7660539c30fdbb39999fa03ea88e9db4",
+      "size_bytes": 18586982470
+    }
+  }
+}
