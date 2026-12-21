@@ -2,13 +2,13 @@
 
 This area holds reusable observation products, their concise source/method descriptions, and complete identified calibration observation releases. Start with [OBSERVATION_INVENTORY.md](OBSERVATION_INVENTORY.md) for the known storage locations and derivation notes.
 
-**Availability:** the inventory and the [soil C/N table and description](soil_cn/README.md) are published in the hub. Other families remain documented holdings pending payload preparation; their locations have not been newly audited.
+**Availability:** the inventory and the [soil C/N table and description](soil_cn/README.md) are published in the hub. Additional families are included incrementally below; unlinked families remain pending.
 
 ## Retained product families
 
 | Family | What to add | Preparation reference |
 | --- | --- | --- |
-| SR extracted using neonSoilFlux | Final yearly `<SITE>_<YEAR>_hourly_gC_allpos.csv` and one family description | Inventory Section 2; retain the unconfirmed Marshall-source qualification |
+| [SR extracted using neonSoilFlux](sr_neonsoilflux/README.md) | 40 unchanged yearly CSVs for nine sites, 142,817,503 bytes, with coverage and method description | Inventory Section 2; inspected December 21, 2026 |
 | SR processed using NEON_data_process | Final `<SITE>_cdo_merge.nc` and one family description | Inventory Section 3; record Bayesian processing and Tianyi's manual time-axis merge |
 | NCAR–NEON v4 evaluation data | Source/version description and useful processed hourly/annual products | Inventory Sections 5–6; catalog availability and valid observation coverage are different |
 | [Soil C/N](soil_cn/README.md) | Included: unchanged nine-site integrated-stock CSV and source/method description | Inventory Section 7; Puma source verified December 21, 2026 |

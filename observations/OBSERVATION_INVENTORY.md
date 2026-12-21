@@ -4,7 +4,7 @@
 
 **Intended hub location:** `observations/OBSERVATION_INVENTORY.md`.
 
-This is a compact guide to the observation products we can locate and use. It records the files to retain, where they are stored and how they were derived. Tianyi has confirmed the source/storage information below. The supplied source catalog and linked code were inspected; HPC directories and data payloads were not accessed or copied into the hub during that December 20 inventory. On December 21, 2026, the Puma soil C/N table, script and nine relevant source tables were inspected and the unchanged stock CSV and description were published in the hub; other families retain the earlier evidence dates and limitations.
+This is a compact guide to the observation products we can locate and use. It records the files to retain, where they are stored and how they were derived. Tianyi has confirmed the source/storage information below. The supplied source catalog and linked code were inspected; HPC directories and data payloads were not accessed or copied into the hub during that December 20 inventory. On December 21, 2026, the Puma soil C/N table, script and nine relevant source tables were inspected and the unchanged stock CSV and description were published in the hub; subsequent family inspections are dated in their sections below.
 
 ## 1. Observation products in scope
 
@@ -21,6 +21,8 @@ Useful small observation copies can remain with their calibration/experiment res
 The nine sites are **ABBY, JERC, OSBS, RMNP, SOAP, TALL, TEAK, WREF and YELL**. Tianyi confirms yearly SR input data and merged SR products for all nine. The ABBY SR example covers 2019–2021; actual coverage of each retained product comes from its files. Catalog coverage for evaluation data is recorded separately below.
 
 ## 2. SR extracted using neonSoilFlux
+
+**December 21, 2026 payload inspection:** [SR extracted using neonSoilFlux](sr_neonsoilflux/README.md) included in this record. 40 unchanged yearly CSVs for nine sites, 142,817,503 bytes, with coverage and method description. Existing scientific definitions and historical provenance qualifications are preserved.
 
 | Description | Current information |
 | --- | --- |
@@ -165,4 +167,4 @@ An experiment's input description needs only the source/version, actual forcing 
 
 For each retained observation family, copy the agreed useful final files and provide one short README stating purpose, sites/time coverage, actual variables/units, source locations, derivation and material provenance limitations. Existing calibration releases keep their own descriptions. No additional report or per-intermediate registry is needed.
 
-The observation source inventory and forcing/surface ownership are accepted. Observation products belong in the observations area; atmospheric forcing and generated surface inputs are documented with model experiments, with shared-source cross-references. Hub preparation can proceed incrementally. Exact payload preparation and any readily recoverable metadata can be completed incrementally through the agreed contribution process; the December 20 inventory itself transferred no payload. The unchanged stock CSV and description were published in the December 21 soil contribution; all other families remain pending.
+The observation source inventory and forcing/surface ownership are accepted. Observation products belong in the observations area; atmospheric forcing and generated surface inputs are documented with model experiments, with shared-source cross-references. Hub preparation can proceed incrementally. Exact payload preparation and any readily recoverable metadata can be completed incrementally through the agreed contribution process; the December 20 inventory itself transferred no payload. The unchanged stock CSV and description were published in the December 21 soil contribution; additional included families and remaining limitations are recorded in their dated sections above.
