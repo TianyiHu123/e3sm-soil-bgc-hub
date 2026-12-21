@@ -2,7 +2,7 @@
 
 This hub connects observations, ELM experiments, surrogate releases, calibration results and scientific writing. Its purpose is to make the project's scientific evidence easy to find, interpret and reuse for analysis, manuscripts and presentations.
 
-**Starter prepared December 20, 2026.** This copy contains the agreed structure, observation inventory and reporting templates. Scientific data, trained models and completed result packages have not been copied into it. Repository setup and publication remain to be done.
+**Initial structure published December 21, 2026.** The [GitHub hub](https://github.com/TianyiHu123/e3sm-soil-bgc-hub/tree/main) is established with the agreed structure, observation inventory and reporting templates. Scientific products are being prepared incrementally; the overview records their current availability and preparation priorities.
 
 ## Start here
 
@@ -24,6 +24,6 @@ The hub retains released stages and scientific results. Development iterations a
 - [Reporting templates](templates/README.md) provide the agreed scientific content for each kind of retained result.
 - [STARTING_CHATS.md](STARTING_CHATS.md) contains the topic-chat starting prompt, coordination opening note and a worked example.
 
-When adopting this starter, integrate its contents into the intended hub repository while preserving any existing files. Update the setup status here and in the overview after the repository is established. Populate the five areas incrementally; an area with a scope note and no data is an intentional starting state.
+Work from the current shared repository and follow the synchronization and delivery rules in AGENTS.md. Populate the five areas incrementally; an area with a scope note and no data is an intentional starting state.
 
 The detailed [organization checkpoint](https://chatgpt.com/library?file_id=libfile_e92f1e7aea488191a28b136f230e04bd&account_id=personal) records the design discussion. It is a supporting reference; ordinary hub use starts with this README and the overview.

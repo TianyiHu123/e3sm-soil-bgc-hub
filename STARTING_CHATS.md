@@ -2,7 +2,7 @@
 
 Continue a focused chat while its objective remains coherent through routine iterations, new results or document revisions. Start a dedicated chat for a substantially different question/work phase, or a fresh continuation when accumulated assumptions and versions make the existing discussion difficult to navigate. Renew the coordination chat on the same basis; a release or iteration does not automatically require a new chat.
 
-Read [OVERVIEW.md](OVERVIEW.md), the relevant area and result records, and the owning repository's current technical context when applicable. The opening message supplies the immediate task, exact inputs and recent context not yet recorded there. Replace the bracketed fields below; omit optional fields that add no useful context. Until the repository is established, use the [organization checkpoint](https://chatgpt.com/library?file_id=libfile_e92f1e7aea488191a28b136f230e04bd&account_id=personal) and accessible source records.
+Read [OVERVIEW.md](OVERVIEW.md), the relevant area and result records, and the owning repository's current technical context when applicable. The opening message supplies the immediate task, exact inputs and recent context not yet recorded there. Replace the bracketed fields below; omit optional fields that add no useful context. Use the current shared hub records for coordination; consult the [organization checkpoint](https://chatgpt.com/library?file_id=libfile_e92f1e7aea488191a28b136f230e04bd&account_id=personal) when the earlier design rationale is needed.
 
 ## General starting prompt
 
@@ -64,8 +64,10 @@ Start with:
 1. Project hub overview: [HUB_OVERVIEW_URL]
 2. Relevant workstream records, specifications or decision references: [LINKS]
 
-Until the hub is established, use PROJECT_ORGANIZATION.md as the
-organization checkpoint.
+The hub is published at:
+https://github.com/TianyiHu123/e3sm-soil-bgc-hub/tree/main
+Use its current shared records for coordination; PROJECT_ORGANIZATION.md
+remains the supporting design checkpoint.
 
 Current coordination question: [QUESTION_OR_REVIEW_FOCUS]
 Affected workstreams and recent context: [OPTIONAL_NOTE]
