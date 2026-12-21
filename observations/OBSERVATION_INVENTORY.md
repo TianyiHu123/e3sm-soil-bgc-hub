@@ -1,6 +1,6 @@
 # Observation data inventory
 
-**Scope and model-input ownership accepted: December 20, 2026. Publication status updated: December 21, 2026.** Soil C/N is published; the four remaining agreed families are included in this record with their existing definitions and limitations.
+**Scope and model-input ownership accepted: December 20, 2026. Publication and coordination review completed: December 21, 2026.** All five agreed existing families are published with their original definitions and limitations. The [observation index](README.md) records the review scope; subsequent publication work moves to native and fixed-EFC PPE2 surrogates.
 
 **Intended hub location:** `observations/OBSERVATION_INVENTORY.md`.
 
@@ -22,7 +22,7 @@ The nine sites are **ABBY, JERC, OSBS, RMNP, SOAP, TALL, TEAK, WREF and YELL**. 
 
 ## 2. SR extracted using neonSoilFlux
 
-**December 21, 2026 payload inspection:** [SR extracted using neonSoilFlux](sr_neonsoilflux/README.md) included in this record. 40 unchanged yearly CSVs for nine sites, 142,817,503 bytes, with coverage and method description. Existing scientific definitions and historical provenance qualifications are preserved.
+**December 21, 2026 payload inspection:** [SR extracted using neonSoilFlux](sr_neonsoilflux/README.md) published in the hub. 40 unchanged yearly CSVs for nine sites, 142,817,503 bytes, with coverage and method description. Existing scientific definitions and historical provenance qualifications are preserved.
 
 | Description | Current information |
 | --- | --- |
@@ -48,7 +48,7 @@ The nine sites are **ABBY, JERC, OSBS, RMNP, SOAP, TALL, TEAK, WREF and YELL**. 
 
 ## 3. SR processed using NEON_data_process
 
-**December 21, 2026 payload inspection:** [SR processed using NEON_data_process](sr_processed/README.md) included in this record. Nine unchanged merged NetCDFs, 6,823,329 bytes; both recorded source copies byte-identical. Existing scientific definitions and historical provenance qualifications are preserved.
+**December 21, 2026 payload inspection:** [SR processed using NEON_data_process](sr_processed/README.md) published in the hub. Nine unchanged merged NetCDFs, 6,823,329 bytes; both recorded source copies byte-identical. Existing scientific definitions and historical provenance qualifications are preserved.
 
 | Description | Current information |
 | --- | --- |
@@ -86,7 +86,7 @@ Keep this source reference once. Each retained product records the collection/ve
 
 ## 6. NCAR–NEON evaluation data — v4
 
-**December 21, 2026 payload inspection:** [NCAR–NEON v4 evaluation data](ncar_neon_v4/README.md) included in this record. Nine hourly NetCDFs and nine annual CSVs, 26,153,716 bytes, unchanged; variable-specific valid coverage documented. Existing scientific definitions and historical provenance qualifications are preserved.
+**December 21, 2026 payload inspection:** [NCAR–NEON v4 evaluation data](ncar_neon_v4/README.md) published in the hub. Nine hourly NetCDFs and nine annual CSVs, 26,153,716 bytes, unchanged; variable-specific valid coverage documented. Existing scientific definitions and historical provenance qualifications are preserved.
 
 | Description | Confirmed information |
 | --- | --- |
@@ -130,7 +130,7 @@ Source references: [calibration source inventory](https://github.com/TianyiHu123
 
 ## 8. Released calibration observations and supporting copies
 
-**December 21, 2026 payload inspection:** [Calibration observation releases](calibration_releases/README.md) included in this record. Complete release_0001, release_0002 and release_0003 trees, including uncertainty/operator arrays and companion metadata; byte comparisons and original manifests passed. Existing scientific definitions and historical provenance qualifications are preserved.
+**December 21, 2026 payload inspection:** [Calibration observation releases](calibration_releases/README.md) published in the hub. Complete release_0001, release_0002 and release_0003 trees, including uncertainty/operator arrays and companion metadata; byte comparisons and original manifests passed. Existing scientific definitions and historical provenance qualifications are preserved.
 
 Keep the existing agreement to retain complete identified calibration observation releases:
 
@@ -173,4 +173,4 @@ An experiment's input description needs only the source/version, actual forcing 
 
 For each retained observation family, copy the agreed useful final files and provide one short README stating purpose, sites/time coverage, actual variables/units, source locations, derivation and material provenance limitations. Existing calibration releases keep their own descriptions. No additional report or per-intermediate registry is needed.
 
-The observation source inventory and forcing/surface ownership are accepted. Observation products belong in the observations area; atmospheric forcing and generated surface inputs are documented with model experiments, with shared-source cross-references. Hub preparation can proceed incrementally. Exact payload preparation and any readily recoverable metadata can be completed incrementally through the agreed contribution process; the December 20 inventory itself transferred no payload. The unchanged stock CSV and description were published in the December 21 soil contribution; additional included families and remaining limitations are recorded in their dated sections above.
+The observation source inventory and forcing/surface ownership are accepted. Observation products belong in the observations area; atmospheric forcing and generated surface inputs are documented with model experiments, with shared-source cross-references. The December 20 inventory itself transferred no payload. All five agreed existing families were subsequently published and passed coordination's publication review on December 21. Their source inspections and remaining limitations are recorded in the dated sections above. Future additions and scientific revisions continue incrementally through the agreed contribution process.
