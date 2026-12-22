@@ -2,7 +2,15 @@
 
 This area holds meaningful optimization checkpoints: the question being tested, surrogate and observation identities, likelihood/prior design, selected parameter solutions, readable evidence and scientific conclusions. Use [calibration_result.md](../templates/calibration_result.md).
 
-**Availability:** the standards are documented; no study package, parameter export, plotting bundle or chain has been added to this starter.
+**Availability:** no calibration study package, parameter export or plotting bundle has yet been added to the hub. Full chains remain on HPC by design.
+
+## Current publication priority
+
+Prepare the existing **native ELM PPE2 four-site Iter015 calibration candidate result** for ABBY, JERC, OSBS and SOAP on Puma. The [completed source summary](https://github.com/TianyiHu123/elm-olmt/blob/b12308822574510f58a534e90975b0abc892c6b4/development/mcmc_optimization/summaries/iter015/summary.md) and [frozen production configuration](https://github.com/TianyiHu123/elm-olmt/blob/b12308822574510f58a534e90975b0abc892c6b4/development/mcmc_optimization/slurm/iter015/production_config.json) identify the run root, selected candidates and numerical policy. They are preparation leads; this source review does not establish a new HPC artifact audit.
+
+The package binds the [native surrogate release](../surrogates/ppe2_native/release_0001/README.md) to [calibration observation release_0003](../observations/calibration_releases/README.md). Preserve its actual three selected vectors/site, selection evidence, original uncertainty/operator terms and four-thread/chunk-16 calibration behavior. The result is a candidate release with scientific limitations; it does not establish posterior convergence or improved full-ELM performance. Resolve the [surrogate reporting-source publication item](../surrogates/README.md#publication-review) without changing the historical numerical products.
+
+**EFC MCMC is deferred until Session 2 surrogate extraction and Session 1 workflow improvements are complete**, as directed by Tianyi on December 21. Existing native-result publication proceeds using the frozen source and is not delayed by those development efforts.
 
 ## Unit of organization
 
