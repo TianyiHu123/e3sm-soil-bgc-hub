@@ -1,0 +1,966 @@
+{
+  "chains": 48,
+  "proposals": 6291456,
+  "runs": [
+    {
+      "site": "ABBY",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.7846717593969156,
+        "sr_rho": 0.9205927470414977,
+        "target_id": "L1"
+      },
+      "population_id": 0,
+      "seed": 152000,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/ABBY/L1/population_0/attempt_001",
+      "sample_report_sha256": "f61030e1be0ad716486cbf7ba9a51a231fbe93247ce84a7fb05534aa641ab22b",
+      "backend_sha256": "cb9b2c11a51c1976037e27902a8f05ce46adca74654dea4a7641dfada66bd394",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "ABBY",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.7846717593969156,
+        "sr_rho": 0.9205927470414977,
+        "target_id": "L1"
+      },
+      "population_id": 1,
+      "seed": 152001,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/ABBY/L1/population_1/attempt_001",
+      "sample_report_sha256": "d3a224e8fdb9b65e0579dcbe6accff169c184920270f82a05f5fc0245cd47198",
+      "backend_sha256": "f1e18db6edf9dfce6623af5f699e2f2a6f575403a4fb59ba21707195a221af70",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "ABBY",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.7846717593969156,
+        "sr_rho": 0.9205927470414977,
+        "target_id": "L1"
+      },
+      "population_id": 2,
+      "seed": 152002,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/ABBY/L1/population_2/attempt_001",
+      "sample_report_sha256": "6c9dd116edde3bd8bd2cc18762b38e2d2d471f8d1a7698c28e09e16343f57a81",
+      "backend_sha256": "4072cb0aa0938e26b58998968b506eb7675f8fabfbfa77002c501b585b6bed3e",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "ABBY",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.7846717593969156,
+        "sr_rho": 0.9205927470414977,
+        "target_id": "L1"
+      },
+      "population_id": 3,
+      "seed": 152003,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/ABBY/L1/population_3/attempt_001",
+      "sample_report_sha256": "1a5bbd7406206c593d17fce52797abd115850d88d6d929a444d8bbb80b5938d3",
+      "backend_sha256": "9724283cd75c57aadd7c5bc5d6881c4e35000ac10ab4e3d3a0fa7c919377d04f",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "ABBY",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.7846717593969156,
+        "sr_rho": 0.9205927470414977,
+        "target_id": "L1"
+      },
+      "population_id": 4,
+      "seed": 152004,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/ABBY/L1/population_4/attempt_001",
+      "sample_report_sha256": "d0904ec75bf64bf4e604619f8ce99d3d12ba4738ccdb2c640eafaf80ba294372",
+      "backend_sha256": "b46cd11c7df4cb69d8a9b71992c997986e4583ef270794deefc534fade5f575c",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "ABBY",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.7846717593969156,
+        "sr_rho": 0.9205927470414977,
+        "target_id": "L1"
+      },
+      "population_id": 5,
+      "seed": 152005,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/ABBY/L1/population_5/attempt_001",
+      "sample_report_sha256": "f7d1c5e9c6d8c72ea3da6c471ae7a108f85b195095413b06f57b9eb3b9c01d5e",
+      "backend_sha256": "e112c78e1a1ad64aa8fbba9368e056c5c28cba06513b26bd868da30b3894283c",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "ABBY",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 0,
+      "seed": 152100,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/ABBY/W8/population_0/attempt_001",
+      "sample_report_sha256": "b0dff1a3f6636ae025b07da6223d39f07bea6db25db8b306a61d8209b78326ce",
+      "backend_sha256": "332a20630b66921837fc77c3089cd8b57263ff5a3a8dc01135cf97e55793c7c7",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "ABBY",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 1,
+      "seed": 152101,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/ABBY/W8/population_1/attempt_001",
+      "sample_report_sha256": "7aa0bd8ba0ec6977395fb89d578a834cb364dc97a6fc2d8cfd0439ca76935e8b",
+      "backend_sha256": "52d6c7e1ce33f332505cac28f1dd84771fe4f94b195d3f5cbb6b1fd380b39cb0",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "ABBY",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 2,
+      "seed": 152102,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/ABBY/W8/population_2/attempt_001",
+      "sample_report_sha256": "89cba7180ec590440be98f982e3f902a39c1b0667657f4d8c1fab819319eb4a9",
+      "backend_sha256": "e077299a82e03fa90037e0754cf493579aaf786bd28c32322fbe26db37372494",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "ABBY",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 3,
+      "seed": 152103,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/ABBY/W8/population_3/attempt_001",
+      "sample_report_sha256": "8a7c784c3b38d297a3c1ccbf1c7c655aa2324f5e74f016d502ec8eb7909e703c",
+      "backend_sha256": "755e26965da4588bc3c7297b88779d797e6710d6a2d207da08cc9c35d9331c9a",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "ABBY",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 4,
+      "seed": 152104,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/ABBY/W8/population_4/attempt_001",
+      "sample_report_sha256": "24ba5e5d106b7c7d2bc6fff0d07536ac6ea05c262e2f5b56eb2c6422e0c3836d",
+      "backend_sha256": "5011fc4d6ced2ce7907ab98c29d48a55325d19e1be9f703127a7e2e433ee93f7",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "ABBY",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 5,
+      "seed": 152105,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/ABBY/W8/population_5/attempt_001",
+      "sample_report_sha256": "904240b5007ae69e92007cd85de1878f0d0eac7bca45585ec277a4a8b9f26b76",
+      "backend_sha256": "32bb6cf658ba0a6bbbf9702c79538cad68dfeacf5aa78154b2fd7df8b3b93140",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "JERC",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.7361955767489214,
+        "sr_rho": 0.9366354952066751,
+        "target_id": "L1"
+      },
+      "population_id": 0,
+      "seed": 153000,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/JERC/L1/population_0/attempt_001",
+      "sample_report_sha256": "47454ebbc0755d589629d167f048872611e8b86c8b8f5233f321cd970b9a8ef3",
+      "backend_sha256": "a0a2086e852d460b873cf975cbc994ed9fb717f7c8ad1762ad6a37be08f24166",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "JERC",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.7361955767489214,
+        "sr_rho": 0.9366354952066751,
+        "target_id": "L1"
+      },
+      "population_id": 1,
+      "seed": 153001,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/JERC/L1/population_1/attempt_001",
+      "sample_report_sha256": "026f5e0c6d6de8d4988e1364d8f0e0d92298bca8ecab3e6e0e0d6ace316159d6",
+      "backend_sha256": "f1736c0f4855e2f9498aa1a697037f4acd3d575a70852f446240245f1eb460b3",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "JERC",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.7361955767489214,
+        "sr_rho": 0.9366354952066751,
+        "target_id": "L1"
+      },
+      "population_id": 2,
+      "seed": 153002,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/JERC/L1/population_2/attempt_001",
+      "sample_report_sha256": "7ebc796a82d4a04b189e3a2d6a1db7a65189d92af931568c545fdce412f3bbad",
+      "backend_sha256": "c3769a76df68b3d62e52d6574f43802ea19e8e5cc615015296b2574fb903aa81",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "JERC",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.7361955767489214,
+        "sr_rho": 0.9366354952066751,
+        "target_id": "L1"
+      },
+      "population_id": 3,
+      "seed": 153003,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/JERC/L1/population_3/attempt_001",
+      "sample_report_sha256": "206e3c06d2a6b8bc9fd56e9b0ec9570be40937802b4e7fb7cdf7872a9d45fb0f",
+      "backend_sha256": "979cd073663b13b235709385b9ce830f0c9f7b1fac1402888787dd7e24737d2c",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "JERC",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.7361955767489214,
+        "sr_rho": 0.9366354952066751,
+        "target_id": "L1"
+      },
+      "population_id": 4,
+      "seed": 153004,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/JERC/L1/population_4/attempt_001",
+      "sample_report_sha256": "98cbe4789829e682c8910cb23acc8dfee645e084f5e4ab36a7250ad86956156e",
+      "backend_sha256": "63773bc2d2eff5e60059696960ee50a75757fe3b484b56f027ab661149a955f6",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "JERC",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.7361955767489214,
+        "sr_rho": 0.9366354952066751,
+        "target_id": "L1"
+      },
+      "population_id": 5,
+      "seed": 153005,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/JERC/L1/population_5/attempt_001",
+      "sample_report_sha256": "9325bd8bcee7c99c2cf606af8f09714de3b835b2c345cc29d8465e3a91650095",
+      "backend_sha256": "47cb7847cce36b686963d7b6577bba682e44bb5b8d45d846ab462b5152afdb8d",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "JERC",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 0,
+      "seed": 153100,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/JERC/W8/population_0/attempt_001",
+      "sample_report_sha256": "784086824998d500f4a6e7df1d9544e3d83ea95184deaed475764726e33a0d83",
+      "backend_sha256": "79f1cd81808687c0be4e655e426130d2eb02222a1a012ac8d7951f9bdeacba63",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "JERC",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 1,
+      "seed": 153101,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/JERC/W8/population_1/attempt_001",
+      "sample_report_sha256": "0d7912d7571a636f03cb3e84c61d0a124b359cff1c5da49f31c3469e2af36150",
+      "backend_sha256": "93246a9e54e6a9a91284d80a4c999f19071678fbfaa2a0ec9023aee9b5b29559",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "JERC",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 2,
+      "seed": 153102,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/JERC/W8/population_2/attempt_001",
+      "sample_report_sha256": "1e44d2741987a4078bb256de553252ddf2520f91e5101b39426f91687d71d1a7",
+      "backend_sha256": "48ace33ea1ffe3f76dca29e92c8d772a9c01b2e28a7a8e5db4322e013186a59a",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "JERC",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 3,
+      "seed": 153103,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/JERC/W8/population_3/attempt_001",
+      "sample_report_sha256": "06b056c029f3d4c656dbfe02c768031874382bde91374e03d63a9559da170e52",
+      "backend_sha256": "14c1289ac5a51929fe0c6845911b075d2a62339fa563cb3bd232fe512b2d8df8",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "JERC",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 4,
+      "seed": 153104,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/JERC/W8/population_4/attempt_001",
+      "sample_report_sha256": "9caf09c4194355876a3cce1d0463454d9027097905995505a2937a1473f40ef6",
+      "backend_sha256": "e0e32eafaee69917f767e412489c87d9c9d46a50b5d58565ff06b920aeb89079",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "JERC",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 5,
+      "seed": 153105,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/JERC/W8/population_5/attempt_001",
+      "sample_report_sha256": "cd904f7f8e2b316759ca0117ed993cc97e955061d131aae8b39b43c40c83298a",
+      "backend_sha256": "b5ff42d8ac53e57df2d9a5708ddccc34597c79e3e65802760398894f71e068e6",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "OSBS",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.8717505478247309,
+        "sr_rho": 0.8971578437735737,
+        "target_id": "L1"
+      },
+      "population_id": 0,
+      "seed": 154000,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/OSBS/L1/population_0/attempt_001",
+      "sample_report_sha256": "3001869506ee344ffcb152dc1359a23da4999e6a060c48f330508c6a11b7fa7d",
+      "backend_sha256": "f0099e1afe67314d00172df3daae82473427575dead87854439f496c51b14b76",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "OSBS",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.8717505478247309,
+        "sr_rho": 0.8971578437735737,
+        "target_id": "L1"
+      },
+      "population_id": 1,
+      "seed": 154001,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/OSBS/L1/population_1/attempt_001",
+      "sample_report_sha256": "70ac5caab8d96a1fc36c53f4a16c0521193e058bd4c4effd9e10c141ba868170",
+      "backend_sha256": "481fa4d271c7437eacc5571a344810ee4583e55e25b3291173084603673faf42",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "OSBS",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.8717505478247309,
+        "sr_rho": 0.8971578437735737,
+        "target_id": "L1"
+      },
+      "population_id": 2,
+      "seed": 154002,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/OSBS/L1/population_2/attempt_001",
+      "sample_report_sha256": "b9b0f8e29578dd4693ca286fc082dbc43f07077fb3ac3f193adbe79b08d8fd42",
+      "backend_sha256": "bcd23e481cee16668301449cde46f0cf0c97c200b5a22c84cd4a117157e08dc1",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "OSBS",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.8717505478247309,
+        "sr_rho": 0.8971578437735737,
+        "target_id": "L1"
+      },
+      "population_id": 3,
+      "seed": 154003,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/OSBS/L1/population_3/attempt_001",
+      "sample_report_sha256": "2fa2d6ff30b9a3174a69997ef59ba6b3e9dda9225df61b72334cbd9918d6a946",
+      "backend_sha256": "de9631b7cf5c990a8adf9ddd46d68da8adbddce76c5b466f1bfd22e313bc8a82",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "OSBS",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.8717505478247309,
+        "sr_rho": 0.8971578437735737,
+        "target_id": "L1"
+      },
+      "population_id": 4,
+      "seed": 154004,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/OSBS/L1/population_4/attempt_001",
+      "sample_report_sha256": "bb3c8e8448cc0f6bcc774756a48a3dc9f9482c16bb5d6d1e8cd6541f6acb2e3a",
+      "backend_sha256": "32676f02893eb058b3037ed42b7d62dc3caf6bf94708f4a99f19e2f21ef85d94",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "OSBS",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.8717505478247309,
+        "sr_rho": 0.8971578437735737,
+        "target_id": "L1"
+      },
+      "population_id": 5,
+      "seed": 154005,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/OSBS/L1/population_5/attempt_001",
+      "sample_report_sha256": "14e88df9bb40acfa4a49086e02527035ef368f684cfa25de1671925af9a4f459",
+      "backend_sha256": "b21f7a75831ad4b40dad7a6f265db5a1c54060a2e8c27e45d5d4707f9e74913a",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "OSBS",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 0,
+      "seed": 154100,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/OSBS/W8/population_0/attempt_001",
+      "sample_report_sha256": "75003d9323af745e734f3a22e732ab5684b2d37517f18a5bff7561f3fb639808",
+      "backend_sha256": "cd1b7c1ff1c44a84659f3e173ca1090b566b3a18b92c676d36f8cfba5728fefe",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "OSBS",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 1,
+      "seed": 154101,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/OSBS/W8/population_1/attempt_001",
+      "sample_report_sha256": "73640925ad8e64022077d591925db51c7333c072a01b0ae85f8c6091e323add4",
+      "backend_sha256": "1e6f9a7ceca0db19213fdb6bda0d29b794df19fa78f485294368364f4d03b60f",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "OSBS",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 2,
+      "seed": 154102,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/OSBS/W8/population_2/attempt_001",
+      "sample_report_sha256": "0287747b2df4cac7f0b687d992890b0aad1a306b569083acf9c49253a5d3c722",
+      "backend_sha256": "c476fc1ea175fecfc181bc07769d1cb8dedc923c31f05d41421030a884592ebb",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "OSBS",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 3,
+      "seed": 154103,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/OSBS/W8/population_3/attempt_001",
+      "sample_report_sha256": "727ba46e2632d2b72ca3f9961797a8e88f06e5adbe8a763689c7c513d18ed0e4",
+      "backend_sha256": "99dcde1331ac10252126d75b6a227567e942e79e4b4468e6e95f61e820655b0b",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "OSBS",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 4,
+      "seed": 154104,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/OSBS/W8/population_4/attempt_001",
+      "sample_report_sha256": "0f26d87ceec683c6f78d700045425a533d30321d3e96290577b9979cc3f57fd4",
+      "backend_sha256": "e4faa2660a934d805786dfcf0b7845124e5593ff7d75a5d820e2eac4cf897ddc",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "OSBS",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 5,
+      "seed": 154105,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/OSBS/W8/population_5/attempt_001",
+      "sample_report_sha256": "4d2bde956eb581052d02f5e9a94439eb354178bdd8393a9b1bcb2a484ae8ea92",
+      "backend_sha256": "0dc15efc78cfe434585ca58d7425183114a0b0a8c89cb05f46097d0650ad8d44",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "SOAP",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.9095842136556689,
+        "sr_rho": 0.966194724880127,
+        "target_id": "L1"
+      },
+      "population_id": 0,
+      "seed": 155000,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/SOAP/L1/population_0/attempt_001",
+      "sample_report_sha256": "32709a95f13f10f7b4e4eefe63afc651b5d1a2b81b159be61da1c91d6a81df68",
+      "backend_sha256": "d21021748dd23a1dba9b04705b0e0932423e42cb8b7f23ecf5fac404913945b1",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "SOAP",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.9095842136556689,
+        "sr_rho": 0.966194724880127,
+        "target_id": "L1"
+      },
+      "population_id": 1,
+      "seed": 155001,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/SOAP/L1/population_1/attempt_001",
+      "sample_report_sha256": "e4cddd7be001fec01df1ea5d7286110e1d7dfce05d6ff1a9f936215ed7a8a6d3",
+      "backend_sha256": "0d700533d71a70bab8d2f47e84a88d4c8df06288c01a47391c96f25b217e5e2f",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "SOAP",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.9095842136556689,
+        "sr_rho": 0.966194724880127,
+        "target_id": "L1"
+      },
+      "population_id": 2,
+      "seed": 155002,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/SOAP/L1/population_2/attempt_001",
+      "sample_report_sha256": "14d4de90c815198436e6901c0aee968a16d4eae7b3817941cd9f6a0acf31c0e6",
+      "backend_sha256": "812f5bcb2806b78e066ecf31b69163258e507f680a86e14691a169c67dffdeb6",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "SOAP",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.9095842136556689,
+        "sr_rho": 0.966194724880127,
+        "target_id": "L1"
+      },
+      "population_id": 3,
+      "seed": 155003,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/SOAP/L1/population_3/attempt_001",
+      "sample_report_sha256": "6bf561a60371fbf946e592434fdb02a84814dc45574b14cdc15b782292b03a27",
+      "backend_sha256": "2e4d19e388a1c61db6f00c62a4b2116fec4ef51bd4d5c0768d030081d70ec3df",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "SOAP",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.9095842136556689,
+        "sr_rho": 0.966194724880127,
+        "target_id": "L1"
+      },
+      "population_id": 4,
+      "seed": 155004,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/SOAP/L1/population_4/attempt_001",
+      "sample_report_sha256": "a989e5826d34623ce6f318628fd45505b923803babae2b6bb84d051cf516dcc9",
+      "backend_sha256": "f0637bb9b50029506236c31875a6266282aa7c398cf9df9c930b639097c25c3d",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "SOAP",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 1,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": 0.9095842136556689,
+        "sr_rho": 0.966194724880127,
+        "target_id": "L1"
+      },
+      "population_id": 5,
+      "seed": 155005,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/SOAP/L1/population_5/attempt_001",
+      "sample_report_sha256": "7fade6477897c0f27e63ff38c7fe5eb4d34b94ae247d8dbdc76a49cff275834b",
+      "backend_sha256": "1d3b60dafc918ab37d8278c82e4531ac698d1c67d8589aaff03a822d50a25d1d",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "SOAP",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 0,
+      "seed": 155100,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/SOAP/W8/population_0/attempt_001",
+      "sample_report_sha256": "59c7863a9e26f696294db166818cfa4a029469de1f6252b5adb38c7fd96a9fb5",
+      "backend_sha256": "20d1e6f0474ccf61d08088ea4af2d10809d7fb3a232b8b317fc682c79df513d3",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "SOAP",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 1,
+      "seed": 155101,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/SOAP/W8/population_1/attempt_001",
+      "sample_report_sha256": "2490e4771bad2378c713ce049a8dc3155b99df1fc2be59e9cf2d33bbe8749d3b",
+      "backend_sha256": "60c2c0d22892d359f0a7cda266a483bb41fa7b8c7cd8b236805891f6ef68184a",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "SOAP",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 2,
+      "seed": 155102,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/SOAP/W8/population_2/attempt_001",
+      "sample_report_sha256": "40d3ae376ac6318d62ca03b607e929bf255aa34a82a003bd34aa7bbcfff65f07",
+      "backend_sha256": "f7ffb9e6549a2c41a82a6503c1030ce9f80b6820f45b76b3b0f94f77ba0de5f3",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "SOAP",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 3,
+      "seed": 155103,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/SOAP/W8/population_3/attempt_001",
+      "sample_report_sha256": "f95caa94ecae650bc1ce6f2d8c96e75f8ad299fce7b8e874cef2f00e5ab98577",
+      "backend_sha256": "3839707f58bd6383d01962ae0db013ad1e56b46c82c8280e3ab0fc0f28d2f476",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "SOAP",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 4,
+      "seed": 155104,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/SOAP/W8/population_4/attempt_001",
+      "sample_report_sha256": "bb270e63527903f2fe5ace020366b81f8480e722d21ce2d59583645f886be4a2",
+      "backend_sha256": "38d40e8fd73382403c6f5887b482932f2a29584850c190cc751ae74009438beb",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    },
+    {
+      "site": "SOAP",
+      "target": {
+        "calendar": "noleap",
+        "cn_weight": 8,
+        "correlation_policy": "fixed_gap_ar1_v1",
+        "gpp_rho": null,
+        "sr_rho": null,
+        "target_id": "W8"
+      },
+      "population_id": 5,
+      "seed": 155105,
+      "run": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/runs/SOAP/W8/population_5/attempt_001",
+      "sample_report_sha256": "b94c8a3491a69e415467874c0bd8c645d9ecf68780c7f5ea933aca8abc771601",
+      "backend_sha256": "19424a84bdca52d17111a05572ab49c51d8b457a9331d614fec782075f769e8e",
+      "proposals": 131072,
+      "walkers": 64,
+      "steps": 2048,
+      "threads": 4
+    }
+  ]
+}

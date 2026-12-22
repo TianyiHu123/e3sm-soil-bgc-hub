@@ -715,7 +715,21 @@
   "parent_experiment_note": "Authoritative original per-site ELM configs and source manifests are retained in inputs; Perlmutter raw execution evidence remains external. No full Perlmutter package is a prerequisite.",
   "reporting_code_commit": "d392bef5c5f585a16b9e0b7a2ccdbe600bc65cfa",
   "reporting_code_directory": "/xdisk/chopinsong/tianyihu/elm-olmt/development/three_stage_surrogate/tools/hub_publication",
-  "reporting_code_state": "local commit on feature/three-stage-surrogate; not pushed",
+  "reporting_code_state": "published on GitHub; exact commit and required blob identities verified 2026-12-21",
   "numerical_export_executed_sha256": "a8d0118cc44e7f7b1f2f1b32d7c775b6c3220250e0556db64f531731f40fab4c",
-  "executed_reporting_source_diff": "Numerical export source is preserved externally at verification.numerical_export_executed_source; reverse the committed plot_compatibility.patch against export_release.py to recover it exactly. The patch changes the boxplot keyword and RMSE unit labels only; no inference/scoring difference."
+  "executed_reporting_source_diff": "Numerical export source is preserved externally at verification.numerical_export_executed_source; reverse the committed plot_compatibility.patch against export_release.py to recover it exactly. The patch changes the boxplot keyword and RMSE unit labels only; no inference/scoring difference.",
+  "reporting_source_followup": {
+    "date": "2026-12-21",
+    "remote_blob_ids": {
+      "README.md": "b040476d4e4cf6d010cfa1a267747fb5a847b106",
+      "export_release.py": "09f6a843ddb1a07595519cf05528934b3e91e514",
+      "example.py": "0aa2d7200cb4ee00c121bb29dd63ebd50424fb50",
+      "native_training_diff.patch": "170396e87076eb15372031ff314131cc21241a64",
+      "efc_training_diff.patch": "8d7513891df546a6e7705e04e280097ebb3b3c58",
+      "plot_compatibility.patch": "6800b01c6662de4337c587e7d105af7e9f2f4ca4"
+    },
+    "local_blob_match": true,
+    "training_patch_reconstruction": "pass for both recorded launch-to-closeout driver/configuration pairs",
+    "executed_reporting_reconstruction": "pass; recorded a8d0118 export plus published plotting patch equals committed export_release.py"
+  }
 }

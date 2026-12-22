@@ -1,0 +1,212 @@
+{
+  "candidate_inventory_sha256": "a4e06e3cd7a7cb988aa56d55fb6521e7f45486d408f184b330dbe96381b4b612",
+  "execution_checksum_manifest_sha256": "8971cde77f797c4783c176309037f0e9a63c7c13281d6d454ebfe303f7eb9ede",
+  "execution_package_manifest_sha256": "54bd8d662e9f17027b59a288cf58d276d2da14c67180bdc30491b4e6862b04ae",
+  "netcdf": {
+    "output_sha256": "bf0c239778c11c29d6efac6b0d9b1bd36adc63427859e612d4ae4b6ae74118a9",
+    "round_trip": {
+      "act25": {
+        "index": [
+          1
+        ],
+        "representable_value": 9.825457673467904
+      },
+      "frootcn": {
+        "index": [
+          1
+        ],
+        "representable_value": 49.29975756497002
+      },
+      "k_frag": {
+        "index": [
+          0
+        ],
+        "representable_value": 0.001975046720271675
+      },
+      "k_l1": {
+        "index": [
+          0
+        ],
+        "representable_value": 2.894983163716833
+      },
+      "k_l2": {
+        "index": [
+          0
+        ],
+        "representable_value": 0.010383560078641003
+      },
+      "k_l3": {
+        "index": [
+          0
+        ],
+        "representable_value": 0.027846437480539336
+      },
+      "k_s1": {
+        "index": [
+          0
+        ],
+        "representable_value": 0.010042691233094274
+      },
+      "k_s2": {
+        "index": [
+          0
+        ],
+        "representable_value": 0.02509435006030364
+      },
+      "k_s3": {
+        "index": [
+          0
+        ],
+        "representable_value": 0.0013776350147041542
+      },
+      "k_s4": {
+        "index": [
+          0
+        ],
+        "representable_value": 0.00030267328726842047
+      },
+      "leaf_long": {
+        "index": [
+          1
+        ],
+        "representable_value": 3.370507131206518
+      },
+      "leafcn": {
+        "index": [
+          1
+        ],
+        "representable_value": 21.728882574336588
+      },
+      "rf_l1s1": {
+        "index": [
+          0
+        ],
+        "representable_value": 0.8311944714392826
+      },
+      "rf_l2s2": {
+        "index": [
+          0
+        ],
+        "representable_value": 0.2383728311030174
+      },
+      "rf_l3s3": {
+        "index": [
+          0
+        ],
+        "representable_value": 0.7341374645214479
+      },
+      "rf_s1s2": {
+        "index": [
+          0
+        ],
+        "representable_value": 0.25838104083686836
+      },
+      "rf_s2s3": {
+        "index": [
+          0
+        ],
+        "representable_value": 0.19820397039865995
+      },
+      "rf_s3s4": {
+        "index": [
+          0
+        ],
+        "representable_value": 0.7894230601479433
+      }
+    },
+    "template_sha256": "3876806bdaf2c432dde41db748b139b962068f6c1b0a1c86324c60eaf91042e9",
+    "unrelated_variables_and_elements_unchanged": true
+  },
+  "parameter_order": [
+    "k_l1",
+    "k_l2",
+    "k_l3",
+    "k_s1",
+    "k_s2",
+    "k_s3",
+    "k_s4",
+    "k_frag",
+    "rf_l1s1",
+    "rf_l2s2",
+    "rf_l3s3",
+    "rf_s1s2",
+    "rf_s2s3",
+    "rf_s3s4",
+    "act25",
+    "leaf_long",
+    "leafcn",
+    "frootcn"
+  ],
+  "pft_indices": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "prior_id": "ppe2",
+  "product_manifest_sha256": "8387d49932458192ece5179405bb2e4efb0253c6e502980b7709291a84b55d2a",
+  "row_mapping": [
+    {
+      "candidate_id": "abby_c05437",
+      "common_errors": [
+        0.5834658759476838,
+        1.900639802217566,
+        0.8814129923748989,
+        1.1079925912327346
+      ],
+      "origin_indices": [
+        5488
+      ],
+      "row": 1
+    },
+    {
+      "candidate_id": "abby_c02063",
+      "common_errors": [
+        0.4451729130484485,
+        2.474242739873452,
+        1.482724078190586,
+        0.1969386409894335
+      ],
+      "origin_indices": [
+        2097
+      ],
+      "row": 2
+    },
+    {
+      "candidate_id": "abby_c00326",
+      "common_errors": [
+        0.49646810201114244,
+        2.4350343221379585,
+        0.025651792450096907,
+        1.0058130807222092
+      ],
+      "origin_indices": [
+        329
+      ],
+      "row": 3
+    }
+  ],
+  "run_kind": "production",
+  "schema": "mcmc-parameter-export-site-v1",
+  "scientific_configuration_sha256": "8352205e9ce983c7c2738af8199e8da7dc249a22f2e9d44c3f4028826cc8176e",
+  "selection_rationale": "row1_site_balanced_winner;rows2_3_greedy_maximin_prior_unit_among_site_Pareto_top_balance_decile;winner_only_if_fewer_than_three",
+  "selection_review_sha256": "3680c10624a24814a9089df47d332e0860210830eb04cc4be799e8d76cb38e54",
+  "selection_sha256": "f0dee40810e1217444a284ff30e99ada2140dfc7a3d902155e53bf718c7133fc",
+  "site": "ABBY",
+  "table_sha256": "4c755f5c7c134e46d411456910f152e7f6d83829643430048f59c82e7c3540c5",
+  "three_row_export_available": true
+}

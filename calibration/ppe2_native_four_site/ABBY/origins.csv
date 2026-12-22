@@ -1,0 +1,4 @@
+candidate_id,run_id,target_id,population_id,seed,step,walker,role,origin_index
+abby_c05437,iter015_abby_w8_p4_attempt_001,W8,4,152104,1409,16,balanced,5488
+abby_c02063,iter015_abby_l1_p3_attempt_001,L1,3,152003,1735,33,high_target_score,2097
+abby_c00326,iter015_abby_l1_p0_attempt_001,L1,0,152000,1665,9,balanced,329

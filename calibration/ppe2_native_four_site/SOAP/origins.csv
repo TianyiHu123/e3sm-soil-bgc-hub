@@ -1,0 +1,4 @@
+candidate_id,run_id,target_id,population_id,seed,step,walker,role,origin_index
+soap_c00432,iter015_soap_l1_p0_attempt_001,L1,0,155000,1793,48,balanced,432
+soap_c04084,iter015_soap_w8_p1_attempt_001,W8,1,155101,1793,10,balanced,4090
+soap_c00113,iter015_soap_l1_p0_attempt_001,L1,0,155000,1153,49,balanced,113

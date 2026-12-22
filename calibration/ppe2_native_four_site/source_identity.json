@@ -1,0 +1,58 @@
+{
+  "repository": "https://github.com/TianyiHu123/elm-olmt",
+  "branch": "feature/mcmc-optimization",
+  "launch_base": "792ea611185d9e680625df09f63ac9c8c193d34c",
+  "closeout_revision": "b12308822574510f58a534e90975b0abc892c6b4",
+  "execution_packages": [
+    {
+      "package": "package_007",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/submitted/package_007",
+      "source_manifest_sha256": "44ec3e6a86a636c89cbafd9f46b849549a676619d6ffc39c5dfd026c04f75d4a",
+      "source_file_count": 420,
+      "differences_from_closeout": [
+        "development/mcmc_optimization/slurm/iter015/prepare_export_config.py",
+        "development/mcmc_optimization/slurm/iter015/run_stage.sh",
+        "development/mcmc_optimization/slurm/iter015/validate_final_iter015.py",
+        "model_ELM/mcmc_calibration_figures.py"
+      ],
+      "reconstruction_patch": "package_007_executed.patch",
+      "patch_sha256": "0a7006e20fef858ed611cb2840dd01d60a9e12e62c0a97d9ef6c303842623ed2",
+      "reconstruction_source_url": "https://github.com/TianyiHu123/elm-olmt/tree/ada25ba9dd6995d9936c3a4c368a863108de5e50/development/mcmc_optimization/tools/hub_publication/package_007_executed.patch"
+    },
+    {
+      "package": "package_009",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/submitted/package_009",
+      "source_manifest_sha256": "b24fea45878fe21e0612d3149d8aa50b590e32b6e6876fccbf5256da3a44ddc1",
+      "source_file_count": 420,
+      "differences_from_closeout": [
+        "development/mcmc_optimization/slurm/iter015/prepare_export_config.py",
+        "development/mcmc_optimization/slurm/iter015/run_stage.sh",
+        "development/mcmc_optimization/slurm/iter015/validate_final_iter015.py"
+      ],
+      "reconstruction_patch": "package_009_executed.patch",
+      "patch_sha256": "0884fa1f650dd55a9defb0fa6d62b76408810d9d0ef2cf6e31717d02a4b460f0",
+      "reconstruction_source_url": "https://github.com/TianyiHu123/elm-olmt/tree/ada25ba9dd6995d9936c3a4c368a863108de5e50/development/mcmc_optimization/tools/hub_publication/package_009_executed.patch"
+    },
+    {
+      "package": "package_011",
+      "path": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/iter015_ppe2_four_site_production_calibration/submitted/package_011",
+      "source_manifest_sha256": "8971cde77f797c4783c176309037f0e9a63c7c13281d6d454ebfe303f7eb9ede",
+      "source_file_count": 421,
+      "differences_from_closeout": [
+        "development/mcmc_optimization/slurm/iter015/validate_final_iter015.py"
+      ],
+      "reconstruction_patch": "package_011_executed.patch",
+      "patch_sha256": "909a0aa58e6c64ee6b8f557ede238e25e8a9919332153c832272f856af8dc6c7",
+      "reconstruction_source_url": "https://github.com/TianyiHu123/elm-olmt/tree/ada25ba9dd6995d9936c3a4c368a863108de5e50/development/mcmc_optimization/tools/hub_publication/package_011_executed.patch"
+    }
+  ],
+  "explanation": "Apply a package patch to closeout b123088 to recover all mismatching executed files. All other files in each frozen source manifest match the closeout. Package007 production; package009 postprocess/synthesis; package011 successful export. Science kernels, calibration adapter, prior and geometry match closeout; no claim the later Git HEAD itself launched these stages.",
+  "historical_supplemental_script": "supplemental_executed.py",
+  "historical_supplemental_sha256": "a675590f5506bd7dd0aa8609ee6ad63589d58d4636200ca779031164c59e2675",
+  "reporting_revision": "ada25ba9dd6995d9936c3a4c368a863108de5e50",
+  "reporting_source_url": "https://github.com/TianyiHu123/elm-olmt/tree/ada25ba9dd6995d9936c3a4c368a863108de5e50/development/mcmc_optimization/tools/hub_publication",
+  "reporting_availability": "local commit; not pushed; verify remote links after Tianyi publishes",
+  "numerical_export_executed_sha256": "5b0d04ec7d0a24a785e83029b255f45fe843ddd182d377d9799913f209365dd2",
+  "reporting_source_reconstruction": "Reverse plot_final.patch against pinned export_native.py; matches executed numerical-export hash. Final compact render/validation source is finish.py, hash in compact_validation.json.",
+  "raw_reporting_logs": "/xdisk/chopinsong/tianyihu/E3SM_out/SOIL_project/mcmc_optimization/native_hub_publication_20261221/logs"
+}

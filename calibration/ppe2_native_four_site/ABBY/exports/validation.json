@@ -1,0 +1,119 @@
+{
+  "output_sha256": "bf0c239778c11c29d6efac6b0d9b1bd36adc63427859e612d4ae4b6ae74118a9",
+  "physical_round_trip": true,
+  "result": "pass",
+  "round_trip": {
+    "act25": {
+      "index": [
+        1
+      ],
+      "representable_value": 9.825457673467904
+    },
+    "frootcn": {
+      "index": [
+        1
+      ],
+      "representable_value": 49.29975756497002
+    },
+    "k_frag": {
+      "index": [
+        0
+      ],
+      "representable_value": 0.001975046720271675
+    },
+    "k_l1": {
+      "index": [
+        0
+      ],
+      "representable_value": 2.894983163716833
+    },
+    "k_l2": {
+      "index": [
+        0
+      ],
+      "representable_value": 0.010383560078641003
+    },
+    "k_l3": {
+      "index": [
+        0
+      ],
+      "representable_value": 0.027846437480539336
+    },
+    "k_s1": {
+      "index": [
+        0
+      ],
+      "representable_value": 0.010042691233094274
+    },
+    "k_s2": {
+      "index": [
+        0
+      ],
+      "representable_value": 0.02509435006030364
+    },
+    "k_s3": {
+      "index": [
+        0
+      ],
+      "representable_value": 0.0013776350147041542
+    },
+    "k_s4": {
+      "index": [
+        0
+      ],
+      "representable_value": 0.00030267328726842047
+    },
+    "leaf_long": {
+      "index": [
+        1
+      ],
+      "representable_value": 3.370507131206518
+    },
+    "leafcn": {
+      "index": [
+        1
+      ],
+      "representable_value": 21.728882574336588
+    },
+    "rf_l1s1": {
+      "index": [
+        0
+      ],
+      "representable_value": 0.8311944714392826
+    },
+    "rf_l2s2": {
+      "index": [
+        0
+      ],
+      "representable_value": 0.2383728311030174
+    },
+    "rf_l3s3": {
+      "index": [
+        0
+      ],
+      "representable_value": 0.7341374645214479
+    },
+    "rf_s1s2": {
+      "index": [
+        0
+      ],
+      "representable_value": 0.25838104083686836
+    },
+    "rf_s2s3": {
+      "index": [
+        0
+      ],
+      "representable_value": 0.19820397039865995
+    },
+    "rf_s3s4": {
+      "index": [
+        0
+      ],
+      "representable_value": 0.7894230601479433
+    }
+  },
+  "run_kind": "production",
+  "template_sha256": "3876806bdaf2c432dde41db748b139b962068f6c1b0a1c86324c60eaf91042e9",
+  "three_row_export_available": true,
+  "unrelated_variables_and_elements_unchanged": true
+}

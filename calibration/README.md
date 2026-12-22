@@ -2,13 +2,17 @@
 
 This area holds meaningful optimization checkpoints: the question being tested, surrogate and observation identities, likelihood/prior design, selected parameter solutions, readable evidence and scientific conclusions. Use [calibration_result.md](../templates/calibration_result.md).
 
-**Availability:** no calibration study package, parameter export or plotting bundle has yet been added to the hub. Full chains remain on HPC by design.
+**Availability:** the [native PPE2 four-site candidate package](ppe2_native_four_site/README.md) is prepared and committed locally for Tianyi to push. It retains original parameter exports, twelve selected vectors/origins, six figure groups per site and compact reproduction data. Full chains remain on HPC.
+
+| Study / question | Surrogate family | Observation release | Retained checkpoint | Record | Availability |
+| --- | --- | --- | --- | --- | --- |
+| Four independent native PPE2 calibrations: joint GPP/SR/C/N fit | Native four-site release_0001, Iter023 uncertainty | Native PPE2 release_0003 | Completed Iter015 production candidates; 48 chains, 6,291,456 proposals | [Result and evidence](ppe2_native_four_site/README.md) | Local preparation, not pushed; reporting code also requires Tianyi's push |
 
 ## Current publication priority
 
-Prepare the existing **native ELM PPE2 four-site Iter015 calibration candidate result** for ABBY, JERC, OSBS and SOAP on Puma. The [completed source summary](https://github.com/TianyiHu123/elm-olmt/blob/b12308822574510f58a534e90975b0abc892c6b4/development/mcmc_optimization/summaries/iter015/summary.md) and [frozen production configuration](https://github.com/TianyiHu123/elm-olmt/blob/b12308822574510f58a534e90975b0abc892c6b4/development/mcmc_optimization/slurm/iter015/production_config.json) identify the run root, selected candidates and numerical policy. They are preparation leads; this source review does not establish a new HPC artifact audit.
+Coordination reviews the native ABBY/JERC/OSBS/SOAP package after Tianyi publishes both owning reporting code and hub commits. It binds the [native surrogate](../surrogates/ppe2_native/release_0001/README.md) and [observation release_0003](../observations/calibration_releases/README.md), with original uncertainty/depth, exact selections and historical four-thread/chunk-16 adapter route. The package uses full 1,024-member parent IQR comparisons and continuous steps 1025–2048 for sampled ranges, labelled late-window samples with no plateau established.
 
-The package binds the [native surrogate release](../surrogates/ppe2_native/release_0001/README.md) to [calibration observation release_0003](../observations/calibration_releases/README.md). Preserve its actual three selected vectors/site, selection evidence, original uncertainty/operator terms and four-thread/chunk-16 calibration behavior. The result is a candidate release with scientific limitations; it does not establish posterior convergence or improved full-ELM performance. Resolve the [surrogate reporting-source publication item](../surrogates/README.md#publication-review) without changing the historical numerical products.
+The result remains explored candidates with scientific limits: poor ABBY/SOAP SR fit, unresolved OSBS low-SR-tail behavior and cross-population disagreement. It establishes neither converged posterior draws nor improved full-ELM performance. The [surrogate reporting-source availability follow-up](../surrogates/README.md#publication-review) passed December 21; no historical numerical product changed.
 
 **EFC MCMC is deferred until Session 2 surrogate extraction and Session 1 workflow improvements are complete**, as directed by Tianyi on December 21. Existing native-result publication proceeds using the frozen source and is not delayed by those development efforts.
 
@@ -16,7 +20,7 @@ The package binds the [native surrogate release](../surrogates/ppe2_native/relea
 
 Group related rounds, random-seed runs and method comparisons within a coherent study. Publish a reusable baseline, a usable selected-solution result, or a supported finding that changes the study's direction. A useful negative result or abandoned method can qualify. Routine optimization iterations do not each need a hub entry.
 
-When adding the first study, use a small index with columns for **study/question, surrogate family, observation release, retained checkpoint, record link and availability**. Add real entries as packages arrive; do not create an entry for every historical iteration by default.
+The index above groups the retained study across its targets and populations; routine development iterations remain with their owning effort.
 
 ## Package conventions
 

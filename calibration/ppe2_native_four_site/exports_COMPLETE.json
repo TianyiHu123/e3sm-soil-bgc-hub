@@ -1,0 +1,10 @@
+{
+  "execution_checksum_manifest_sha256": "8971cde77f797c4783c176309037f0e9a63c7c13281d6d454ebfe303f7eb9ede",
+  "execution_package_manifest_sha256": "54bd8d662e9f17027b59a288cf58d276d2da14c67180bdc30491b4e6862b04ae",
+  "manifest_sha256": "4a1de5b802f855185ae9a0f974c1f44db06af45d7bc2387c5cdbe1d6c73b2ab1",
+  "run_kind": "production",
+  "schema": "mcmc-parameter-export-production-completion-v1",
+  "scientific_configuration_sha256": "8352205e9ce983c7c2738af8199e8da7dc249a22f2e9d44c3f4028826cc8176e",
+  "site_count": 4,
+  "source_configuration_sha256": "20f48b445f491af810917fca20d3952aa6632ae5fd1cd58361761b8b704c131e"
+}

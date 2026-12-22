@@ -1,0 +1,55 @@
+candidate_id,parameter,description,physical_value,units_in_export,conditional_prior_unit,transform
+soap_c00432,k_l1,Decomposition rate for litter 1,1.4765226707140122,1/day,0.6916507135864696,log-uniform
+soap_c00432,k_l2,Decomposition rate for litter 2,0.02908816790696065,1/day,0.39428604275090123,log-uniform
+soap_c00432,k_l3,Decomposition rate for litter 3,0.004737128757596965,1/day,0.19839393451619136,log-uniform
+soap_c00432,k_s1,Decomposition rate for SOM 1,0.017200385431486637,1/day,0.18103977587364206,log-uniform
+soap_c00432,k_s2,Decomposition rate for SOM 2,0.003697460383725293,1/day,0.09078227474530004,log-uniform
+soap_c00432,k_s3,Decomposition rate for SOM 3,0.0014308835573518918,1/day,0.6784830383992067,log-uniform
+soap_c00432,k_s4,Decomposition rate for SOM 4,0.0001437660564388602,1/day,0.23207589503046466,conditional log-uniform: k_s3-dependent
+soap_c00432,k_frag,Fragmentation rate for CWD,0.0013204746451573718,1/day,0.8197000709361676,log-uniform
+soap_c00432,rf_l1s1,Respiration fraction for litter 1 -> SOM 1,0.14414318692842876,unitless,0.05517898366053594,uniform
+soap_c00432,rf_l2s2,Respiration fraction for litter 2 -> SOM 2,0.6244687594908616,unitless,0.655585949363577,uniform
+soap_c00432,rf_l3s3,Respiration fraction for litter 3 -> SOM 3,0.8641870155264102,unitless,0.9552337694080127,uniform
+soap_c00432,rf_s1s2,Respiration fraction for SOM 1 -> SOM 2,0.19638092910241683,unitless,0.12047616137802102,uniform
+soap_c00432,rf_s2s3,Respiration fraction for SOM 2 -> SOM 3,0.16017549664178096,unitless,0.07521937080222618,uniform
+soap_c00432,rf_s3s4,Respiration fraction for SOM 3 -> SOM 4,0.15667256733321783,unitless,0.07084070916652226,uniform
+soap_c00432,act25,,9.920439779651518,,0.9875687155705498,uniform
+soap_c00432,leaf_long,Leaf longevity,1.39810418601409,years,0.044233798446009984,uniform
+soap_c00432,leafcn,Leaf C:N,34.66190210641729,gC/gN,0.7864760842566914,uniform
+soap_c00432,frootcn,Fine root C:N,46.50888803227591,gC/gN,0.6851461086606224,conditional uniform: leafcn-dependent
+soap_c04084,k_l1,Decomposition rate for litter 1,0.20328814651668292,1/day,0.005641851074706831,log-uniform
+soap_c04084,k_l2,Decomposition rate for litter 2,0.010000277983063917,1/day,1.0264920500577004e-05,log-uniform
+soap_c04084,k_l3,Decomposition rate for litter 3,0.029982824250972973,1/day,0.9997512843610813,log-uniform
+soap_c04084,k_s1,Decomposition rate for SOM 1,0.19998498409424786,1/day,0.9999749368967206,log-uniform
+soap_c04084,k_s2,Decomposition rate for SOM 2,0.029999999996878073,1/day,0.9999999999548055,log-uniform
+soap_c04084,k_s3,Decomposition rate for SOM 3,0.00030021952520438737,1/day,0.0003176790662473981,log-uniform
+soap_c04084,k_s4,Decomposition rate for SOM 4,0.00029991774499004895,1/day,0.9992395359665137,conditional log-uniform: k_s3-dependent
+soap_c04084,k_frag,Fragmentation rate for CWD,0.00024173025522722564,1/day,0.08230101492534124,log-uniform
+soap_c04084,rf_l1s1,Respiration fraction for litter 1 -> SOM 1,0.10658840529635602,unitless,0.008235506620445024,uniform
+soap_c04084,rf_l2s2,Respiration fraction for litter 2 -> SOM 2,0.8998863948180433,unitless,0.9998579935225541,uniform
+soap_c04084,rf_l3s3,Respiration fraction for litter 3 -> SOM 3,0.11326731865778565,unitless,0.01658414832223206,uniform
+soap_c04084,rf_s1s2,Respiration fraction for SOM 1 -> SOM 2,0.8999998420572888,unitless,0.9999998025716109,uniform
+soap_c04084,rf_s2s3,Respiration fraction for SOM 2 -> SOM 3,0.10000017759342336,unitless,2.2199177919320476e-07,uniform
+soap_c04084,rf_s3s4,Respiration fraction for SOM 3 -> SOM 4,0.8257392958806993,unitless,0.907174119850874,uniform
+soap_c04084,act25,,5.966919460499718,,0.36983116570308094,uniform
+soap_c04084,leaf_long,Leaf longevity,2.1534983070707643,years,0.12816647856341828,uniform
+soap_c04084,leafcn,Leaf C:N,16.31220592462057,gC/gN,0.05248823698482286,uniform
+soap_c04084,frootcn,Fine root C:N,49.41879460138825,gC/gN,0.991452063304026,conditional uniform: leafcn-dependent
+soap_c00113,k_l1,Decomposition rate for litter 1,0.2800446167734895,1/day,0.11646653017108081,log-uniform
+soap_c00113,k_l2,Decomposition rate for litter 2,0.10886899375235333,1/day,0.8816528486921804,log-uniform
+soap_c00113,k_l3,Decomposition rate for litter 3,0.02505780794464252,1/day,0.9218218215480096,log-uniform
+soap_c00113,k_s1,Decomposition rate for SOM 1,0.13176418542760907,1/day,0.8607006642994662,log-uniform
+soap_c00113,k_s2,Decomposition rate for SOM 2,0.01124144840138583,1/day,0.573701016673872,log-uniform
+soap_c00113,k_s3,Decomposition rate for SOM 3,0.0007168550960700104,1/day,0.3783101222352297,log-uniform
+soap_c00113,k_s4,Decomposition rate for SOM 4,8.366700812378358e-05,1/day,0.0204383138195542,conditional log-uniform: k_s3-dependent
+soap_c00113,k_frag,Fragmentation rate for CWD,0.00021164983391936093,1/day,0.024587936357323995,log-uniform
+soap_c00113,rf_l1s1,Respiration fraction for litter 1 -> SOM 1,0.86664666696622,unitless,0.9583083337077749,uniform
+soap_c00113,rf_l2s2,Respiration fraction for litter 2 -> SOM 2,0.4877126479726558,unitless,0.48464080996581965,uniform
+soap_c00113,rf_l3s3,Respiration fraction for litter 3 -> SOM 3,0.1270698767560528,unitless,0.03383734594506598,uniform
+soap_c00113,rf_s1s2,Respiration fraction for SOM 1 -> SOM 2,0.2880559590674223,unitless,0.23506994883427787,uniform
+soap_c00113,rf_s2s3,Respiration fraction for SOM 2 -> SOM 3,0.15220165566557647,unitless,0.06525206958197056,uniform
+soap_c00113,rf_s3s4,Respiration fraction for SOM 3 -> SOM 4,0.11231862790848478,unitless,0.015398284885605969,uniform
+soap_c00113,act25,,4.1953978502759774,,0.09303091410562146,uniform
+soap_c00113,leaf_long,Leaf longevity,2.145549232744822,years,0.127283248082758,uniform
+soap_c00113,leafcn,Leaf C:N,39.3656495937254,gC/gN,0.974625983749016,uniform
+soap_c00113,frootcn,Fine root C:N,42.44525930363444,gC/gN,0.2573957161720458,conditional uniform: leafcn-dependent

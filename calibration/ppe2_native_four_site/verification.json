@@ -1,0 +1,64 @@
+{
+  "source_revision": "b12308822574510f58a534e90975b0abc892c6b4",
+  "report_script_sha256": "5b0d04ec7d0a24a785e83029b255f45fe843ddd182d377d9799913f209365dd2",
+  "checks": [
+    {
+      "site": "ABBY",
+      "candidates": [
+        "abby_c05437",
+        "abby_c02063",
+        "abby_c00326"
+      ],
+      "checks": {
+        "gpp_full_cache_max_abs": 0.0,
+        "sr_full_cache_max_abs": 0.0
+      },
+      "parent_count": 1024,
+      "chains": 12
+    },
+    {
+      "site": "JERC",
+      "candidates": [
+        "jerc_c05028",
+        "jerc_c03769",
+        "jerc_c03796"
+      ],
+      "checks": {
+        "gpp_full_cache_max_abs": 0.0,
+        "sr_full_cache_max_abs": 0.0
+      },
+      "parent_count": 1024,
+      "chains": 12
+    },
+    {
+      "site": "OSBS",
+      "candidates": [
+        "osbs_c05000",
+        "osbs_c04617",
+        "osbs_c03637"
+      ],
+      "checks": {
+        "gpp_full_cache_max_abs": 0.0,
+        "sr_full_cache_max_abs": 0.0
+      },
+      "parent_count": 1024,
+      "chains": 12
+    },
+    {
+      "site": "SOAP",
+      "candidates": [
+        "soap_c00432",
+        "soap_c04084",
+        "soap_c00113"
+      ],
+      "checks": {
+        "gpp_full_cache_max_abs": 0.0,
+        "sr_full_cache_max_abs": 0.0
+      },
+      "parent_count": 1024,
+      "chains": 12
+    }
+  ],
+  "scope": "Report-only existing evidence; no model evaluations, sampling, initialization or selection",
+  "supplemental_manifest_sha256": "41a5e108528368e7082dcf5f28621e65c1b868330d663f2c13109fef1e214ac8"
+}

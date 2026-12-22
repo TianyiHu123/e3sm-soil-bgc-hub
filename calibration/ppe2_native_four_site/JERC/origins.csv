@@ -1,0 +1,4 @@
+candidate_id,run_id,target_id,population_id,seed,step,walker,role,origin_index
+jerc_c05028,iter015_jerc_w8_p3_attempt_001,W8,3,153103,1665,9,balanced,5081
+jerc_c03769,iter015_jerc_w8_p1_attempt_001,W8,1,153101,1153,38,balanced,3798
+jerc_c03796,iter015_jerc_w8_p1_attempt_001,W8,1,153101,1281,3,balanced,3827

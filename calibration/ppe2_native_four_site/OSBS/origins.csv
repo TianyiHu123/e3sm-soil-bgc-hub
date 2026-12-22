@@ -1,0 +1,5 @@
+candidate_id,run_id,target_id,population_id,seed,step,walker,role,origin_index
+osbs_c05000,iter015_osbs_w8_p3_attempt_001,W8,3,154103,1793,1,balanced,5137
+osbs_c05000,iter015_osbs_w8_p3_attempt_001,W8,3,154103,1921,1,balanced,5201
+osbs_c04617,iter015_osbs_w8_p2_attempt_001,W8,2,154102,1700,22,high_target_score,4737
+osbs_c03637,iter015_osbs_w8_p0_attempt_001,W8,0,154100,1163,21,high_target_score,3695

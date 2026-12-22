@@ -1,0 +1,26 @@
+{
+  "execution_checksum_manifest_sha256": "8971cde77f797c4783c176309037f0e9a63c7c13281d6d454ebfe303f7eb9ede",
+  "execution_package_manifest_sha256": "54bd8d662e9f17027b59a288cf58d276d2da14c67180bdc30491b4e6862b04ae",
+  "run_kind": "production",
+  "schema": "mcmc-parameter-export-manifest-v1",
+  "scientific_configuration_sha256": "8352205e9ce983c7c2738af8199e8da7dc249a22f2e9d44c3f4028826cc8176e",
+  "sites": {
+    "ABBY": {
+      "export_manifest_sha256": "64b0d95c94696c850ad9debf1b4f2999d3d05145c8840e5a1cf9e61ee12af61f",
+      "validation_sha256": "5246909388463efb26731174ea54726a6461db967ca6b1ccccc366cad3d0eac6"
+    },
+    "JERC": {
+      "export_manifest_sha256": "7b8404088750865a33719a0bf1be88603ca6b8ff07a2bfadacd902d05f8a6e50",
+      "validation_sha256": "f5f3c1813bd53d5321913e21109e7c85b11f77cc80d271c38e67ced5afa76047"
+    },
+    "OSBS": {
+      "export_manifest_sha256": "67415ad502f322e1b66a39fb7833366ee86f012453e50f46c55f9d68a726432d",
+      "validation_sha256": "c5521e2448a41739be76760ff2901320369bc8dd8d349a658f8687cd5cbb7b44"
+    },
+    "SOAP": {
+      "export_manifest_sha256": "c10b83391d523c4682fe2bbf5db92f6b51437aa37e0ac456312a15860a0f99e0",
+      "validation_sha256": "d0cc9d735b89d4c741ef7b536f3d20ea0f41d3d6ad547a403dfe9b15bfff6af4"
+    }
+  },
+  "usage": "explored_calibration_candidates_not_full_ELM_verification"
+}
