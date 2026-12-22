@@ -1,5 +1,5 @@
 {
-  "availability": "complete local revision; Tianyi owns push/review",
+  "availability": "r2 published at 46c3384b6aeff91ff4e209820e5c66ca3f23ccd5; coordination publication review passed December 22, 2026",
   "baseline": "fc1366ab3a839f3d5b27cc96fa04d7d45d3aecbf",
   "commands": [
     "sbatch /pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/extract_r2.slurm",
@@ -479,8 +479,8 @@
   "outputs": [
     {
       "relative_path": "README.md",
-      "sha256": "e2a0daf4cbd33d88180a79175b7c4af8f6e51545ef281185a24a99f113230144",
-      "size": 10459
+      "sha256": "6802ae4b442ac4befd572bf31ff4cf23c7742eee30d5786fb8ad36b00cdeff15",
+      "size": 10656
     },
     {
       "relative_path": "annual.md",

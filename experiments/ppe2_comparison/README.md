@@ -2,7 +2,7 @@
 
 **Question:** How do the original independently selected joint performers and the complete PPE populations differ in process relationships, annual depth-matched stocks and annual carbon fluxes?
 
-**Status:** Complete scientific preparation and verification locally on Perlmutter, December 22, 2026; Tianyi owns the push and subsequent review. [Native](../ppe2_native/README.md) and [fixed-EFC](../ppe2_efc_l3s3/README.md) have independently usable model-specific packages. The published [r1 baseline](https://github.com/TianyiHu123/e3sm-soil-bgc-hub/tree/fc1366ab3a839f3d5b27cc96fa04d7d45d3aecbf/experiments) and [moved r1 comparisons](r1/README.md) remain identifiable.
+**Status:** Published r2 on `main` at [46c3384](https://github.com/TianyiHu123/e3sm-soil-bgc-hub/commit/46c3384b6aeff91ff4e209820e5c66ca3f23ccd5); the [December 22 coordination publication review](../README.md#publication-review) passed. Scientific preparation and verification used the existing Perlmutter outputs. Tianyi controls subsequent HPC pushes and PR merges. [Native](../ppe2_native/README.md) and [fixed-EFC](../ppe2_efc_l3s3/README.md) have independently usable model-specific packages. The published [r1 baseline](https://github.com/TianyiHu123/e3sm-soil-bgc-hub/tree/fc1366ab3a839f3d5b27cc96fa04d7d45d3aecbf/experiments) and [moved r1 comparisons](r1/README.md) remain identifiable.
 
 ## Best-performance evidence
 

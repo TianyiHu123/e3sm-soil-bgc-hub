@@ -4,7 +4,7 @@
 
 **Result revision:** r2 completes the [PPE standard](../PPE_PUBLICATION.md) for this family: independently usable full-ensemble and selected-five packages, daily/hourly metrics and dated trajectories, member-first cycles, and annual historical stocks for every member. It links a separate native/EFC comparison. All runs are reused; no selection, parameter vector, observation value or model input changed. The preceding [r1 baseline](https://github.com/TianyiHu123/e3sm-soil-bgc-hub/tree/fc1366ab3a839f3d5b27cc96fa04d7d45d3aecbf/experiments) and exact r1 scripts remain identifiable.
 
-**Availability:** r2 scientific preparation and verification completed locally on Perlmutter December 22, 2026; Tianyi owns the push and subsequent publication review. This local revision is distinct from published r1.
+**Availability:** r2 is published on `main` at [46c3384](https://github.com/TianyiHu123/e3sm-soil-bgc-hub/commit/46c3384b6aeff91ff4e209820e5c66ca3f23ccd5) and passed the [December 22 coordination publication review](../README.md#publication-review). Scientific preparation and verification used the existing Perlmutter outputs; the r1 baseline remains preserved. Tianyi controls subsequent HPC pushes and PR merges.
 
 | Package | Complete inventory in this family |
 | --- | --- |
