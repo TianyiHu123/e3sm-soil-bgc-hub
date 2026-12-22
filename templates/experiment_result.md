@@ -42,7 +42,7 @@ Keep atmospheric forcing and generated surface-file provenance here. Link soil C
 | SR | {Reference} | {Definition} | {Rule} | {n} |
 | Soil C / N / C:N | {Reference} | {Depth and stock basis} | {Integration / ratio definition} | {n} |
 
-For a new comparison, use the normally newest scientifically suitable released observations and pin the version. Apply the same compatible observation basis, periods, masks and aggregation to the configurations in that contrast. Preserve the observations used for parameter selection separately as calibration provenance. Reprocessing the same observations does not by itself provide independent validation.
+Use the explicitly agreed observation release for the comparison and pin its identity. If none has been agreed, choose a scientifically suitable released version and explain the choice. Apply the same compatible measurement basis, periods, masks and aggregation to the configurations in that contrast. Identify model-specific uncertainty and stock-depth operators separately; an observation release carrying native calibration terms does not automatically make those terms valid for EFC. Preserve the observations used for parameter selection as calibration provenance. Reprocessing the same observations does not by itself provide independent validation.
 
 ## Shared scientific results
 
@@ -122,7 +122,7 @@ Name a **temporary PPE-median reference** explicitly when a true control is unav
 | --- | --- | --- |
 | Main numbers and figures | {Compact CSV/NetCDF/NPZ/figures as appropriate} | {Variables, units, identities, masks and aggregation; readable table where technical format needs explanation} |
 | Process-curve data, where used | {Compact export} | {Bin coordinates/edges, curve statistics, counts and identities for retained figures} |
-| Analysis / plotting recipe | {Pinned code and minimal command/environment reference} | {How to regenerate the principal tables and figures} |
+| Analysis / plotting recipe | {Repository revision, or preserved HPC publication-script paths and checksums; command/environment reference} | {How to regenerate the principal tables and figures; identify any HPC-only script access} |
 | Large retained outputs | {HPC machine and path} | {Contents, known availability and retrieval needs} |
 
-Keep one authoritative set of numerical values underlying readable tables and reusable data. Compact accessible evidence should regenerate the main results without HPC; larger or new analyses may require a focused HPC export. Link already-versioned recipes, and copy executed configuration snapshots only when useful. Do not mirror the complete source repositories, case/build/run folders or routine execution logs.
+Keep one authoritative set of numerical values underlying readable tables and reusable data. Compact accessible evidence should support checking or independently recreating the main tables and figures without raw HPC outputs; running the exact publication script may require access to its documented HPC location. Larger or new analyses may require a focused HPC export. Link already-versioned recipes when available. Experiment-specific publication scripts may instead remain under the output folder with preserved versions, absolute paths, checksums, environment, commands and input/output identities, as described in [AGENTS.md](../AGENTS.md#update-one-coherent-record). Copy executed configuration snapshots only when useful. Do not mirror complete source repositories, case/build/run folders or routine execution logs.
