@@ -7,7 +7,7 @@ Use the template matching the retained scientific product. These are hub publica
 | Observation product | [observation_product.md](observation_product.md) | One dataset family or identified calibration observation release |
 | Surrogate release | [surrogate_release.md](surrogate_release.md) | One identified model family/release or meaningful completed stage |
 | Calibration result | [calibration_result.md](calibration_result.md) | A meaningful study checkpoint; related rounds can share the study record |
-| ELM experiment | [experiment_result.md](experiment_result.md) | One coherent campaign, using the common core and applicable purpose section |
+| ELM experiment | [experiment_result.md](experiment_result.md); PPEs also use [PPE_PUBLICATION.md](../experiments/PPE_PUBLICATION.md) | One coherent campaign, using the common core and purpose section; the PPE standard applies to every PPE campaign |
 
 Writing and synthesis use the guidance in [documents/README.md](../documents/README.md); they do not need another mandatory report template.
 

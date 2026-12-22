@@ -1,8 +1,8 @@
 # ELM experiment campaigns
 
-This area retains scientific records for coherent ELM campaigns, grouping their sites and ensemble members. Native and EFC treatments keep identifiable records and links for comparison. Use the [common experiment template](../templates/experiment_result.md) plus its applicable purpose-specific section.
+This area retains scientific records for coherent ELM campaigns, grouping their sites and ensemble members. Native and EFC treatments keep identifiable records and links for comparison. Use the [common experiment template](../templates/experiment_result.md) plus its applicable purpose-specific section. **All PPE campaigns follow the [PPE publication standard](PPE_PUBLICATION.md)**; each campaign records its own scientific settings and actual coverage.
 
-**Availability (December 22, 2026):** native and fixed-EFC publication r1 is published at [fc1366a](https://github.com/TianyiHu123/e3sm-soil-bgc-hub/commit/fc1366ab3a839f3d5b27cc96fa04d7d45d3aecbf). Scope review identified missing family-specific, hourly, full-ensemble annual and complete process products. Tianyi has agreed the [r2 package definition](PPE2_PUBLICATION.md); implementation and final publication review remain pending. Raw histories, restarts, cases and builds remain on Perlmutter.
+**Availability (December 22, 2026):** native and fixed-EFC publication r1 is published at [fc1366a](https://github.com/TianyiHu123/e3sm-soil-bgc-hub/commit/fc1366ab3a839f3d5b27cc96fa04d7d45d3aecbf). Scope review identified missing family-specific, hourly, full-ensemble annual and complete process products. Tianyi has agreed a [publication standard for all PPEs](PPE_PUBLICATION.md), with the PPE2 r2 application below. Its implementation and final publication review remain pending. Raw histories, restarts, cases and builds remain on Perlmutter.
 
 | Campaign | Purpose / treatment | Sites and coverage | Record | Availability |
 | --- | --- | --- | --- | --- |
@@ -13,13 +13,29 @@ The published r1 [best-performance table](ppe2_native/comparison/best_performanc
 
 ## Current publication scope
 
-Coordination's December 21 review of the [native four-site PPE2 calibration package](../calibration/README.md#publication-review) passed. The current work revises the existing native and fixed-EFC LITR3+SOIL3 PPE2 publications for ABBY, JERC, OSBS and SOAP to the explicit [r2 figure, metric and comparison inventory](PPE2_PUBLICATION.md). Identify the two parent campaigns and their actual member/time coverage, link the [native](../surrogates/ppe2_native/release_0001/README.md) and [fixed-EFC](../surrogates/ppe2_efc_l3s3/release_0001/README.md) surrogate releases, and retain compatible model-observation and native/EFC comparisons. These packages do not establish that the calibration's selected parameter vectors have been run in full ELM.
+### Current PPE2 application of the standard
 
-**Agreed observation authority:** use [release_0003](../observations/calibration_releases/README.md) for this four-site publication. Preserve its measurement values, eligibility masks, uncertainty definitions, calendar matching and effective observation depths. Its native surrogate-error and depth-conversion terms retain their original calibration provenance; they do not automatically define an EFC likelihood or EFC stock operator. Record the model-side stock integration used for each experiment and identify any difference from the earlier calibration analysis. A later observation release does not replace this authority automatically.
+PPE2 r2 is the first application of the [universal PPE publication standard](PPE_PUBLICATION.md). The [published r1 baseline](https://github.com/TianyiHu123/e3sm-soil-bgc-hub/tree/fc1366ab3a839f3d5b27cc96fa04d7d45d3aecbf/experiments) remains identifiable. r2 implementation is pending; the general standard does not imply completion.
 
-Existing cases and model outputs supply this stage; new simulations and EFC MCMC are separate work. Nine-site expansion and optimized full-ELM publication follow evidence of actual completion. Tianyi confirmed the Perlmutter hub checkout on December 22: `/pscratch/sd/t/tianyihu/e3sm-soil-bgc-hub`. The local agent verifies its origin, branch and synchronization before committing.
+| Campaign setting | Current PPE2 requirement |
+| --- | --- |
+| Families and sites | Original native PPE2 and fixed-EFC LITR3+SOIL3 PPE2; ABBY, JERC, OSBS and SOAP |
+| Ensemble and selected population | 1,024 original members per site/family; retain all five original selected members, their physical vectors and ordering under the [recorded joint GPP/SR/C/N criterion](#ppe2-top-five-performance-benchmark) |
+| Observation authority and period | [release_0003](../observations/calibration_releases/README.md), physical 2019–2024 evaluation with released daily/hourly eligibility and noleap matching; do not upgrade observations automatically |
+| Stock operator | Annual historical h0 means, soil1–soil4 pools and the original partial-layer integration to 2.00 m at ABBY/JERC/OSBS and 2.13 m at SOAP; terminal selection stocks remain distinct |
+| Predictors and context | H2OSOI, TSOI, SM_theta_res_Y_esm, SM_tau_Y_esm and A_Y_T; original own-member-state implementation, preceding 365 days excluding the current day; retain 2018 warm-up for 2019 |
+| Predictor layers and layout | All ten active layers; compact 2×3 figures for groups 1–5 and 6–10, five panels plus a shared legend/annotation cell |
+| Process responses and HR mapping | SR, GPP, whole-column HR, RR; pool fields `CWDC_HR`, `LITR1_HR`, `LITR2_HR`, `LITR3_HR`, `SOIL1_HR`, `SOIL2_HR`, `SOIL3_HR`, `SOIL4_HR`; use compatible direct RR or member/time SR−HR |
+| Package locations | Own full-ensemble and selected-five packages in `experiments/ppe2_native/` and `experiments/ppe2_efc_l3s3/`; move shared comparisons into sibling `experiments/ppe2_comparison/` with updated links/manifests |
+| Comparison population | Five original native/EFC rank pairs per site; annual NEE/GPP/SR/HR/RR comparisons for both full ensembles and selected five in separate panels |
+| Stock comparison presentation | Preserve the useful r1 comparison layout with labelled rank-1 lines/top-five IQR; family-specific annual stock packages separately show full/selected median and IQR |
+| Working clone and code | `/pscratch/sd/t/tianyihu/e3sm-soil-bgc-hub`; exact publication scripts stay under the experiment output folder with preserved revisions and execution provenance |
 
-The December 22 clarification requires two complete family-specific packages and a separate `experiments/ppe2_comparison/` folder. Each family supplies daily/hourly median-trajectory metrics and member-score plots, chronological and seasonal/diurnal GPP/SR comparisons, annual historical depth-matched C/N median/IQR, and the corresponding selected-five package with individual members identifiable. The comparison restores all five native/EFC rank pairs, all five original predictors and ten predictor layers, adds RR and every HR pool, and includes annual NEE/GPP/SR/HR/RR for both full ensembles and selected five. Use compact five-layer panel groups. The [package definition](PPE2_PUBLICATION.md) fixes aggregation and evidence requirements; r1 remains the identified earlier analysis.
+The full standard applies: both daily and hourly median-trajectory metrics and member-score distribution plots; chronological series and seasonal/diurnal GPP/SR cycles; annual historical stocks for all members and selected five; all rank/predictor/response/layer process plots; and both annual flux populations. A representative subset does not complete r2.
+
+Preserve release_0003 measurement values, masks, uncertainty definitions, calendar matching and effective depths. Its native surrogate-error and depth-conversion terms retain their original calibration provenance; they do not automatically define EFC operators. Link the [native](../surrogates/ppe2_native/release_0001/README.md) and [fixed-EFC](../surrogates/ppe2_efc_l3s3/release_0001/README.md) surrogate parents and the reviewed [native calibration](../calibration/README.md#publication-review). Parameter exports alone do not establish optimized full-ELM runs.
+
+Existing cases and model outputs supply this revision. Preserve r1 and identify r2 analysis/script changes; do not rerun ELM, refit models, regenerate observations or change selections during packaging. Nine-site expansion and optimized full-ELM publication require their own completion evidence. EFC MCMC remains deferred to Session 1/2 dependencies.
 
 ## Three experiment purposes
 
@@ -37,7 +53,7 @@ When campaigns are added, use a compact index with **campaign identity, purpose,
 
 Use the accepted metric definitions and report GPP/SR observation agreement, soil C/N/C:N, annual GPP/NEE/SR/HR totals and relevant differences, and process relationships. Explain which comparisons answer model-structure, parameter-calibration or combined-effect questions. For PPE, retain individual-member scores and a readable distribution; metrics of the ensemble-median trajectory are a separate quantity.
 
-For optimized ELM runs, compare actual ELM output with the frozen source surrogate for the exact parameter solutions actually simulated under compatible forcing, state, target and depth definitions. Identify the observation version used in every comparison. The [nominated EFC analysis commit](https://github.com/TianyiHu123/E3SM_Soil_EFC/commit/91a54a9fa7423bb7753602b31bbcace4aba9b6a2) supplies the existing PPE2 top-five selection and process-relationship evidence. Reuse its relevant methods and backing data. For current PPE2, the complete agreed response/predictor/rank/layer inventory in [PPE2_PUBLICATION.md](PPE2_PUBLICATION.md) is required; a representative process subset does not satisfy that inventory. Scripts and routine logs remain external.
+For optimized ELM runs, compare actual ELM output with the frozen source surrogate for the exact parameter solutions actually simulated under compatible forcing, state, target and depth definitions. Identify the observation version used in every comparison. The [nominated EFC analysis commit](https://github.com/TianyiHu123/E3SM_Soil_EFC/commit/91a54a9fa7423bb7753602b31bbcace4aba9b6a2) supplies the existing PPE2 top-five selection and process-relationship evidence. Reuse its relevant methods and backing data. For all PPE comparisons, the complete applicable response/predictor/rank/layer inventory in [PPE_PUBLICATION.md](PPE_PUBLICATION.md), bound to the campaign's stated variables and coverage, is required; a representative process subset does not satisfy that inventory. Scripts and routine logs remain external.
 
 ## PPE2 top-five performance benchmark
 
