@@ -94,6 +94,10 @@ The [accepted EFC example](https://github.com/TianyiHu123/E3SM_Soil_EFC/commit/9
 
 {Record parameter definitions, bounds, sampling design, realized/usable member coverage and connection to surrogate-training datasets. Link the member-level metric table and ensemble distributions. Describe sensitivity evidence only when actually computed; ensemble spread alone does not establish formal parameter sensitivity.}
 
+When best-member selection is part of the campaign question, retain its existing criterion, eligibility pool, ranking/tie rules, observations, period and selected identities. Report each selected member's five GPP/SR metrics, valid counts and units, plus the stock values and score used in selection. Preserve exact parameter-vector identities and compact comparison data for later optimized-ELM benchmarks. For the current four-site PPE2 publication, include the [agreed top-five benchmark](../experiments/README.md#ppe2-top-five-performance-benchmark); adding descriptive metrics does not change the original ranking.
+
+Separately selected native/EFC best members answer a best-performance comparison. Show physical scores and their trade-offs; family-local ordinal rank sums do not quantify cross-family effect sizes. Identify selection and evaluation on the same observations as in-sample performance.
+
 ### Optimized full ELM
 
 {Link the corresponding native or EFC surrogate and calibration releases. Record exact parameter-solution identities, vectors and selection provenance; distinguish selected solutions from the subset actually simulated.}
@@ -104,6 +108,8 @@ The [accepted EFC example](https://github.com/TianyiHu123/E3SM_Soil_EFC/commit/9
 
 Compare actual ELM outputs with the frozen source surrogate's predictions for the exact simulated solutions. Establish compatible model variant, forcing, initialization/target state, period and depth. Equal parameter vectors alone do not ensure comparable targets. Describe approximation differences and unavailable/incompatible evidence explicitly.
 
+When a matching PPE best-member benchmark has been published, also compare the actual optimized ELM solutions against its best member and top-five distribution within the same model family. Use compatible observations, evaluation period/masks and stock operators; identify any new evaluation revision. Preserve true-control and ensemble-context comparisons alongside this benchmark. Surrogate-only candidate predictions are a different evidence type from actual optimized ELM output.
+
 ## Comparisons and interpretation
 
 | Contrast retained in this report | Question / result | Conditions and limits |
@@ -112,7 +118,7 @@ Compare actual ELM outputs with the frozen source surrogate's predictions for th
 
 {Keep only relevant contrasts: native versus EFC controls; each optimized model versus its own control; optimized native versus optimized EFC; or native versus EFC PPE. A separate comparison record is useful only when it has its own scientific purpose.}
 
-Name a **temporary PPE-median reference** explicitly when a true control is unavailable, including its source campaign and member population. A pointwise median may not be a simulated member. For paired PPE contrasts, match physical parameter vectors and compatible setup; matching member IDs or ranks alone is insufficient. Comparing separately optimized native/EFC models combines model-treatment and parameter differences and does not isolate EFC structure alone.
+Name a **temporary PPE-median reference** explicitly when a true control is unavailable, including its source campaign and member population. A pointwise median may not be a simulated member. For a same-parameter PPE treatment contrast, match physical parameter vectors and compatible setup; matching member IDs or ranks alone is insufficient. Independently selected top members may instead be compared by rank for the best-performance question, with selection and setup differences explicit. Comparing separately optimized native/EFC models combines model-treatment and parameter differences and does not isolate EFC structure alone.
 
 **Conclusion and limitations:** {What the evidence supports, quantitative trade-offs, uncertainty, missing results and which new question follows.}
 
