@@ -16,7 +16,9 @@ Use the [reporting templates](templates/README.md). Adapt existing adequate repo
 
 Update the result's area index and any affected overview entries alongside the contribution. Read the entire overview afterward and reconcile statuses, findings, open questions and next actions. Preserve dates for evidence not freshly verified. Distinguish files present in the hub, externally stored material, and planned additions. No separate review report or registry is required.
 
-For source code, record repository, branch and exact relevant commit, including a separate inference/analysis revision when different. Keep code in its owning repository; include only useful configuration snapshots or small usage examples. Link related observation, surrogate, calibration and experiment identities explicitly.
+For model, workflow, surrogate and calibration source code, record the owning repository, branch and exact relevant commit, including a separate inference/analysis revision when different. Keep that code in its owning repository; include only useful configuration snapshots or small usage examples. Link related observation, surrogate, calibration and experiment identities explicitly.
+
+Experiment-specific publication scripts may remain in an identified publication folder under the model-experiment output directory on HPC. They do not require a separate repository or copies in the hub. Preserve the exact scripts used, and record their machine and absolute paths, content checksums, environment, commands, and input/output identities in the campaign's existing provenance record. Preserve earlier script versions when later changes affect a retained result. State that these scripts require HPC access; keep the main figures, tables and compact supporting data accessible in the hub. This allowance does not relocate reusable model or workflow code.
 
 ## Revisions
 

@@ -12,7 +12,7 @@ Coordination reviewed [published commit 771cb86](https://github.com/TianyiHu123/
 
 **Source-publication follow-up resolved December 21:** GitHub now resolves exact reporting/plotting/example commit [`d392bef5c5f585a16b9e0b7a2ccdbe600bc65cfa`](https://github.com/TianyiHu123/elm-olmt/tree/d392bef5c5f585a16b9e0b7a2ccdbe600bc65cfa/development/three_stage_surrogate/tools/hub_publication). The remote Git blob IDs match the owning checkout for README, export, example, both training patches and plotting patch. Applying each training patch to its recorded launch reconstructs the stated closeout driver/configuration bytes. The externally retained numerical export has the recorded SHA-256 `a8d0118cc44e7f7b1f2f1b32d7c775b6c3220250e0556db64f531731f40fab4c`; applying the published plotting patch reproduces the committed export byte-for-byte. The documented ancillary historical serializer/validator differences remain explicit. Together with coordination's numerical/definition review, this closes the identified surrogate publication follow-up without changing a numerical product.
 
-The next retained result is the existing native PPE2 four-site calibration package. EFC MCMC remains deferred until surrogate extraction and workflow improvements are complete.
+The [native PPE2 four-site calibration package](../calibration/README.md#publication-review) is now published and its December 21 review passed. The next publication stage is the existing native/fixed-EFC PPE2 model experiments on Perlmutter. EFC MCMC remains deferred until surrogate extraction and workflow improvements are complete.
 
 ## Principal full-chain baselines
 
