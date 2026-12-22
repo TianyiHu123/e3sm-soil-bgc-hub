@@ -10,14 +10,16 @@ Coordination's December 21 review of the [native four-site PPE2 calibration pack
 
 **Agreed observation authority:** use [release_0003](../observations/calibration_releases/README.md) for this four-site publication. Preserve its measurement values, eligibility masks, uncertainty definitions, calendar matching and effective observation depths. Its native surrogate-error and depth-conversion terms retain their original calibration provenance; they do not automatically define an EFC likelihood or EFC stock operator. Record the model-side stock integration used for each experiment and identify any difference from the earlier calibration analysis. A later observation release does not replace this authority automatically.
 
-Existing cases and model outputs supply this stage; new simulations and EFC MCMC are separate work. Nine-site expansion and optimized full-ELM publication follow evidence of actual completion. The Perlmutter hub checkout still needs to be identified before the local contribution.
+Existing cases and model outputs supply this stage; new simulations and EFC MCMC are separate work. Nine-site expansion and optimized full-ELM publication follow evidence of actual completion. Tianyi confirmed the Perlmutter hub checkout on December 22: `/pscratch/sd/t/tianyihu/e3sm-soil-bgc-hub`. The local agent verifies its origin, branch and synchronization before committing.
+
+The December 22 scope includes the existing top-five campaign analysis as a best-performance benchmark within each PPE family. Retain the selected members and their metrics in the current native/EFC PPE2 publication, with reusable identities for later comparison against actual optimized full-ELM results.
 
 ## Three experiment purposes
 
 | Purpose | Scientific role | Native and EFC variants |
 | --- | --- | --- |
 | Control | True reference for evaluating model behavior and subsequent changes; intended coverage is all nine NEON sites | ELM control and ELM control with EFC |
-| PPE | Parameter sensitivity and surrogate training; parent ensemble for optimization comparisons | ELM PPE and ELM PPE with EFC |
+| PPE | Ensemble performance, parameter sensitivity and surrogate training; best-member and parent-ensemble benchmarks for optimization comparisons | ELM PPE and ELM PPE with EFC |
 | Optimized | Full ELM evaluation using selected parameters from the corresponding surrogate/calibration family | Optimized native ELM and optimized EFC ELM, with their own identified solution sets |
 
 While suitable control runs are unavailable, clearly label a PPE median as a temporary reference. Keep the existing four-site PPE2 results identifiable when extending to nine sites, including whether earlier simulations were reused or rerun.
@@ -28,7 +30,24 @@ When campaigns are added, use a compact index with **campaign identity, purpose,
 
 Use the accepted metric definitions and report GPP/SR observation agreement, soil C/N/C:N, annual GPP/NEE/SR/HR totals and relevant differences, and process relationships. Explain which comparisons answer model-structure, parameter-calibration or combined-effect questions. For PPE, retain individual-member scores and a readable distribution; metrics of the ensemble-median trajectory are a separate quantity.
 
-For optimized ELM runs, compare actual ELM output with the frozen source surrogate for the exact parameter solutions actually simulated under compatible forcing, state, target and depth definitions. Identify the observation version used in every comparison. The [nominated EFC analysis commit](https://github.com/TianyiHu123/E3SM_Soil_EFC/commit/91a54a9fa7423bb7753602b31bbcace4aba9b6a2) is a process-relationship example, not a requirement to duplicate its entire script or log collection.
+For optimized ELM runs, compare actual ELM output with the frozen source surrogate for the exact parameter solutions actually simulated under compatible forcing, state, target and depth definitions. Identify the observation version used in every comparison. The [nominated EFC analysis commit](https://github.com/TianyiHu123/E3SM_Soil_EFC/commit/91a54a9fa7423bb7753602b31bbcace4aba9b6a2) supplies the existing PPE2 top-five selection and process-relationship evidence. Retain the relevant scientific results with compact backing data; its full script, log and figure collection need not be duplicated.
+
+## PPE2 top-five performance benchmark
+
+The [existing analysis](https://github.com/TianyiHu123/E3SM_Soil_EFC/blob/91a54a9fa7423bb7753602b31bbcace4aba9b6a2/log/07_ppe2_top5_hydrothermal_analysis.md) selects the best joint performers separately within the native and fixed-EFC ensembles at ABBY, JERC, OSBS and SOAP. Its purpose is to compare performance attainable among the sampled PPE members and preserve benchmarks for later optimized full-ELM runs. This analysis belongs within the PPE campaign records; it does not require another experiment type or a duplicate full report.
+
+Preserve the existing selection: each family/site ranks 1,024 eligible members using daily 2019–2024 GPP RMSE, daily SR RMSE and the original joint C/N log-residual score against release_0003. The C/N score is the recorded quadratic log-residual term `rᵀΣ_obs⁻¹r`, using the observation-only covariance at CV 0.3 and each family's preprocessed spinup `TOTSOMC_NEONDEPTH` / `TOTSOMN_NEONDEPTH`. Sum the three 1-based ordinal ranks; break ties by GPP RMSE, SR RMSE, C/N score, then member ID. Additional reporting metrics describe those same selected members and do not silently rerank them. A different criterion, period, mask or stock operator is an identified analysis revision.
+
+| Retained evidence | Content |
+| --- | --- |
+| Selection and identity | Top five per site/family: 40 member-treatment entries across four sites, with original rank, member/sample-row mapping, physical parameter-vector identity, component scores/ranks, summed rank and source references. Link the complete existing ranking tables and preserve the declared eligibility/selection rule. |
+| Individual-member metrics | For every selected member, list GPP and SR predictive R², RMSE, Pearson r, refined Willmott d_r and KGE (2009), plus valid count, units, period and mask identity. Keep existing MAE/bias as supplementary evidence. Display depth-matched C/N/C:N values and the original C/N selection score separately. |
+| Native versus EFC best performance | Compare rank 1 and the full top five with readable per-member metrics, representative flux/stock figures and selected process relationships. Explain trade-offs across GPP, SR and stocks. Retain the full-ensemble distribution and median trajectory as context. |
+| Future optimized-ELM benchmark | Preserve the selected member identities, parameter vectors and compact daily/stock comparison data. Later compare actual optimized ELM solutions with the best PPE member and top-five distribution in their own model family, using compatible observations, period, masks, forcing/state and stock definitions. Cross-family best-performance comparisons may also be retained with these differences explicit. |
+
+Historical source labels such as `control_member` identify a native PPE member; label that member as native PPE in the hub, separately from the Control experiment purpose.
+
+Independently selected native/EFC members can be compared by rank to answer the best-performance question. Their physical metric differences are meaningful under the declared common evaluation basis; differences between family-local rank sums are not effect sizes. A same-parameter treatment comparison is a separate contrast and requires matched physical vectors and compatible setup. Results selected and evaluated on the same observations describe in-sample performance. A future benchmark must use a compatible evaluation basis; the existing top-five 2019–2024 window must not be silently mixed with a different calibration-reporting window.
 
 ## Inputs and storage
 
