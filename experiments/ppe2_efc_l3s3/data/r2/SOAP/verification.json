@@ -1,0 +1,273 @@
+{
+  "annual_RR_min_gC_m2_year": 0.0,
+  "annual_RR_negative_member_years": 0,
+  "annual_flux_source": "whole-column annual h0 time means times exact 365-day duration; direct compatible HR/RR, independently checked against eight HR pools and SR-HR before aggregation",
+  "annual_member_years": 6144,
+  "family": "efc_l3s3",
+  "feature_source": "/pscratch/sd/t/tianyihu/efc-model-refactor/elm/features.py",
+  "feature_source_sha256": "5a08363d28ac022b41f8cc4bf653f46aac1422238cd6b933b9d4a5e801030034",
+  "grid": {
+    "dzsoi_m": [
+      0.01751281740143895,
+      0.027578969951719046,
+      0.04547003284096718,
+      0.07496741227805614,
+      0.12360036745667458,
+      0.20378254354000092,
+      0.335980623960495,
+      0.5539383888244629,
+      0.9132900238037109,
+      1.5057607293128967,
+      2.4825795888900757,
+      4.093081951141357,
+      6.748351573944092,
+      11.126149654388428,
+      13.851150512695312
+    ],
+    "partial_layer_weights_m": [
+      0.01751281740143895,
+      0.027578969951719046,
+      0.04547003284096718,
+      0.07496741227805614,
+      0.12360036745667458,
+      0.20378254354000092,
+      0.335980623960495,
+      0.5539383888244629,
+      0.7471688437461852,
+      0.0
+    ],
+    "zisoi_m": [
+      0.0,
+      0.01751281740143895,
+      0.045091787353158,
+      0.09056182019412518,
+      0.16552923247218132,
+      0.2891295999288559,
+      0.4929121434688568,
+      0.8288927674293518,
+      1.3828311562538147,
+      2.2961211800575256,
+      3.8018819093704224,
+      6.284461498260498,
+      10.377543449401855,
+      17.125895023345947,
+      28.252044677734375,
+      42.10319519042969
+    ],
+    "zsoi_m": [
+      0.0071006352081894875,
+      0.027924999594688416,
+      0.06225857511162758,
+      0.11886506527662277,
+      0.21219339966773987,
+      0.3660658001899719,
+      0.6197584867477417,
+      1.038027048110962,
+      1.7276352643966675,
+      2.864607095718384,
+      4.739156723022461,
+      7.829766273498535,
+      12.925320625305176,
+      21.32646942138672,
+      35.17761993408203
+    ]
+  },
+  "h0_hourly_all_member_GPP_SR": {
+    "GPP": {
+      "max_absolute_gC_m2_year": 0.00022396998838303261,
+      "max_relative": 5.861618460509675e-08
+    },
+    "SR": {
+      "max_absolute_gC_m2_year": 5.7769648265093565e-05,
+      "max_relative": 5.870971313200046e-08
+    }
+  },
+  "h0_hourly_selected": [
+    {
+      "max_h0_hourly_difference_gC_m2_year": 1.4507486412185244e-05,
+      "member_id": "g00598",
+      "variable": "NEE"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 9.327696352556814e-05,
+      "member_id": "g00598",
+      "variable": "GPP"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 5.477049853652716e-05,
+      "member_id": "g00598",
+      "variable": "SR"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 2.462749364440242e-05,
+      "member_id": "g00598",
+      "variable": "HR"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 1.2233235167968814e-05,
+      "member_id": "g00598",
+      "variable": "RR"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 2.4077369744190946e-05,
+      "member_id": "g00334",
+      "variable": "NEE"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 5.952476294623921e-05,
+      "member_id": "g00334",
+      "variable": "GPP"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 4.710891516879201e-05,
+      "member_id": "g00334",
+      "variable": "SR"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 2.6636280381353572e-05,
+      "member_id": "g00334",
+      "variable": "HR"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 1.057442773344519e-05,
+      "member_id": "g00334",
+      "variable": "RR"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 2.173174914332776e-05,
+      "member_id": "g00403",
+      "variable": "NEE"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 0.00010638333105816855,
+      "member_id": "g00403",
+      "variable": "GPP"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 5.518959369510412e-05,
+      "member_id": "g00403",
+      "variable": "SR"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 2.5159829419862945e-05,
+      "member_id": "g00403",
+      "variable": "HR"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 1.3855310498911422e-05,
+      "member_id": "g00403",
+      "variable": "RR"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 7.897624982433626e-06,
+      "member_id": "g00314",
+      "variable": "NEE"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 0.00010447202794239274,
+      "member_id": "g00314",
+      "variable": "GPP"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 5.213805707171559e-05,
+      "member_id": "g00314",
+      "variable": "SR"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 2.6177792733506067e-05,
+      "member_id": "g00314",
+      "variable": "HR"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 2.3680104277445935e-05,
+      "member_id": "g00314",
+      "variable": "RR"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 1.6832199548844073e-05,
+      "member_id": "g00524",
+      "variable": "NEE"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 4.1056054669752484e-05,
+      "member_id": "g00524",
+      "variable": "GPP"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 5.6093267630785704e-05,
+      "member_id": "g00524",
+      "variable": "SR"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 2.5688609639473725e-05,
+      "member_id": "g00524",
+      "variable": "HR"
+    },
+    {
+      "max_h0_hourly_difference_gC_m2_year": 2.44182274400373e-05,
+      "member_id": "g00524",
+      "variable": "RR"
+    }
+  ],
+  "hourly_annual_coverage": 8760,
+  "max_HR_minus_eight_components_rate": 1.5916157281026244e-12,
+  "max_NEE_minus_ER_minus_GPP_rate": 1.0913936421275139e-11,
+  "max_direct_RR_minus_SR_minus_HR_rate": 2.7284841053187847e-12,
+  "max_stock_full_reconstruction_relative_error": 8.35774615318221e-08,
+  "member_count": 1024,
+  "observation_counts": {
+    "daily_GPP": 183,
+    "daily_SR": 1068,
+    "hourly_GPP": 20276,
+    "hourly_SR": 26191
+  },
+  "observation_manifest_sha256": "599b3151e07e8904d3dcdeed698be559186011d97d005772b2f7e5f979474f60",
+  "period": "2019-01-01/2025-01-01 exclusive; noleap",
+  "physical_hours_per_member": 52560,
+  "r1_daily_metric_max_absolute_difference": 1.9895196601282805e-13,
+  "raw_h1_hash_definition": "time bounds float64 little endian, followed by field name and consumed field values float64 little endian in recorded field order; not raw file byte checksum",
+  "selected_RR_diagnostics": [
+    {
+      "RR_min_gC_m2_day": 0.5109551988425665,
+      "RR_negative_days": 0,
+      "RR_negative_hours": 0,
+      "member_id": "g00598"
+    },
+    {
+      "RR_min_gC_m2_day": 0.5467655819302308,
+      "RR_negative_days": 0,
+      "RR_negative_hours": 0,
+      "member_id": "g00334"
+    },
+    {
+      "RR_min_gC_m2_day": 0.4771373431140091,
+      "RR_negative_days": 0,
+      "RR_negative_hours": 0,
+      "member_id": "g00403"
+    },
+    {
+      "RR_min_gC_m2_day": 0.5454890467262885,
+      "RR_negative_days": 0,
+      "RR_negative_hours": 0,
+      "member_id": "g00314"
+    },
+    {
+      "RR_min_gC_m2_day": 0.5268817840260454,
+      "RR_negative_days": 0,
+      "RR_negative_hours": 0,
+      "member_id": "g00524"
+    }
+  ],
+  "selected_members": [
+    598,
+    334,
+    403,
+    314,
+    524
+  ],
+  "selection_unchanged": true,
+  "site": "SOAP",
+  "source_inputs_sha256": "222500a3dfa1c88ea299039b61f26ebb7c2e8f888969ab5bd57ffd7aa881f5d9",
+  "status": "passed",
+  "stock_depth_m": 2.13
+}

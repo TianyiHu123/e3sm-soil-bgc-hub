@@ -1,0 +1,17 @@
+family,site,resolution,variable,n_valid,period,calendar,units,mask
+native,ABBY,daily,GPP,329,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 GPP_eligible
+native,ABBY,daily,SR,1083,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 SR_eligible
+native,ABBY,hourly,GPP,17186,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 GPP_valid
+native,ABBY,hourly,SR,26264,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 SR_valid
+native,JERC,daily,GPP,448,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 GPP_eligible
+native,JERC,daily,SR,1715,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 SR_eligible
+native,JERC,hourly,GPP,21443,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 GPP_valid
+native,JERC,hourly,SR,43126,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 SR_valid
+native,OSBS,daily,GPP,414,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 GPP_eligible
+native,OSBS,daily,SR,952,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 SR_eligible
+native,OSBS,hourly,GPP,18541,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 GPP_valid
+native,OSBS,hourly,SR,26051,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 SR_valid
+native,SOAP,daily,GPP,183,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 GPP_eligible
+native,SOAP,daily,SR,1068,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 SR_eligible
+native,SOAP,hourly,GPP,20276,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 GPP_valid
+native,SOAP,hourly,SR,26191,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 SR_valid

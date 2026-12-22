@@ -1,0 +1,2163 @@
+{
+  "availability": "complete local revision; Tianyi owns push/review",
+  "baseline": "fc1366ab3a839f3d5b27cc96fa04d7d45d3aecbf",
+  "commands": [
+    "sbatch /pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/extract_r2.slurm",
+    "sbatch --dependency=afterok:63681181 /pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/preview_r2.slurm",
+    "sbatch /pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/preview_r2b.slurm",
+    "sbatch /pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/full_r2.slurm",
+    "/global/common/software/nersc/pe/conda-envs/26.11.0/python-3.13/nersc-python/bin/python /pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/order_selected_tables_r2.py",
+    "/global/common/software/nersc/pe/conda-envs/26.11.0/python-3.13/nersc-python/bin/python /pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/finalize_r2.py"
+  ],
+  "date": "2026-12-22",
+  "environment": {
+    "packages": {
+      "matplotlib": "3.11.1",
+      "netCDF4": "1.7.4",
+      "numpy": "1.26.4",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1"
+    },
+    "python": "3.11.16 | packaged by conda-forge | (main, Aug 21 2026, 22:44:51) [GCC 14.4.0]",
+    "python_executable": "/global/common/software/m4803/conda/envs/OLMT_pm_TianyiPY311/bin/python"
+  },
+  "executed_setup": {
+    "OLMT_repository": {
+      "branch": "pmcpu",
+      "head": "813321128e897db139593c517b4975d83036172d",
+      "origin": "git@github.com:TianyiHu123/elm-olmt.git",
+      "path": "/pscratch/sd/t/tianyihu/elm-olmt",
+      "working_state": ""
+    },
+    "case_sourcemods": {
+      "ABBY": {
+        "CNStateType.F90": {
+          "path": "/global/homes/t/tianyihu/E3SM_Hu/case_run/SOIL_project/NEON_ppe2_vertc/ABBY/ABBY_ppe2_vertc_I20TRCNPRDCTCBC/SourceMods/src.elm/CNStateType.F90",
+          "sha256": "8241c6506676bc46f1a7e61e4223262a2f2e48ee03f53b355541e34beab5c2ec",
+          "size": 85052
+        },
+        "ColumnDataType.F90": {
+          "path": "/global/homes/t/tianyihu/E3SM_Hu/case_run/SOIL_project/NEON_ppe2_vertc/ABBY/ABBY_ppe2_vertc_I20TRCNPRDCTCBC/SourceMods/src.elm/ColumnDataType.F90",
+          "sha256": "abf2e37ecef25cfc074579cc8adc53662512dd3445a95634271175f174975317",
+          "size": 631153
+        },
+        "DecompCascadeCNMod.F90": {
+          "path": "/global/homes/t/tianyihu/E3SM_Hu/case_run/SOIL_project/NEON_ppe2_vertc/ABBY/ABBY_ppe2_vertc_I20TRCNPRDCTCBC/SourceMods/src.elm/DecompCascadeCNMod.F90",
+          "sha256": "3e4240a41aaf94306ad609653ea1665bbc1603e7bfe6a5d926902f39f41289f4",
+          "size": 56673
+        }
+      },
+      "JERC": {
+        "CNStateType.F90": {
+          "path": "/global/homes/t/tianyihu/E3SM_Hu/case_run/SOIL_project/NEON_ppe2_vertc/JERC/JERC_ppe2_vertc_I20TRCNPRDCTCBC/SourceMods/src.elm/CNStateType.F90",
+          "sha256": "8241c6506676bc46f1a7e61e4223262a2f2e48ee03f53b355541e34beab5c2ec",
+          "size": 85052
+        },
+        "ColumnDataType.F90": {
+          "path": "/global/homes/t/tianyihu/E3SM_Hu/case_run/SOIL_project/NEON_ppe2_vertc/JERC/JERC_ppe2_vertc_I20TRCNPRDCTCBC/SourceMods/src.elm/ColumnDataType.F90",
+          "sha256": "abf2e37ecef25cfc074579cc8adc53662512dd3445a95634271175f174975317",
+          "size": 631153
+        },
+        "DecompCascadeCNMod.F90": {
+          "path": "/global/homes/t/tianyihu/E3SM_Hu/case_run/SOIL_project/NEON_ppe2_vertc/JERC/JERC_ppe2_vertc_I20TRCNPRDCTCBC/SourceMods/src.elm/DecompCascadeCNMod.F90",
+          "sha256": "3e4240a41aaf94306ad609653ea1665bbc1603e7bfe6a5d926902f39f41289f4",
+          "size": 56673
+        }
+      },
+      "OSBS": {
+        "CNStateType.F90": {
+          "path": "/global/homes/t/tianyihu/E3SM_Hu/case_run/SOIL_project/NEON_ppe2_vertc/OSBS/OSBS_ppe2_vertc_I20TRCNPRDCTCBC/SourceMods/src.elm/CNStateType.F90",
+          "sha256": "8241c6506676bc46f1a7e61e4223262a2f2e48ee03f53b355541e34beab5c2ec",
+          "size": 85052
+        },
+        "ColumnDataType.F90": {
+          "path": "/global/homes/t/tianyihu/E3SM_Hu/case_run/SOIL_project/NEON_ppe2_vertc/OSBS/OSBS_ppe2_vertc_I20TRCNPRDCTCBC/SourceMods/src.elm/ColumnDataType.F90",
+          "sha256": "abf2e37ecef25cfc074579cc8adc53662512dd3445a95634271175f174975317",
+          "size": 631153
+        },
+        "DecompCascadeCNMod.F90": {
+          "path": "/global/homes/t/tianyihu/E3SM_Hu/case_run/SOIL_project/NEON_ppe2_vertc/OSBS/OSBS_ppe2_vertc_I20TRCNPRDCTCBC/SourceMods/src.elm/DecompCascadeCNMod.F90",
+          "sha256": "3e4240a41aaf94306ad609653ea1665bbc1603e7bfe6a5d926902f39f41289f4",
+          "size": 56673
+        }
+      },
+      "SOAP": {
+        "CNStateType.F90": {
+          "path": "/global/homes/t/tianyihu/E3SM_Hu/case_run/SOIL_project/NEON_ppe2_vertc/SOAP/SOAP_ppe2_vertc_I20TRCNPRDCTCBC/SourceMods/src.elm/CNStateType.F90",
+          "sha256": "8241c6506676bc46f1a7e61e4223262a2f2e48ee03f53b355541e34beab5c2ec",
+          "size": 85052
+        },
+        "ColumnDataType.F90": {
+          "path": "/global/homes/t/tianyihu/E3SM_Hu/case_run/SOIL_project/NEON_ppe2_vertc/SOAP/SOAP_ppe2_vertc_I20TRCNPRDCTCBC/SourceMods/src.elm/ColumnDataType.F90",
+          "sha256": "abf2e37ecef25cfc074579cc8adc53662512dd3445a95634271175f174975317",
+          "size": 631153
+        },
+        "DecompCascadeCNMod.F90": {
+          "path": "/global/homes/t/tianyihu/E3SM_Hu/case_run/SOIL_project/NEON_ppe2_vertc/SOAP/SOAP_ppe2_vertc_I20TRCNPRDCTCBC/SourceMods/src.elm/DecompCascadeCNMod.F90",
+          "sha256": "3e4240a41aaf94306ad609653ea1665bbc1603e7bfe6a5d926902f39f41289f4",
+          "size": 56673
+        }
+      }
+    },
+    "configs": {
+      "ABBY": {
+        "biogeochemistry": {
+          "fates_pft": "0",
+          "nutrient_comp": "RD",
+          "nutrients": "CNP",
+          "pft_duplicates": "0",
+          "soil_decomp": "CTC",
+          "use_crop": "False",
+          "use_fates": "False",
+          "use_hydrstress": "False"
+        },
+        "case_options": {
+          "domainfile": "/pscratch/sd/t/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/domain.lnd.1x1pt_ABBY.nc",
+          "flanduse_timeseries": "",
+          "paramfile": "/global/cfs/cdirs/e3sm/inputdata/lnd/clm2/paramdata/clm_params_c211124.nc",
+          "srcmods": "/global/homes/t/tianyihu/E3SM_Hu/case_run/Scripts/SOIL_project/SourceMods/control",
+          "surffile": "/pscratch/sd/t/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY/surfdata_1x1_NEON_ABBY_hist_2000_c260408.nc",
+          "use_nofire": ".true.",
+          "use_vertsoilc": ".true."
+        },
+        "ensemble": {
+          "ensemble_file": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/sobol18_1024.txt",
+          "np_ensemble": "512",
+          "nsamples": "1024",
+          "parm_list": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/NEON_ppe2_vertc_parmfile"
+        },
+        "machine": {
+          "caseroot": "/global/homes/t/tianyihu/E3SM_Hu/case_run/SOIL_project/NEON_ppe2_vertc/ABBY",
+          "exeroot": "",
+          "inputdata": "/global/cfs/cdirs/e3sm/inputdata",
+          "machine_name": "pm-cpu",
+          "modelroot": "/global/homes/t/tianyihu/E3SM_Hu",
+          "olmt_condaenv": "OLMT_pm_TianyiPY311",
+          "project": "m4803",
+          "ptclminfodata": "/global/homes/t/tianyihu/E3SM_Hu/components/elm/tools/PTCLM/PTCLM_ctsmneon",
+          "queue": "regular",
+          "runroot": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/ABBY"
+        },
+        "postprocessing": {
+          "endyear": "2024",
+          "frequency": "hourly",
+          "startyear": "2018",
+          "variables": "GPP, NEE, ER, SR, NPP, H2OSOI, TSOI, SMP,\nCWDC, LITR1C, LITR2C, LITR3C, SOIL1C, SOIL2C, SOIL3C, SOIL4C,\nCWDC_HR, LITR1_HR, LITR2_HR, LITR3_HR, SOIL1_HR, SOIL2_HR, SOIL3_HR, SOIL4_HR,\nT_SCALAR, W_SCALAR, O_SCALAR, FPI, FPI_P,\nK_CWD,K_LITR1,K_LITR2,K_LITR3,K_SOIL1,K_SOIL2,K_SOIL3,K_SOIL4"
+        },
+        "run_lengths": {
+          "nyear_spinup_cycle": "5",
+          "nyears_ad": "200",
+          "nyears_final": "200",
+          "nyears_trans": "7",
+          "trans_startyear": "2018",
+          "walltime_ad": "06:00:00",
+          "walltime_final": "06:00:00",
+          "walltime_trans": "02:00:00"
+        },
+        "simulation": {
+          "case_names": "ABBY_ppe2_vertc",
+          "metdir": "/pscratch/sd/t/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/ABBY",
+          "mettype": "site",
+          "res": "hcru_hcru",
+          "runtype": "site",
+          "sitegroup": "PTCLMDATA",
+          "sites": "ABBY",
+          "use_cpl_bypass": "False"
+        }
+      },
+      "JERC": {
+        "biogeochemistry": {
+          "fates_pft": "0",
+          "nutrient_comp": "RD",
+          "nutrients": "CNP",
+          "pft_duplicates": "0",
+          "soil_decomp": "CTC",
+          "use_crop": "False",
+          "use_fates": "False",
+          "use_hydrstress": "False"
+        },
+        "case_options": {
+          "domainfile": "/pscratch/sd/t/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/domain.lnd.1x1pt_JERC.nc",
+          "flanduse_timeseries": "",
+          "paramfile": "/global/cfs/cdirs/e3sm/inputdata/lnd/clm2/paramdata/clm_params_c211124.nc",
+          "srcmods": "/global/homes/t/tianyihu/E3SM_Hu/case_run/Scripts/SOIL_project/SourceMods/control",
+          "surffile": "/pscratch/sd/t/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC/surfdata_1x1_NEON_JERC_hist_2000_c260408.nc",
+          "use_nofire": ".true.",
+          "use_vertsoilc": ".true."
+        },
+        "ensemble": {
+          "ensemble_file": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/sobol18_1024.txt",
+          "np_ensemble": "512",
+          "nsamples": "1024",
+          "parm_list": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/NEON_ppe2_vertc_parmfile"
+        },
+        "machine": {
+          "caseroot": "/global/homes/t/tianyihu/E3SM_Hu/case_run/SOIL_project/NEON_ppe2_vertc/JERC",
+          "exeroot": "",
+          "inputdata": "/global/cfs/cdirs/e3sm/inputdata",
+          "machine_name": "pm-cpu",
+          "modelroot": "/global/homes/t/tianyihu/E3SM_Hu",
+          "olmt_condaenv": "OLMT_pm_TianyiPY311",
+          "project": "m4803",
+          "ptclminfodata": "/global/homes/t/tianyihu/E3SM_Hu/components/elm/tools/PTCLM/PTCLM_ctsmneon",
+          "queue": "regular",
+          "runroot": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/JERC"
+        },
+        "postprocessing": {
+          "endyear": "2024",
+          "frequency": "hourly",
+          "startyear": "2018",
+          "variables": "GPP, NEE, ER, SR, NPP, H2OSOI, TSOI, SMP,\nCWDC, LITR1C, LITR2C, LITR3C, SOIL1C, SOIL2C, SOIL3C, SOIL4C,\nCWDC_HR, LITR1_HR, LITR2_HR, LITR3_HR, SOIL1_HR, SOIL2_HR, SOIL3_HR, SOIL4_HR,\nT_SCALAR, W_SCALAR, O_SCALAR, FPI, FPI_P,\nK_CWD,K_LITR1,K_LITR2,K_LITR3,K_SOIL1,K_SOIL2,K_SOIL3,K_SOIL4"
+        },
+        "run_lengths": {
+          "nyear_spinup_cycle": "5",
+          "nyears_ad": "200",
+          "nyears_final": "200",
+          "nyears_trans": "7",
+          "trans_startyear": "2018",
+          "walltime_ad": "06:00:00",
+          "walltime_final": "06:00:00",
+          "walltime_trans": "02:00:00"
+        },
+        "simulation": {
+          "case_names": "JERC_ppe2_vertc",
+          "metdir": "/pscratch/sd/t/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/JERC",
+          "mettype": "site",
+          "res": "hcru_hcru",
+          "runtype": "site",
+          "sitegroup": "PTCLMDATA",
+          "sites": "JERC",
+          "use_cpl_bypass": "False"
+        }
+      },
+      "OSBS": {
+        "biogeochemistry": {
+          "fates_pft": "0",
+          "nutrient_comp": "RD",
+          "nutrients": "CNP",
+          "pft_duplicates": "0",
+          "soil_decomp": "CTC",
+          "use_crop": "False",
+          "use_fates": "False",
+          "use_hydrstress": "False"
+        },
+        "case_options": {
+          "domainfile": "/pscratch/sd/t/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/domain.lnd.1x1pt_OSBS.nc",
+          "flanduse_timeseries": "",
+          "paramfile": "/global/cfs/cdirs/e3sm/inputdata/lnd/clm2/paramdata/clm_params_c211124.nc",
+          "srcmods": "/global/homes/t/tianyihu/E3SM_Hu/case_run/Scripts/SOIL_project/SourceMods/control",
+          "surffile": "/pscratch/sd/t/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS/surfdata_1x1_NEON_OSBS_hist_2000_c260408.nc",
+          "use_nofire": ".true.",
+          "use_vertsoilc": ".true."
+        },
+        "ensemble": {
+          "ensemble_file": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/sobol18_1024.txt",
+          "np_ensemble": "512",
+          "nsamples": "1024",
+          "parm_list": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/NEON_ppe2_vertc_parmfile"
+        },
+        "machine": {
+          "caseroot": "/global/homes/t/tianyihu/E3SM_Hu/case_run/SOIL_project/NEON_ppe2_vertc/OSBS",
+          "exeroot": "",
+          "inputdata": "/global/cfs/cdirs/e3sm/inputdata",
+          "machine_name": "pm-cpu",
+          "modelroot": "/global/homes/t/tianyihu/E3SM_Hu",
+          "olmt_condaenv": "OLMT_pm_TianyiPY311",
+          "project": "m4803",
+          "ptclminfodata": "/global/homes/t/tianyihu/E3SM_Hu/components/elm/tools/PTCLM/PTCLM_ctsmneon",
+          "queue": "regular",
+          "runroot": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/OSBS"
+        },
+        "postprocessing": {
+          "endyear": "2024",
+          "frequency": "hourly",
+          "startyear": "2018",
+          "variables": "GPP, NEE, ER, SR, NPP, H2OSOI, TSOI, SMP,\nCWDC, LITR1C, LITR2C, LITR3C, SOIL1C, SOIL2C, SOIL3C, SOIL4C,\nCWDC_HR, LITR1_HR, LITR2_HR, LITR3_HR, SOIL1_HR, SOIL2_HR, SOIL3_HR, SOIL4_HR,\nT_SCALAR, W_SCALAR, O_SCALAR, FPI, FPI_P,\nK_CWD,K_LITR1,K_LITR2,K_LITR3,K_SOIL1,K_SOIL2,K_SOIL3,K_SOIL4"
+        },
+        "run_lengths": {
+          "nyear_spinup_cycle": "5",
+          "nyears_ad": "200",
+          "nyears_final": "200",
+          "nyears_trans": "7",
+          "trans_startyear": "2018",
+          "walltime_ad": "06:00:00",
+          "walltime_final": "06:00:00",
+          "walltime_trans": "02:00:00"
+        },
+        "simulation": {
+          "case_names": "OSBS_ppe2_vertc",
+          "metdir": "/pscratch/sd/t/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/OSBS",
+          "mettype": "site",
+          "res": "hcru_hcru",
+          "runtype": "site",
+          "sitegroup": "PTCLMDATA",
+          "sites": "OSBS",
+          "use_cpl_bypass": "False"
+        }
+      },
+      "SOAP": {
+        "biogeochemistry": {
+          "fates_pft": "0",
+          "nutrient_comp": "RD",
+          "nutrients": "CNP",
+          "pft_duplicates": "0",
+          "soil_decomp": "CTC",
+          "use_crop": "False",
+          "use_fates": "False",
+          "use_hydrstress": "False"
+        },
+        "case_options": {
+          "domainfile": "/pscratch/sd/t/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/SOAP/domain.lnd.1x1pt_SOAP.nc",
+          "flanduse_timeseries": "",
+          "paramfile": "/global/homes/t/tianyihu/E3SM_Hu/case_run/Scripts/SOIL_project/paramfile/parampft1/clm_params_c211124_0.nc",
+          "srcmods": "/global/homes/t/tianyihu/E3SM_Hu/case_run/Scripts/SOIL_project/SourceMods/control",
+          "surffile": "/pscratch/sd/t/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/SOAP/surfdata_1x1_NEON_SOAP_hist_2000_c260408.nc",
+          "use_nofire": ".true.",
+          "use_vertsoilc": ".true."
+        },
+        "ensemble": {
+          "ensemble_file": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/sobol18_1024.txt",
+          "np_ensemble": "512",
+          "nsamples": "1024",
+          "parm_list": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/params/NEON_ppe2_vertc_parmfile"
+        },
+        "machine": {
+          "caseroot": "/global/homes/t/tianyihu/E3SM_Hu/case_run/SOIL_project/NEON_ppe2_vertc/SOAP",
+          "exeroot": "",
+          "inputdata": "/global/cfs/cdirs/e3sm/inputdata",
+          "machine_name": "pm-cpu",
+          "modelroot": "/global/homes/t/tianyihu/E3SM_Hu",
+          "olmt_condaenv": "OLMT_pm_TianyiPY311",
+          "project": "m4803",
+          "ptclminfodata": "/global/homes/t/tianyihu/E3SM_Hu/components/elm/tools/PTCLM/PTCLM_ctsmneon",
+          "queue": "regular",
+          "runroot": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/SOAP"
+        },
+        "postprocessing": {
+          "endyear": "2024",
+          "frequency": "hourly",
+          "startyear": "2018",
+          "variables": "GPP, NEE, ER, SR, NPP, H2OSOI, TSOI, SMP,\nCWDC, LITR1C, LITR2C, LITR3C, SOIL1C, SOIL2C, SOIL3C, SOIL4C,\nCWDC_HR, LITR1_HR, LITR2_HR, LITR3_HR, SOIL1_HR, SOIL2_HR, SOIL3_HR, SOIL4_HR,\nT_SCALAR, W_SCALAR, O_SCALAR, FPI, FPI_P,\nK_CWD,K_LITR1,K_LITR2,K_LITR3,K_SOIL1,K_SOIL2,K_SOIL3,K_SOIL4"
+        },
+        "run_lengths": {
+          "nyear_spinup_cycle": "5",
+          "nyears_ad": "200",
+          "nyears_final": "200",
+          "nyears_trans": "7",
+          "trans_startyear": "2018",
+          "walltime_ad": "06:00:00",
+          "walltime_final": "06:00:00",
+          "walltime_trans": "02:00:00"
+        },
+        "simulation": {
+          "case_names": "SOAP_ppe2_vertc",
+          "metdir": "/pscratch/sd/t/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/SOAP",
+          "mettype": "site",
+          "res": "hcru_hcru",
+          "runtype": "site",
+          "sitegroup": "PTCLMDATA",
+          "sites": "SOAP",
+          "use_cpl_bypass": "False"
+        }
+      }
+    },
+    "executed_OLMT_revision": null,
+    "model_repository": {
+      "branch": "v3.1.0-alpha-masterconfig/soil_decomp",
+      "head": "c5c57db25b68d8bc87e28f1ff60e6e849939af67",
+      "origin": "git@github.com:TianyiHu123/E3SM_Hu.git",
+      "path": "/global/homes/t/tianyihu/E3SM_Hu",
+      "working_state": "?? components/gcam/"
+    },
+    "model_revision": "c5c57db25b68d8bc87e28f1ff60e6e849939af67",
+    "native_OLMT_limitation": "original executed commit unavailable; current HEAD is only a reference",
+    "original_source_metadata": "r1 provenance/execution_identity.json and source identities at pinned baseline fc1366a"
+  },
+  "feature_source": "/pscratch/sd/t/tianyihu/efc-model-refactor/elm/features.py",
+  "feature_source_sha256": "5a08363d28ac022b41f8cc4bf653f46aac1422238cd6b933b9d4a5e801030034",
+  "full_hourly_cache": {
+    "ABBY": {
+      "GPP": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/cache/native/ABBY/GPP_hourly.npy",
+      "SR": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/cache/native/ABBY/SR_hourly.npy"
+    },
+    "JERC": {
+      "GPP": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/cache/native/JERC/GPP_hourly.npy",
+      "SR": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/cache/native/JERC/SR_hourly.npy"
+    },
+    "OSBS": {
+      "GPP": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/cache/native/OSBS/GPP_hourly.npy",
+      "SR": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/cache/native/OSBS/SR_hourly.npy"
+    },
+    "SOAP": {
+      "GPP": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/cache/native/SOAP/GPP_hourly.npy",
+      "SR": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/cache/native/SOAP/SR_hourly.npy"
+    }
+  },
+  "jobs": [
+    {
+      "accounting": "63681181|COMPLETED|0:0|00:06:53|256",
+      "job_id": 63681181,
+      "stage": "extraction"
+    },
+    {
+      "accounting": "63681460|FAILED|1:0|00:00:40|256",
+      "job_id": 63681460,
+      "stage": "first preview: tick-label plotting failure"
+    },
+    {
+      "accounting": "63681548|COMPLETED|0:0|00:00:18|256",
+      "job_id": 63681548,
+      "stage": "corrected preview"
+    },
+    {
+      "accounting": "63681662|COMPLETED|0:0|00:00:25|256",
+      "job_id": 63681662,
+      "stage": "readability preview"
+    },
+    {
+      "accounting": "63681760|COMPLETED|0:0|00:03:32|256",
+      "job_id": 63681760,
+      "stage": "complete render/package/verification"
+    }
+  ],
+  "numerical_verification": [
+    {
+      "RR_derived_before_aggregation": true,
+      "all_member_metric_rows": 4096,
+      "annual_member_years": 6144,
+      "cycle_member_bins_checked": 3940,
+      "direct_selected_and_median_metric_rows": 28,
+      "family": "native",
+      "metric_rows": 4104,
+      "selection_unchanged": true,
+      "site": "ABBY",
+      "status": "passed",
+      "undefined_metric_values": 40
+    },
+    {
+      "RR_derived_before_aggregation": true,
+      "all_member_metric_rows": 4096,
+      "annual_member_years": 6144,
+      "cycle_member_bins_checked": 4090,
+      "direct_selected_and_median_metric_rows": 28,
+      "family": "native",
+      "metric_rows": 4104,
+      "selection_unchanged": true,
+      "site": "JERC",
+      "status": "passed",
+      "undefined_metric_values": 36
+    },
+    {
+      "RR_derived_before_aggregation": true,
+      "all_member_metric_rows": 4096,
+      "annual_member_years": 6144,
+      "cycle_member_bins_checked": 4045,
+      "direct_selected_and_median_metric_rows": 28,
+      "family": "native",
+      "metric_rows": 4104,
+      "selection_unchanged": true,
+      "site": "OSBS",
+      "status": "passed",
+      "undefined_metric_values": 28
+    },
+    {
+      "RR_derived_before_aggregation": true,
+      "all_member_metric_rows": 4096,
+      "annual_member_years": 6144,
+      "cycle_member_bins_checked": 3515,
+      "direct_selected_and_median_metric_rows": 28,
+      "family": "native",
+      "metric_rows": 4104,
+      "selection_unchanged": true,
+      "site": "SOAP",
+      "status": "passed",
+      "undefined_metric_values": 24
+    }
+  ],
+  "observation_manifest_sha256": "599b3151e07e8904d3dcdeed698be559186011d97d005772b2f7e5f979474f60",
+  "original_ranking_revision": "91a54a9fa7423bb7753602b31bbcace4aba9b6a2",
+  "outputs": [
+    {
+      "relative_path": "README.md",
+      "sha256": "e2a0daf4cbd33d88180a79175b7c4af8f6e51545ef281185a24a99f113230144",
+      "size": 10459
+    },
+    {
+      "relative_path": "annual.md",
+      "sha256": "039ce079a3ce9b546d6b9b5f7bdd2473d6346e825ef71f5887958fe04137f835",
+      "size": 11772
+    },
+    {
+      "relative_path": "data/r2/ABBY/annual.npz",
+      "sha256": "fb815d84f6f6e2ea02094f95e0ad0a4cd262c90564ec0881bd7cc27d8f0383ac",
+      "size": 630173
+    },
+    {
+      "relative_path": "data/r2/ABBY/annual_members.csv",
+      "sha256": "073bbf6aa6c036eedbfe8dd892109950cd533ba1f6a95ac603370ab0e98822b0",
+      "size": 1156046
+    },
+    {
+      "relative_path": "data/r2/ABBY/cycles.npz",
+      "sha256": "6601555ef9691b9d152a3e79e56cf1c4774acdaa97967c609808e6808793ade6",
+      "size": 4582021
+    },
+    {
+      "relative_path": "data/r2/ABBY/flux.npz",
+      "sha256": "d7979502254aaaa79560c19eba5e83990589a852bf952a79864fca1bf1b3ea88",
+      "size": 4944837
+    },
+    {
+      "relative_path": "data/r2/ABBY/metric_statistics.csv",
+      "sha256": "cdbb873a968115d9a5c7eff8d5ce6543b89d8e8776633d386c36110253b64575",
+      "size": 828823
+    },
+    {
+      "relative_path": "data/r2/ABBY/metrics.csv",
+      "sha256": "3c7909dec4bc05987bd2771146ab8b1fb48db01dc460b5dfb42429d916883993",
+      "size": 790437
+    },
+    {
+      "relative_path": "data/r2/ABBY/observations.npz",
+      "sha256": "74a3276749c8ec6af97f34aae28ac4676288c87020de761cd1625c94f721875f",
+      "size": 890006
+    },
+    {
+      "relative_path": "data/r2/ABBY/selected_process.npz",
+      "sha256": "c34d7fc9f0adfe382254b03adb4edc2b5a8c6b12a0d9f1eec6458bce775aa6ce",
+      "size": 17111643
+    },
+    {
+      "relative_path": "data/r2/ABBY/source_inputs.jsonl.gz",
+      "sha256": "a6a198b29e9ac0e1d51b6a8f02c7ed41cb6243208aa11b98b4628b7dcbae200e",
+      "size": 432085
+    },
+    {
+      "relative_path": "data/r2/ABBY/verification.json",
+      "sha256": "257042d4226f6ace3ecff5abc018d29e623f8db551cfc3c60ce1ad1cd89ba112",
+      "size": 7638
+    },
+    {
+      "relative_path": "data/r2/JERC/annual.npz",
+      "sha256": "8653aa1a8d3302621dff8dadccb7176f7ae9bf1bd62290fa014c0b03fabc9eb2",
+      "size": 632479
+    },
+    {
+      "relative_path": "data/r2/JERC/annual_members.csv",
+      "sha256": "9a5dd6b4bcfbe4809229cb242121e29656eaaf86c92d032d0d1dad81f951e3bb",
+      "size": 1153996
+    },
+    {
+      "relative_path": "data/r2/JERC/cycles.npz",
+      "sha256": "4e547a523a0b8ae5eed5ac61cc3dd929790c9411583b54212f8b01add8a03dcb",
+      "size": 4762648
+    },
+    {
+      "relative_path": "data/r2/JERC/flux.npz",
+      "sha256": "f116c1b57bfb6e9c84dd6e8a0b0fe42f4e9baa2bc276f7d4e8ddf291daaaa3cd",
+      "size": 4931537
+    },
+    {
+      "relative_path": "data/r2/JERC/metric_statistics.csv",
+      "sha256": "0e7e7b9d3ce078ec7322e8163c398fa99e7df1de0e663e75ca602b10efb23995",
+      "size": 829752
+    },
+    {
+      "relative_path": "data/r2/JERC/metrics.csv",
+      "sha256": "f63160548d0ea281c0ba15da14462d0901c050fca32d2b4172099cf3dde229ff",
+      "size": 786297
+    },
+    {
+      "relative_path": "data/r2/JERC/observations.npz",
+      "sha256": "3944ded1ca846b2c7aae9c7e5cca395751f39e07cfff4582e6355cb1ec65dba1",
+      "size": 1207400
+    },
+    {
+      "relative_path": "data/r2/JERC/selected_process.npz",
+      "sha256": "9100ef8f6813b47be798e531f4fea9ab3951166c1134cea9d5c324403747f7ce",
+      "size": 17302884
+    },
+    {
+      "relative_path": "data/r2/JERC/source_inputs.jsonl.gz",
+      "sha256": "878b90ed707b747dcfef9e18939246dc419a53d0ab077febf7d8db217384a93d",
+      "size": 431977
+    },
+    {
+      "relative_path": "data/r2/JERC/verification.json",
+      "sha256": "20e228bd405c302c3375e2e534e86bdffc5315e267581c655f0e5107d5ffd786",
+      "size": 7637
+    },
+    {
+      "relative_path": "data/r2/OSBS/annual.npz",
+      "sha256": "a5953d2c3221e60bee6d018eb73eeeab0a760952bf899c3c44f25b1775d8973b",
+      "size": 629403
+    },
+    {
+      "relative_path": "data/r2/OSBS/annual_members.csv",
+      "sha256": "931554ed615bc7bcb89c5bed237e9b26497f33715077cd19071ba86e4f7cd8b6",
+      "size": 1156722
+    },
+    {
+      "relative_path": "data/r2/OSBS/cycles.npz",
+      "sha256": "80c056ab2017b7461ffbd598d11c4ce3546261a5b60a9924742df66fd07356db",
+      "size": 4644539
+    },
+    {
+      "relative_path": "data/r2/OSBS/flux.npz",
+      "sha256": "0047903b6d2f5605002dc0314e28bae020ec4e4d450ba14319b3247ca8d8caa6",
+      "size": 4925674
+    },
+    {
+      "relative_path": "data/r2/OSBS/metric_statistics.csv",
+      "sha256": "6a2ee908b2e855f96500cba8d3bc698bfd44c7334aff05a7537cf8b7f5e117f2",
+      "size": 826326
+    },
+    {
+      "relative_path": "data/r2/OSBS/metrics.csv",
+      "sha256": "f0c01cd2c58750abf54eb809ac790dc1daca07a5105fe7a094dd901a613ca4ae",
+      "size": 782616
+    },
+    {
+      "relative_path": "data/r2/OSBS/observations.npz",
+      "sha256": "94c299c015079c2f6a6db24d5af4887d7d303e8957a7e8b62733607e20ecdec9",
+      "size": 903678
+    },
+    {
+      "relative_path": "data/r2/OSBS/selected_process.npz",
+      "sha256": "54dd69744e90acd3f8b3db421a0a483e2d303c3b0789a4a20588a6358bdc77fc",
+      "size": 17334843
+    },
+    {
+      "relative_path": "data/r2/OSBS/source_inputs.jsonl.gz",
+      "sha256": "a1dc8d5807a1adfc39bab05af36f17c76ba1542dd2e3fb08434351ebd0fe414d",
+      "size": 432051
+    },
+    {
+      "relative_path": "data/r2/OSBS/verification.json",
+      "sha256": "f0ae18f4e6de6712b434001258fe99c31d8e8a74edd53c0a04d18925bfc9863a",
+      "size": 7635
+    },
+    {
+      "relative_path": "data/r2/SOAP/annual.npz",
+      "sha256": "31114fa311c844d02bdd423918ee63e92d22b2af8039321c8ae9595e4da5bc47",
+      "size": 631462
+    },
+    {
+      "relative_path": "data/r2/SOAP/annual_members.csv",
+      "sha256": "8b4793d1db5958b99266a0b6b1dccc72ddf37d70c6c0246b1289f46d41eccb3b",
+      "size": 1158180
+    },
+    {
+      "relative_path": "data/r2/SOAP/cycles.npz",
+      "sha256": "aeeffc6ed1d88ca8b5a88419eeaae9bfcecac6c37ba9d3d0a6c383da780a0629",
+      "size": 3985230
+    },
+    {
+      "relative_path": "data/r2/SOAP/flux.npz",
+      "sha256": "4f939cf217a48881f5631b312fda86bc9f9217296d47eaacff8e2dccf8bbf8e2",
+      "size": 4855726
+    },
+    {
+      "relative_path": "data/r2/SOAP/metric_statistics.csv",
+      "sha256": "4257078ca7e071074b5381dd53f4e5f22ca41f9648cd0c32f0a9a752db0f657b",
+      "size": 827028
+    },
+    {
+      "relative_path": "data/r2/SOAP/metrics.csv",
+      "sha256": "14d48c3a9a58724aa3c7cd18f73aa5f0b0d1d955573e758e4f398613aa1186fd",
+      "size": 785409
+    },
+    {
+      "relative_path": "data/r2/SOAP/observations.npz",
+      "sha256": "68f63511e9deac596cfad049d45e1b9433eb99d0c1a35b23857aea13a5059d5b",
+      "size": 821922
+    },
+    {
+      "relative_path": "data/r2/SOAP/selected_process.npz",
+      "sha256": "e8e8b70c299c7dd750b289bf8cb176947d6a8412edd8d3623cc1200c5bafc247",
+      "size": 17090120
+    },
+    {
+      "relative_path": "data/r2/SOAP/source_inputs.jsonl.gz",
+      "sha256": "62c65c8db4d5808056c5916f9eeb0ad538975b960efb0be92b38c8254d9692fe",
+      "size": 431938
+    },
+    {
+      "relative_path": "data/r2/SOAP/verification.json",
+      "sha256": "a1fca390ac5f0e1b16b60312d3c14ddd1324e480ac294ceab3b90c1fb98a0ad7",
+      "size": 7643
+    },
+    {
+      "relative_path": "data/r2/annual_flux_summary.csv",
+      "sha256": "ddb5f723143313042c6a007fc4328da15b730c7594eddf912110cecbfbc9c31f",
+      "size": 31836
+    },
+    {
+      "relative_path": "data/r2/annual_stock_summary.csv",
+      "sha256": "c131317a06dd7c82aad3445ea1e89ae36ac0a268177cb2bdb8ca6412deef111c",
+      "size": 15879
+    },
+    {
+      "relative_path": "data/r2/metric_distributions.csv",
+      "sha256": "7ae7d717dc3e9e75dbf299c7d9c18447182bc438b4fcac4339a04e21076eeab8",
+      "size": 23739
+    },
+    {
+      "relative_path": "data/r2/observation_coverage.csv",
+      "sha256": "0f75e9dc5d054a57f3a9b9f3ede6da3f36c303c79e025bbb721fb175a66d78c0",
+      "size": 1734
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/README.md",
+      "sha256": "56f983c00e18fd22be22fcd6c10bc173a99105c75c0e68a674638206673e9ab7",
+      "size": 1220
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/annual_stocks.png",
+      "sha256": "cc74b8b542dc5d2560b3601c53689699d24ff1522e37e56167765bfce3583c7e",
+      "size": 62567
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/daily_GPP.png",
+      "sha256": "a9914b869c9e98eae3e018326c378e780849dd3a60b08d7d186b322ee2d7ee89",
+      "size": 340857
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/daily_SR.png",
+      "sha256": "3cb7eabd420a1160bcbf2ee4725cc6f6f6d18ceaf44f171d0a8e732241a6ed93",
+      "size": 302585
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/diurnal_cycles.png",
+      "sha256": "d1483f529ceeccb3f9f411448944f25310cb1a4ff1c85c27670c4fdd91f5fbf5",
+      "size": 233599
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2019_Q1.png",
+      "sha256": "9ee6653e937387d7a5dad11803c07e535d11ac9c0c867797ab30f9e58e30e424",
+      "size": 314362
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2019_Q2.png",
+      "sha256": "8768ebdb419edfc375fd6c6055b246bfdcc0716a8a8c6db3a064af05854f59c9",
+      "size": 363775
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2019_Q3.png",
+      "sha256": "dd11968993f69ecabf980c8fdd4c8247418b1f057557d2ad7a8c28347a7c78f6",
+      "size": 343406
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2019_Q4.png",
+      "sha256": "9882d2e386fbeac8b76535874d55d1c1b5e583aa9d7f411a7ba76e916491e380",
+      "size": 334259
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2020_Q1.png",
+      "sha256": "737947eb0e0290fd3946d60401380dea555f9eddf924908892dc4923c2b50184",
+      "size": 330854
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2020_Q2.png",
+      "sha256": "027124459229895c44ef6c750329ac666aedde051043450ee133217bb90d99fb",
+      "size": 341106
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2020_Q3.png",
+      "sha256": "292688aad523eb8912cdb3fcef8fc275e953657ee0b01b64633ea7301724e75b",
+      "size": 327642
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2020_Q4.png",
+      "sha256": "7e9650f2b6c938772d6a5fbaaaa5612ff67906d764beb60b7a140348aa2c3d17",
+      "size": 361382
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2021_Q1.png",
+      "sha256": "9d6d036f04595862f72fc984a153ef765b5078b05bc504d9b24bb0ffac3ae93f",
+      "size": 389209
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2021_Q2.png",
+      "sha256": "627c5162153aef60065709a8ee8a589c7112439dec63046959d3f3d259410d34",
+      "size": 411736
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2021_Q3.png",
+      "sha256": "fe8980e80751ebd86fc45efd48c749c0b6aa55292e1fe11d96a33bca1c61f13b",
+      "size": 373373
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2021_Q4.png",
+      "sha256": "b94e579f9095a0c3379c044289f303edc386cae54cb685cb6e49eaccbcc04d86",
+      "size": 319952
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2022_Q1.png",
+      "sha256": "16064f2eec45d372076aeba0cbc363cb72213e1c6d5491e548b1a222545c2c4a",
+      "size": 351698
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2022_Q2.png",
+      "sha256": "5df0ee3c63a69b2bd5c609d739040733073409cc06025ff742ab99b9fa6de869",
+      "size": 420042
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2022_Q3.png",
+      "sha256": "11400c2ec88a3edbc10b2b3619d5a8b2f21221c16e0862aa8d9daec78604260f",
+      "size": 394032
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2022_Q4.png",
+      "sha256": "c7b714e99050aa026f002e61336f604cceb04e3df97cfc1931aa8d6654c480b8",
+      "size": 316133
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2023_Q1.png",
+      "sha256": "91f7a9bbeb9f588faa3577f588a9c231925be01e6d8edeb93aa615eda5e978c5",
+      "size": 347851
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2023_Q2.png",
+      "sha256": "1497b58a0305c2d9df3ec92d41eac2592e7362c90f3e03d02ca09debff5e37eb",
+      "size": 424547
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2023_Q3.png",
+      "sha256": "174b72e41ad601bcc634d6ff5a25d20a43910729a4f7c6ec918721ec3b0603f1",
+      "size": 362392
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2023_Q4.png",
+      "sha256": "c2c7dd01582d5d99924df9848f908cba2c9b4945885cc8334c70fe093a881808",
+      "size": 339509
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2024_Q1.png",
+      "sha256": "a6d8c64d5b7571aa72855e915b513430b3feb704e41d55e100ebaa6a5561019c",
+      "size": 321435
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2024_Q2.png",
+      "sha256": "fd8633ac0c7c7b4a6fa774dec995aec9594ac1aba1c737c4e688c401e76562e2",
+      "size": 406496
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2024_Q3.png",
+      "sha256": "2410bea5e8fe7a1bb95d74556a9502a7253aad75ac41f12626b6f952c2445f72",
+      "size": 401520
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/hourly/2024_Q4.png",
+      "sha256": "57ce82b971a50a4f3ae6fbd31fb6b89fbb24e0f587795b399a660ee6bc9119af",
+      "size": 309146
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/metrics_daily.png",
+      "sha256": "29e05d899b5d22300d61240bacb1ca34ee5beab069294300f814aaf8f6457cf0",
+      "size": 156334
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/metrics_hourly.png",
+      "sha256": "defdc288c9186456b6e2abba329e583570120b1acf77bd37a801efa3b592a290",
+      "size": 157615
+    },
+    {
+      "relative_path": "full_ensemble/ABBY/seasonal_cycle.png",
+      "sha256": "3747df9afff3e50f3e272ba587fc8f62c075babe3cc63992891d855bed6b84ba",
+      "size": 155226
+    },
+    {
+      "relative_path": "full_ensemble/JERC/README.md",
+      "sha256": "2d122b4d9e330d90f2ce7b7b7125da47d7e842deef1a846feb399e0ea57c1277",
+      "size": 1220
+    },
+    {
+      "relative_path": "full_ensemble/JERC/annual_stocks.png",
+      "sha256": "0e90177340812eafce738b97f889b02125c2bb91200e2b71005650ef237f47de",
+      "size": 63003
+    },
+    {
+      "relative_path": "full_ensemble/JERC/daily_GPP.png",
+      "sha256": "fb324b00692fd97d485ff4aa5917476492128732ca392e2f2022059c6f386265",
+      "size": 379944
+    },
+    {
+      "relative_path": "full_ensemble/JERC/daily_SR.png",
+      "sha256": "07306bd228d41a3e8916ee562ad3cd753c4d7a3c825bab0191595148ab4717a8",
+      "size": 335939
+    },
+    {
+      "relative_path": "full_ensemble/JERC/diurnal_cycles.png",
+      "sha256": "8d70cb680fca57cc40957bea5edbfda482323cc95b967d0d4348a1de6dc49494",
+      "size": 238141
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2019_Q1.png",
+      "sha256": "6d551d6a22838c15430931671af8b6e217b07eea4834092400c12385f7295fe1",
+      "size": 325595
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2019_Q2.png",
+      "sha256": "987b4387e8f1565422444657bc172d0ef64bd6e892566f46a874683550b49184",
+      "size": 335827
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2019_Q3.png",
+      "sha256": "1eeedc0c16f9ed51a6a851955b46167c3c45053dc4820d6f2d4a2131ab9a9f09",
+      "size": 320572
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2019_Q4.png",
+      "sha256": "09ac6eb844866f00fad92b5d5a51e037e5bf0417dacf189224a96950978d2675",
+      "size": 314985
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2020_Q1.png",
+      "sha256": "9a59f40ba0be3acf47e291d84aff7a1d6ed5556288f6bcecb0f8bafcfda1337b",
+      "size": 340546
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2020_Q2.png",
+      "sha256": "55b71d713c370ef95df67dc39387e1015ad1e8711d4c843f0f5d84907b7ce6a1",
+      "size": 357096
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2020_Q3.png",
+      "sha256": "96a9e7a59276d092f4e9076d0a098c0d90af2bbf7a5e9e7e2cafdc6f42e81b3d",
+      "size": 383541
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2020_Q4.png",
+      "sha256": "edde6989ff02bdeb79b5e5e1e084d852f00368270bbe537dd9ac364c0d0b77b6",
+      "size": 363778
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2021_Q1.png",
+      "sha256": "fda81c7bcaecca70fa3bd2190c99eff4cc8a2c6766461f895651c0833ea397af",
+      "size": 347661
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2021_Q2.png",
+      "sha256": "64297c9a371b66dd766f72e9aee2b7a9c53673422e34e943e1d32c8c6789079a",
+      "size": 408425
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2021_Q3.png",
+      "sha256": "9afe140445fa53d58e324d9afe8e5e0f2fceddba2f3bd20b766f420ffd9131ee",
+      "size": 411815
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2021_Q4.png",
+      "sha256": "71b030d291caa88f857c2a72bbc55747844c9cf9f0003edb0152ed96e8da5075",
+      "size": 344861
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2022_Q1.png",
+      "sha256": "a9e02aa9a7f6437c28030fc7e5fe4d2ffb644807406c225434133c97c9c1ec93",
+      "size": 346274
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2022_Q2.png",
+      "sha256": "f8daa608f6b5fd0cf25cc1bbf7b0fda56c8d1481b7e2e9958d1f843581ec0858",
+      "size": 368822
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2022_Q3.png",
+      "sha256": "6cc18662818a9ee3cd8aa3a684c3408b574c36d21e6300f0b34732379110ae31",
+      "size": 410204
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2022_Q4.png",
+      "sha256": "61c705f6aa0ef358d6c00a4c30cd2f47cad53ec811f48e2280d4033de76eafc2",
+      "size": 357112
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2023_Q1.png",
+      "sha256": "6141dd760f3da1ba9095b00fd89666f22e917c70e43b3c0608cd38ac715750de",
+      "size": 363605
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2023_Q2.png",
+      "sha256": "97968956c6cf5c7c87a1d97ccd4fe19be58681a7d4f4f4e90bdfabd5b30da936",
+      "size": 378193
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2023_Q3.png",
+      "sha256": "c6bb3f0a2f5a6dc8f180d5c7a10b8409da7536224a637efc81f9c8aa4f765120",
+      "size": 317269
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2023_Q4.png",
+      "sha256": "9600fa606429bd7ab682221df81ba3161cfdc3eb4b709cfca019333ef3ce1fdf",
+      "size": 273541
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2024_Q1.png",
+      "sha256": "42d5c9b7ca9191422f5d4762162b1d1b69450fd53b35946ddd6d13d1d0321a06",
+      "size": 365267
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2024_Q2.png",
+      "sha256": "fa9c49c82ffba9d7481a20bba19267332056b6829da57fafbe558d9b431b428f",
+      "size": 408270
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2024_Q3.png",
+      "sha256": "ba58e88557546f3bcaffe1ce7f6d2d26e92f6ec827ac68a752dfcb66a11d718b",
+      "size": 402103
+    },
+    {
+      "relative_path": "full_ensemble/JERC/hourly/2024_Q4.png",
+      "sha256": "66273447bdef90691c18187916e0f901d8d1072c3c10cf0e0c974bf269d27ab7",
+      "size": 355028
+    },
+    {
+      "relative_path": "full_ensemble/JERC/metrics_daily.png",
+      "sha256": "bf6e78c64e46ddd79cc71b315f1405b031597c154bacd62930ea19e187498ade",
+      "size": 157053
+    },
+    {
+      "relative_path": "full_ensemble/JERC/metrics_hourly.png",
+      "sha256": "4fd2b291616bdb5a30b4b7706d1c6ee8575a58dba0758af71dd7b8091632407f",
+      "size": 159566
+    },
+    {
+      "relative_path": "full_ensemble/JERC/seasonal_cycle.png",
+      "sha256": "08a0bdb4bb29d4f529762d87089825726398cd071754f09dcaae21d798c4ce7f",
+      "size": 175151
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/README.md",
+      "sha256": "1c705b9234fd4b2681afe4d1d256f6101ef28e598ba9809bf55c99bfb1142e6d",
+      "size": 1220
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/annual_stocks.png",
+      "sha256": "6099eb58d6d66c2a5cdd5e324a0c006fef362ce47a60609c163f6b7e41adc65f",
+      "size": 63220
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/daily_GPP.png",
+      "sha256": "320946396ca9beff141f4b3a7a42076bcb80e11e0b52b86a67f6f4ee5e2251e8",
+      "size": 377395
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/daily_SR.png",
+      "sha256": "01ce4c1bb62aae093ca537a5f8d9cf47662f91ec3fcc556b2765e111aa8884c6",
+      "size": 344242
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/diurnal_cycles.png",
+      "sha256": "8e318252abebe6df345c51352aaf0e3a8080dc825d15a5842049c067b3bb93d5",
+      "size": 239702
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2019_Q1.png",
+      "sha256": "1e833b08c6319d8fdbb07efed911bb84dab34bc8d5968b2bcfed6e335b7c74d2",
+      "size": 320584
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2019_Q2.png",
+      "sha256": "42b9338ae6bf92674281a57ec519e02965f5994a59fbbd6bf14885fcf1553489",
+      "size": 330619
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2019_Q3.png",
+      "sha256": "9faadf794bc4972daf642eefba18e250c05d8175063c50dce0453d11e4e3ecb3",
+      "size": 335977
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2019_Q4.png",
+      "sha256": "40780af2912a3e19b549c337f1dcbf238b0fa7785c8ce095d9f69f9e3518c052",
+      "size": 329957
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2020_Q1.png",
+      "sha256": "cf5ce3d7f1ba20b9815a16921291a32e72cabf71ec59e779fa6fb7259d4cd4be",
+      "size": 334169
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2020_Q2.png",
+      "sha256": "761bf7ece35d5b0fa1e4c78cc533f9e14daa84e0ba392bee71f76c7bd97aa47a",
+      "size": 374082
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2020_Q3.png",
+      "sha256": "d26453a6a4967784b2e20c0aa730653e0ecb281c6332bc8ae024d11965e21d4e",
+      "size": 366953
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2020_Q4.png",
+      "sha256": "af3d49c5878190d9e1024ec303ff4267034d8dd8732bf14b29bdd1ceb839ff8f",
+      "size": 371514
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2021_Q1.png",
+      "sha256": "fd8316bfe2b07a2219de1952e9a9790459d19d7579abc2707be2ac1b00689752",
+      "size": 355425
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2021_Q2.png",
+      "sha256": "f279c31589187f18bc044b29e02f161f811c631008f5da82e50e3c1c57999136",
+      "size": 347776
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2021_Q3.png",
+      "sha256": "076c5016987f8d079356a30a59cc28cd86f7668cc7f3902a6ef0a36b5244fb5d",
+      "size": 377875
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2021_Q4.png",
+      "sha256": "6b27e8a5355e566125a7d7d413fedc38e87d5efb17bf8ad873466fb274bc0f59",
+      "size": 374130
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2022_Q1.png",
+      "sha256": "1719635473e3dad56770c7bc8c730a5e0cd44f2c6bed8f7dcf626f6096328133",
+      "size": 378518
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2022_Q2.png",
+      "sha256": "1d685d1e9bb28eef6556bb0f23a88e08999d7d8990d2bce3c0fb1cb5e9d6739a",
+      "size": 339606
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2022_Q3.png",
+      "sha256": "1ffe96eb6f797c6aea720e1cc3e5576af978c0627e474531a43cfc3049302612",
+      "size": 346621
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2022_Q4.png",
+      "sha256": "6073ada9fac925e0e215a2695d823180fd6553d4b7207edd65b95eb0ac85b9c8",
+      "size": 356040
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2023_Q1.png",
+      "sha256": "f8b09b661a755422bc829160fc548ff817fe44ff8cb5e69ccf96fcb5e960c143",
+      "size": 373028
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2023_Q2.png",
+      "sha256": "099dbc542e1239c5709cf44936ad21f29646fac50b5f28d431f1672fe82bc044",
+      "size": 367910
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2023_Q3.png",
+      "sha256": "80b32a13fc42e6dc1eb2f32baef944b881cefb85d5afbd10614a354d1fd9728c",
+      "size": 405163
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2023_Q4.png",
+      "sha256": "850a0f71f16bd80cfd4197041785673c87e169f01edfe9f4b78d9bb2425af8c2",
+      "size": 338483
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2024_Q1.png",
+      "sha256": "6cdf3b27df44827dd111031a4138178c9cc5b6aec9e6913658b798e49c45f2f0",
+      "size": 390718
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2024_Q2.png",
+      "sha256": "833a7cedab43540a054713fa77a8913a3c9b7b2ee241ca9e301e60b577879c94",
+      "size": 343460
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2024_Q3.png",
+      "sha256": "409038dd4664cdca640cdf8b3f1c4c3c84ade409a14b9e9c1521c9a7800b4a37",
+      "size": 389586
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/hourly/2024_Q4.png",
+      "sha256": "f5956bcff0ceed05a2e5b4f4f6d81756c85ac34b14bfc8bc0b651e7233874153",
+      "size": 363852
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/metrics_daily.png",
+      "sha256": "e7d14fcf98446600ffb63b93b48192608d52e8f53cb68d0e84c990c7958d1efb",
+      "size": 164026
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/metrics_hourly.png",
+      "sha256": "4e63f483667c24e5a5a6a53cad099308a0ce9460677ca811fe3650700869318f",
+      "size": 164021
+    },
+    {
+      "relative_path": "full_ensemble/OSBS/seasonal_cycle.png",
+      "sha256": "e13db83ce3dd961afef2efffc6c1e4c86cac028f364306ae98ec542ea2890708",
+      "size": 173824
+    },
+    {
+      "relative_path": "full_ensemble/README.md",
+      "sha256": "90ffe9d4df16b62e2211121a4f2d2f70061d78065a08a264da4debc1e7e59331",
+      "size": 2096
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/README.md",
+      "sha256": "b0b84abb91cf0a24db8bf7c0bc13e44a4327977d5fde2e89e0425123f078f5be",
+      "size": 1220
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/annual_stocks.png",
+      "sha256": "7bfff29bf42df34da80c88f3c499a303897df36b34704f0f71c9a13745ad480f",
+      "size": 65125
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/daily_GPP.png",
+      "sha256": "e573c49d5b14a91abac02fe1920b5803532300ff3c57f9a84edcba23d96b80b3",
+      "size": 292609
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/daily_SR.png",
+      "sha256": "f183b5c13f60adf8dc160c3ec8a3e675f414b408d5965a40e82a1aab2d5dd6b8",
+      "size": 267400
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/diurnal_cycles.png",
+      "sha256": "8c5a7153e2d6615e6270a5151d2428596c81b9c1021be12b75f0a835ff6b4e8a",
+      "size": 232196
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2019_Q1.png",
+      "sha256": "61280886d745b7700fd626019678081f9fa9fda3b59bc94b8af6d46b076ebfb5",
+      "size": 291061
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2019_Q2.png",
+      "sha256": "35b470ddbcd6b8a06957594ea252ec7788f72327097b859122fcc834903eb610",
+      "size": 327767
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2019_Q3.png",
+      "sha256": "c3bf53128c0c94c680eb73b6ace7d53ec687ea7d0a59c61a1e50c26826a524ea",
+      "size": 351543
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2019_Q4.png",
+      "sha256": "36f36390805661a6b9bdcc26d1999bec05426acf1e5343eda0deaf52c0366020",
+      "size": 342960
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2020_Q1.png",
+      "sha256": "6ddda8480f7f6f4b38f2fea7432df14ec09f28cb3ba34a5d5f25d818a5254c44",
+      "size": 345844
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2020_Q2.png",
+      "sha256": "6897eca437a9df909f9bc99a0de0855857bebb87161727b0ece5c79fc753ea6c",
+      "size": 350096
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2020_Q3.png",
+      "sha256": "b59cfe10a697ad110f98c16c7e14f469ba7a9ccb308144aeeedb36bf9aae10a8",
+      "size": 396078
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2020_Q4.png",
+      "sha256": "2f68a4f9942f66a6dae4ac7b88b793697801e7caa331d621316ed871b002025c",
+      "size": 346179
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2021_Q1.png",
+      "sha256": "328f8fc08f9f652d5f5bb319343da16da4cfada5a02ccdf05969244d03694f69",
+      "size": 373877
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2021_Q2.png",
+      "sha256": "7ffcbf8451c82867e8c570e79ec2ea8c5b191fe50ccebac39930f54d6ca63f83",
+      "size": 346876
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2021_Q3.png",
+      "sha256": "c45e0d8457c725f622a6683ba7527fd2ec4c9f3914800ae34d23116b985d9c82",
+      "size": 350877
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2021_Q4.png",
+      "sha256": "1f7f99ad12aa93ab3f59c1e38b1b2e615b5e5f224d6cc5f78501284bba8cdc7e",
+      "size": 321461
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2022_Q1.png",
+      "sha256": "b4bc307b9637d797ce1944c94fe4881f7206047accbbd3168814ad06e1b702a1",
+      "size": 375063
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2022_Q2.png",
+      "sha256": "ba563eb6e29efdda8484b9c30215881d2db1e2dc24ad4feafc547bffbf12164a",
+      "size": 400663
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2022_Q3.png",
+      "sha256": "c3e923620fab6740f280fd9c69c2a1e53f47b995de4040c77103fbb1b58f3402",
+      "size": 290938
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2022_Q4.png",
+      "sha256": "fd104bd66548c81053200f0a5cfdfddcb890dcf63b29a888f000899dc8f23e37",
+      "size": 293712
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2023_Q1.png",
+      "sha256": "8354e83d90b349d72e3bdc390da27d5c651660fa349f37eb80e2588afc298f14",
+      "size": 327591
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2023_Q2.png",
+      "sha256": "60f1694413e79436dbfcbe3b286094ed179def96611cd1409a1869645fd2b9aa",
+      "size": 395574
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2023_Q3.png",
+      "sha256": "7f320c904d05c1d3dd6ebc778ce48d00b420d46bd882886ce5cef37b11fd2ca1",
+      "size": 368690
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2023_Q4.png",
+      "sha256": "0ae98a41e4ac428f0bbd5beebf8316d15e8120869e1aa2c739628fd427a88273",
+      "size": 320430
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2024_Q1.png",
+      "sha256": "0038613d7445218a937ee41f244a29003f42db1ceed4ecd75c350a693b07573d",
+      "size": 374285
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2024_Q2.png",
+      "sha256": "8584fe06a508d87088792206ac80568c66a8d805cb773309bcc1ac95e095340e",
+      "size": 407009
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2024_Q3.png",
+      "sha256": "fd9cfb7041646040a23817aa97710a00e3b8e228507a940794bfdd778d888178",
+      "size": 424967
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/hourly/2024_Q4.png",
+      "sha256": "30a33f8c6e06603be5b37bec72b3136afa73da13b464e650cc7e2533c2c28a41",
+      "size": 335486
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/metrics_daily.png",
+      "sha256": "14e634b353bd3141e56aa64e4b720a1edb9ae21c0e87315c8bd8c3876d4b10a6",
+      "size": 165538
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/metrics_hourly.png",
+      "sha256": "bde1fa3e6f4628e717b5a2097113c7402d207b4c6005506c6e1530c229592cd9",
+      "size": 166611
+    },
+    {
+      "relative_path": "full_ensemble/SOAP/seasonal_cycle.png",
+      "sha256": "94a63b5234659880c67b876697d53dea6c88baf694fa2323ef4657f9fa693055",
+      "size": 126764
+    },
+    {
+      "relative_path": "full_ensemble/metrics.md",
+      "sha256": "20fcfa17bd57ea7a629e2575d08fe6614d7f0778c2bd0b4cde57c1a786871d1d",
+      "size": 5215
+    },
+    {
+      "relative_path": "methods.md",
+      "sha256": "240f4a94735d80099570318ebba3be1b630fa786bf8f57e89aeaabefcaa60cae",
+      "size": 11667
+    },
+    {
+      "relative_path": "metrics.md",
+      "sha256": "42f7880bb3dbd6e658270352b7d8930a98ed3a391a5168de34d1152a5c0c9cdf",
+      "size": 560
+    },
+    {
+      "relative_path": "selected_top5/ABBY/README.md",
+      "sha256": "e91aa9457f9037e69f0d3d76f2dd5a9e62bb2e0256f36664fd2651dd2fdd51fc",
+      "size": 1220
+    },
+    {
+      "relative_path": "selected_top5/ABBY/annual_stocks.png",
+      "sha256": "1122f6b195d07f72df8a634b087a0a758111a9ef28082d5abf7ba1e1e689f155",
+      "size": 91867
+    },
+    {
+      "relative_path": "selected_top5/ABBY/daily_GPP.png",
+      "sha256": "7324c507bd3295795ed4e0c8dba1a94040a30e4887b891f8e91ff5063560ba8a",
+      "size": 639900
+    },
+    {
+      "relative_path": "selected_top5/ABBY/daily_SR.png",
+      "sha256": "62b00ff54853d793c25b125f7ec56824e4f6cb65e7634800d1bd3b23dda35001",
+      "size": 595556
+    },
+    {
+      "relative_path": "selected_top5/ABBY/diurnal_cycles.png",
+      "sha256": "045c67a4d65fdcfe47cebf929b75f12119d1db00b966d46fb8703b286dfe9cf8",
+      "size": 350488
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2019_Q1.png",
+      "sha256": "ae6702d7c71baae6d0527fcc70950a67c296d6f690d820e75d9b8f91680fb8e7",
+      "size": 679237
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2019_Q2.png",
+      "sha256": "0fa5cf77c13142510471b910e0d56be18cceb46aae1589860d4d9780cb475482",
+      "size": 843398
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2019_Q3.png",
+      "sha256": "2e43c7621c50bbe090292f42185484d43c216f956e1ff530413db357830afe72",
+      "size": 756819
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2019_Q4.png",
+      "sha256": "e084407e08ca20426720fdb36a19ab1eadc414a25c36459659bb98c1c337d151",
+      "size": 762912
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2020_Q1.png",
+      "sha256": "abf25120cd4f59d523295a73828e18e00e4a0a9d1f591a5e8b28fccc44a166ec",
+      "size": 681896
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2020_Q2.png",
+      "sha256": "c0dce819bab267a4cf9891885ab389159c3789c0d5ef8a2ca4ca169c99645700",
+      "size": 757665
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2020_Q3.png",
+      "sha256": "220645b2b5edc1a9bc23affdd366a05986dac37b77d3f285a59630aca81c2f4f",
+      "size": 700378
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2020_Q4.png",
+      "sha256": "2b216cdb9139640277a963855430a051c02d901650406b72c7c4d094c3a3ea7d",
+      "size": 689780
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2021_Q1.png",
+      "sha256": "60b96193b52e8211a0bc36a87a4c73a609f26ba2e6b7a24c54cbbb3ec3312023",
+      "size": 762755
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2021_Q2.png",
+      "sha256": "7de1b38d9588b8b6fa7ccfa78498d01089fe3790c7df7ba316d10846d661fb37",
+      "size": 912750
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2021_Q3.png",
+      "sha256": "15d1d8c3a47d54f0f04eb44577d431c091c7cd62fb09a3d9dd74b8ecdeb5c1f0",
+      "size": 695568
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2021_Q4.png",
+      "sha256": "ca54707e9d23d4465f5606179c4068d2ac64fe248f9b2fae9e4a6569696b2191",
+      "size": 587815
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2022_Q1.png",
+      "sha256": "76020e05416441a3ffcdc7e7eb99e5d830c43ce2a33602de888bafee92a3c7dd",
+      "size": 740287
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2022_Q2.png",
+      "sha256": "d8201697e2ecadecf44e89279b1929e50dc39f50752a821df73750d20141b14a",
+      "size": 930220
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2022_Q3.png",
+      "sha256": "767d6f837860da28c6e2e9573ebb409bf27e5661898c086c0ffd75c2a83102d0",
+      "size": 843640
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2022_Q4.png",
+      "sha256": "7f42a7edfc594684f4cb8531dcf38eea8b1977ca8545a1452037fb7099ff45d8",
+      "size": 691960
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2023_Q1.png",
+      "sha256": "eaf7a8b19dd35062e5e1962c999082381f73943811ddd45bb81d74f5175e8753",
+      "size": 726388
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2023_Q2.png",
+      "sha256": "3e8b9bd8fef69abcc1922185f88af64fd13740e5251e84134c13d154e52cbf00",
+      "size": 918935
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2023_Q3.png",
+      "sha256": "57c9676ef67118c05539926eb45b792bc8f3fc5b9340819a7d57bf55c43f5a3e",
+      "size": 812060
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2023_Q4.png",
+      "sha256": "7be9fe000f00bcbda45789079d349f9fc1cda405b15abffeaac803154c3ce2e7",
+      "size": 768483
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2024_Q1.png",
+      "sha256": "ef519869ba0110650ebfab1e7e8e778213101f68c02446e4613606230799dbd9",
+      "size": 724953
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2024_Q2.png",
+      "sha256": "c01b423a08a00924a0ecf524c7ea477e75473a4810dade631650a291f477e33c",
+      "size": 973875
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2024_Q3.png",
+      "sha256": "d6c995facd149a3a47172eabdef063827da777c408acb7f9220cbb3742c06497",
+      "size": 823120
+    },
+    {
+      "relative_path": "selected_top5/ABBY/hourly/2024_Q4.png",
+      "sha256": "350b5d07fe23e78a10b1c4a5b9f0f4aeacce70a4ba9471e1828b9586e127eee2",
+      "size": 760085
+    },
+    {
+      "relative_path": "selected_top5/ABBY/metrics_daily.png",
+      "sha256": "c1af8eedfdbee2dcc3e5bc9b9383b35ca50719cca00bee8381789aae576dfcbc",
+      "size": 148455
+    },
+    {
+      "relative_path": "selected_top5/ABBY/metrics_hourly.png",
+      "sha256": "8cd4f88251574c73d87b2b38fc2e710004934f4d46bc86e72992f889bb21e07f",
+      "size": 146363
+    },
+    {
+      "relative_path": "selected_top5/ABBY/seasonal_cycle.png",
+      "sha256": "4d142b76e70a792b5e0bc2dd8b6c1447e31aa426e122d9eeca6c043165bc31b4",
+      "size": 248970
+    },
+    {
+      "relative_path": "selected_top5/JERC/README.md",
+      "sha256": "cc4a622141fb83052ee8bc9ea4bb0bcd831360b5e03c61aca47ea7e6d3737c47",
+      "size": 1220
+    },
+    {
+      "relative_path": "selected_top5/JERC/annual_stocks.png",
+      "sha256": "6968ac763969c4519668286e8c202e9242736a38bd081dd9e1b8b018ae0ca45f",
+      "size": 93505
+    },
+    {
+      "relative_path": "selected_top5/JERC/daily_GPP.png",
+      "sha256": "bf37fcd72bee189bc11453d51eb9a05d5eac584fcac2c3c6dd6d2b50ff824570",
+      "size": 728018
+    },
+    {
+      "relative_path": "selected_top5/JERC/daily_SR.png",
+      "sha256": "888a712ed68811ca49a6426353f1763e7a0f4596fd29f5dca850243d0a18ff5d",
+      "size": 635799
+    },
+    {
+      "relative_path": "selected_top5/JERC/diurnal_cycles.png",
+      "sha256": "a14c0253482cbba289762b3a1b408e242c8c181c412a9bd04eec8077eb64298c",
+      "size": 345189
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2019_Q1.png",
+      "sha256": "6cc8575e2aff002352a53b6c57d07841390edcbc84dc7a1e5f84b889d45de621",
+      "size": 755830
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2019_Q2.png",
+      "sha256": "d174909052aaf975dd20d7586c0d572110c3c1e5900595ee6b29695dfffd6e33",
+      "size": 846453
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2019_Q3.png",
+      "sha256": "8c6ec4fbd7d92811ea13390c7250dd709b8c684fc721d13f5daa0ca8c35b671a",
+      "size": 831265
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2019_Q4.png",
+      "sha256": "dc5b5103caadc28d423e9ad543134ce69fd9ef23cf15dd9e402b05f99365bea1",
+      "size": 709455
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2020_Q1.png",
+      "sha256": "5017e653a6a1703d8c2b48fc14c2ee3041a49fc03d26fe77eabc838ad3bc05df",
+      "size": 759778
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2020_Q2.png",
+      "sha256": "414a96c185a3487926c757c58e226f81ab960f4afd6aa2429cb1fa8a178503d0",
+      "size": 750316
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2020_Q3.png",
+      "sha256": "3537f9f6866d770d065db670a4dc96fac3179bfc5c8e33dc98d82f21ad57d15e",
+      "size": 755001
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2020_Q4.png",
+      "sha256": "811639285b81c475dbe66bdf45ea51e0adc337efafac76151536aaca9f9b6ceb",
+      "size": 758081
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2021_Q1.png",
+      "sha256": "5eca8d54507c6670d3c1662be938df42c9527cf6cb52026311d35c4810fc3644",
+      "size": 789505
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2021_Q2.png",
+      "sha256": "718de7059c5e7c70e427f6e888f623ea63a166462a0b6f57b9f03e180bb07f32",
+      "size": 836892
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2021_Q3.png",
+      "sha256": "67f5c6fa45fa48006452f7749fa3a098e54e634ec0cd1d2495cbf872170171bb",
+      "size": 783723
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2021_Q4.png",
+      "sha256": "ed13c214548201b79131939ec363888fcc45aa0e6d00927bd093031f757f983c",
+      "size": 778661
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2022_Q1.png",
+      "sha256": "1759f65758bf1aceacf6cac251570a265c08ac1ab26151acc6a0c9b64a6dec35",
+      "size": 772784
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2022_Q2.png",
+      "sha256": "dcae47b0bd5bc046a7fe3d542a5f634f1b16dea4712eeed56b2db8962d34c99b",
+      "size": 800211
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2022_Q3.png",
+      "sha256": "34fc2eeb71083dd259f6368ab47ff36021dfc8a028943c11cf11f1572cec3205",
+      "size": 759894
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2022_Q4.png",
+      "sha256": "62eb9d597448f04f532095f91224da29b0f80dc99ff9b09a0077654e80f64b5a",
+      "size": 759445
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2023_Q1.png",
+      "sha256": "248efba7f28cc24836744ae3506675de3070fcba837fa0b49a6a9099a516b177",
+      "size": 816982
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2023_Q2.png",
+      "sha256": "8e20d4b77c9f3142cd1d75d22775b7076990ed22de7cf84b7de724f9accdca8f",
+      "size": 833932
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2023_Q3.png",
+      "sha256": "140379774fc7a96e7cfe49b51996f8e1e6dba63d1be258791ee31a302fc78eed",
+      "size": 821215
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2023_Q4.png",
+      "sha256": "5906ccdfce9dc72b6f02116a5f124da399ecbaeeac978d4bbc8ca4408ee2ac3b",
+      "size": 726945
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2024_Q1.png",
+      "sha256": "a8c5dcaae7e77f225ef9ef0f5094b05bdadbd71f5a823cf19cab905f8176f0bb",
+      "size": 738666
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2024_Q2.png",
+      "sha256": "7cf4087b5219de3ef69b26900fa2e5c635713ce1cf333024f872ba66bdf3a8dc",
+      "size": 809799
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2024_Q3.png",
+      "sha256": "1c1f21e339a1ae4a65f91b9d6bf5a5f9188d671e9a1bfa59ccc8a4232c96d2c4",
+      "size": 776839
+    },
+    {
+      "relative_path": "selected_top5/JERC/hourly/2024_Q4.png",
+      "sha256": "b18a9aa906dc7740ee9a6761f80cd14d1bf9dd3a8841af137145d323c460bfca",
+      "size": 734406
+    },
+    {
+      "relative_path": "selected_top5/JERC/metrics_daily.png",
+      "sha256": "4a92ef9af43bf4ef4ecca7e9cb46baf516385e93b6dfb7700a6bbc472c925d21",
+      "size": 143602
+    },
+    {
+      "relative_path": "selected_top5/JERC/metrics_hourly.png",
+      "sha256": "f2d5e30224ff6e923fb54ac94f0f4c780cdbf2c40abdeaf2637c2b7d713523ed",
+      "size": 152435
+    },
+    {
+      "relative_path": "selected_top5/JERC/seasonal_cycle.png",
+      "sha256": "1dbf7311a7eb6c951dfb12fe8c20905346b542500e4fcefb74ac0390c07e6dde",
+      "size": 279345
+    },
+    {
+      "relative_path": "selected_top5/OSBS/README.md",
+      "sha256": "8345892e5232fcd146b33b7074dddb0423f0e37cb93962aff52fe6cf39191e8f",
+      "size": 1220
+    },
+    {
+      "relative_path": "selected_top5/OSBS/annual_stocks.png",
+      "sha256": "8423f33d8b4164df2d979e881049288d57d32680c0e208abfac4aecb274c9140",
+      "size": 99328
+    },
+    {
+      "relative_path": "selected_top5/OSBS/daily_GPP.png",
+      "sha256": "b8121b2b59e7f96c70fd469a388c6447a8c79454f57c7bed8ace201f5bb569ef",
+      "size": 916998
+    },
+    {
+      "relative_path": "selected_top5/OSBS/daily_SR.png",
+      "sha256": "929201b7c932bfba48ce84bb21943802e581b16396598ba2cdea2ee0c5e3f658",
+      "size": 758305
+    },
+    {
+      "relative_path": "selected_top5/OSBS/diurnal_cycles.png",
+      "sha256": "2d4dc04c71ae133a95b3cadbf2bdb6dfd83125d58b167287f70db2dcaf098231",
+      "size": 371630
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2019_Q1.png",
+      "sha256": "992566a95b27e6a819ef41e84cb95d0b4a2a926a57c9abba0b914fe106a4d7f2",
+      "size": 822008
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2019_Q2.png",
+      "sha256": "048a46fe9a8569dd0b0361c4234dd20a2814361fe368bab7bb547591b75a11ad",
+      "size": 887763
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2019_Q3.png",
+      "sha256": "099b1d04be5b3b4f9335d125ced2327b4dcbea67febc2a3c27bd3e3f175cb4ea",
+      "size": 879461
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2019_Q4.png",
+      "sha256": "74e5254765f24dd36f968dfcb6995d47ce1a01458c685734c94096788c875174",
+      "size": 794346
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2020_Q1.png",
+      "sha256": "ae2c11f892d71ce34c71156bd30fa96ee56233af543449f83f67e974292df629",
+      "size": 786652
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2020_Q2.png",
+      "sha256": "3772649eb8d94b68f36dbb38b0004afaa572cc8f79450f2ad0c755e23398453b",
+      "size": 935487
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2020_Q3.png",
+      "sha256": "331b2deb5fa22b970da31d9ee2ad4d32e713f0ff127bf1e01fd565ba6ef64bbb",
+      "size": 902885
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2020_Q4.png",
+      "sha256": "db08c45d456f8142397e562787a872db8052e901211e56a33893952c54ce3758",
+      "size": 835002
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2021_Q1.png",
+      "sha256": "f6d6e6ba9754130546270fc763b9b7fd395e3d0d1b806b3a61a3db44ee910c89",
+      "size": 865595
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2021_Q2.png",
+      "sha256": "8c66430f77760c692cf9808febe0aa56b014d5f0d9227904b5846f5872227974",
+      "size": 961382
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2021_Q3.png",
+      "sha256": "04ef9d1ae027804a867ac0b64c46a4cd5f8875ed3acad707fd66fefed2e0a6b6",
+      "size": 934364
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2021_Q4.png",
+      "sha256": "944df4276b6e303bec52934be6df03c0d628a93d3842dd038269599c42e45631",
+      "size": 863749
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2022_Q1.png",
+      "sha256": "7649c68ed530d359560cf73002f46c16cf92f13dc6c84acffc7ec269c6e6211a",
+      "size": 913670
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2022_Q2.png",
+      "sha256": "af8e96c6b7be400cd34d4a61cf485aabe45adc33b13f246e71dde253819f0824",
+      "size": 950102
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2022_Q3.png",
+      "sha256": "a3798270a03a645b8e6a68ee111a00217d027ebd2b38762b928913745a934699",
+      "size": 987895
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2022_Q4.png",
+      "sha256": "a46742329ed47df97c309bd88ddb7cda0daf616f0b7061a00783fcac23172827",
+      "size": 864472
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2023_Q1.png",
+      "sha256": "a2802a497b91cbb748b6fdc16994eca76fe2b6c856f8479bf83e642820550779",
+      "size": 925350
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2023_Q2.png",
+      "sha256": "469e2b8542217c66ec4a7181296bca0290605e01ce9233c2ed149ece810b783a",
+      "size": 999524
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2023_Q3.png",
+      "sha256": "db23dc6d9efcf67af8d3d8c801b993c63e423e087c08da086118f77a024af264",
+      "size": 1033286
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2023_Q4.png",
+      "sha256": "c8f98d98eff000301c103488c93760fdaf4b5e21ab8fc48cb9bcdbeab0317bce",
+      "size": 863141
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2024_Q1.png",
+      "sha256": "ae70c1ebaafe2d17bcc4f7f561f600a0a8f979f234bcdef0acfb128420eb8ebf",
+      "size": 910498
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2024_Q2.png",
+      "sha256": "675764f320f38a3d14226a858e88f71dd65d1b9cf54512c9c07c4fd5008b9a6b",
+      "size": 967595
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2024_Q3.png",
+      "sha256": "92f5546976bf0adc59928ade3adda40fa6aec069ccd966f3f97cdf0a36279154",
+      "size": 998040
+    },
+    {
+      "relative_path": "selected_top5/OSBS/hourly/2024_Q4.png",
+      "sha256": "bb4352caf1f170a8d5b492c6cda2adbdfcfda74cd1c716921a4520afb11a30a1",
+      "size": 875906
+    },
+    {
+      "relative_path": "selected_top5/OSBS/metrics_daily.png",
+      "sha256": "eb84511a729f311fcb376a462aefc88ac4294c628219893b8d5b3475cb6bd543",
+      "size": 143149
+    },
+    {
+      "relative_path": "selected_top5/OSBS/metrics_hourly.png",
+      "sha256": "161a80a2de18b2dce7ad2c72ba3fa0d3d6f9bdd8aeef3c5bf97abd801adb5566",
+      "size": 148201
+    },
+    {
+      "relative_path": "selected_top5/OSBS/seasonal_cycle.png",
+      "sha256": "b9bb2cedf57157ae06fa39325338861b30e325c670cdef60c1ff913619c6b27a",
+      "size": 327692
+    },
+    {
+      "relative_path": "selected_top5/README.md",
+      "sha256": "6df35da1400e20fb139d1c0367418bf5151094df1b45cb0805c52f4ca4fb72b6",
+      "size": 2096
+    },
+    {
+      "relative_path": "selected_top5/SOAP/README.md",
+      "sha256": "9d110061a359b14bfc92a7d430b25129e0fdaefcfa9d5c473fe51302f1aad082",
+      "size": 1220
+    },
+    {
+      "relative_path": "selected_top5/SOAP/annual_stocks.png",
+      "sha256": "1639342b7721a82913951ab93ad97ae4c9b74bd29c25b5b0b12d4900e643b234",
+      "size": 90244
+    },
+    {
+      "relative_path": "selected_top5/SOAP/daily_GPP.png",
+      "sha256": "edba322e2af1dc17212eeceaea290266be1adf431a235c6bbbc3923a945e5e86",
+      "size": 513850
+    },
+    {
+      "relative_path": "selected_top5/SOAP/daily_SR.png",
+      "sha256": "6b6f5e4640d7bae290fad77a4ec74c5344ac06e92ac2b74c1c27cf410df582ac",
+      "size": 407714
+    },
+    {
+      "relative_path": "selected_top5/SOAP/diurnal_cycles.png",
+      "sha256": "bd591ecdf669e633b6d8638d1404440ba3e5547ad96123be4e7567a92b3edf24",
+      "size": 311830
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2019_Q1.png",
+      "sha256": "30a28400c675e0a5aeb6c5cacc1dc8339889991c89652a18ea476231ab7350c1",
+      "size": 505862
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2019_Q2.png",
+      "sha256": "00cd31b385d299febc38aaa5e39f82cfc326f2d1659f44154b9b74793b40ca8f",
+      "size": 635074
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2019_Q3.png",
+      "sha256": "5e5ba80c9ef158f9458854b18ffd4063b10cbd0477f0886a757116bbc2c4a6a5",
+      "size": 735448
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2019_Q4.png",
+      "sha256": "c4519f06858ef399b112b21c3c155e8fa30fae216ef62ce9c4e3842ba2e8d02c",
+      "size": 657664
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2020_Q1.png",
+      "sha256": "c0eb911063fdb78e3a102350c0bcb47c11738a97a38016a40d20b9ef0d95d926",
+      "size": 622422
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2020_Q2.png",
+      "sha256": "4b777cbb3a0d9548a88aa3c2de2a2330cec7493991190e37351ee2a33e32b8ba",
+      "size": 659653
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2020_Q3.png",
+      "sha256": "f1b09e2904afa6dbd756cb9e96ddda6493792e03febd7d301dcbc08b25696a57",
+      "size": 852386
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2020_Q4.png",
+      "sha256": "3f6f1babfababfb215be1b6d7bf97ea67758a5de3356e6466d36c18a007dbd58",
+      "size": 680906
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2021_Q1.png",
+      "sha256": "393289375f1eb3df6de7520760fce82baa89ed7f7c0404f58f659d3baa067e49",
+      "size": 670423
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2021_Q2.png",
+      "sha256": "c6f40c81f7e259998754ee78cbb1bd0e1e11817e18da287db38bdf4a83c435ea",
+      "size": 719490
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2021_Q3.png",
+      "sha256": "60e91f0427f89eac7dc0677be54ecd1e3bf8c17e2d96267ce02acdf4e4fbf2bc",
+      "size": 730191
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2021_Q4.png",
+      "sha256": "2f65783bddeda06a58c067690c290772aae9f42a9074534f217730df4256fbfa",
+      "size": 574855
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2022_Q1.png",
+      "sha256": "58a2ba44f1950ad9d2937e9c0f105ef6d2f7b96b4c41446897d6b76724fe9928",
+      "size": 850350
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2022_Q2.png",
+      "sha256": "37749d47bef8f35b88150458c64dbd70c71a90345b6f8ce5771d1bd0713fbeed",
+      "size": 928547
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2022_Q3.png",
+      "sha256": "8a39eda41a7ce13aad9c1a481d3aec5486341b0442172037cc7dea8de453b4cc",
+      "size": 818908
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2022_Q4.png",
+      "sha256": "0617e0cae6a65addf654447cb03c786f541c12269649dacf8e369adf651cd6cb",
+      "size": 732353
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2023_Q1.png",
+      "sha256": "a8751fa5faa30621d2b9845c61e977fac3cd56ca86371435e3f501506f8bbf7c",
+      "size": 676582
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2023_Q2.png",
+      "sha256": "ef1123567bba21de89f20fbc9db4d33b126394a7d20e6133ea87d14fcd588ecb",
+      "size": 872172
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2023_Q3.png",
+      "sha256": "638d08aad41959be65aedb43ac67a868d2ef51333363fea61ae3acee14ab34e6",
+      "size": 834400
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2023_Q4.png",
+      "sha256": "34afae76515725b12878f947c88dd3d25d53148e9c6e9361def71285bc0366a2",
+      "size": 683167
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2024_Q1.png",
+      "sha256": "8ea6b90719d1720ec0bcb4e2c3d70505e548d70b21f652a7c33bec78f1c2d487",
+      "size": 805749
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2024_Q2.png",
+      "sha256": "038510b28eb3684e41f63d7c9c31e670cc3658f3f27e1fd065f1fbfd030d6b70",
+      "size": 909293
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2024_Q3.png",
+      "sha256": "825478f7d979bec130d56010792ddb15cc978ff93ed6158d77063b2b128b64b0",
+      "size": 964068
+    },
+    {
+      "relative_path": "selected_top5/SOAP/hourly/2024_Q4.png",
+      "sha256": "9bed2fe72b0dfe5bc17de4f380aa34c57b0667f9960736fc33b058e64ec688a0",
+      "size": 617823
+    },
+    {
+      "relative_path": "selected_top5/SOAP/metrics_daily.png",
+      "sha256": "de528a134fde5669c6e19d82298a3b9c0ef1c44d75b3d9718570584b701beadc",
+      "size": 164176
+    },
+    {
+      "relative_path": "selected_top5/SOAP/metrics_hourly.png",
+      "sha256": "43de7b1296d4308e188526e91e7cd3aac9bc1551e82716fa1376be88a1265eb9",
+      "size": 160797
+    },
+    {
+      "relative_path": "selected_top5/SOAP/seasonal_cycle.png",
+      "sha256": "7dbd672bb9e356b86ab2eabd474243759e3fa42bc20013f0c91b83cf552d0838",
+      "size": 164396
+    },
+    {
+      "relative_path": "selected_top5/metrics.md",
+      "sha256": "d2d3e54dff0a5a9be2bc0cd8ddbe8599f5b21b4547b639d80b32e5e212dec5a1",
+      "size": 10796
+    },
+    {
+      "relative_path": "summary.md",
+      "sha256": "49e57edc517a62f6296a53a724024a8b60f9863765578d2039af7c01fbc46c3e",
+      "size": 596
+    }
+  ],
+  "preview_visual_review": {
+    "inspected": [
+      {
+        "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/preview/ppe2_native/full_ensemble/ABBY/metrics_hourly.png",
+        "sha256": "defdc288c9186456b6e2abba329e583570120b1acf77bd37a801efa3b592a290"
+      },
+      {
+        "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/preview/ppe2_native/selected_top5/ABBY/daily_GPP.png",
+        "sha256": "7324c507bd3295795ed4e0c8dba1a94040a30e4887b891f8e91ff5063560ba8a"
+      },
+      {
+        "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/preview/ppe2_native/selected_top5/ABBY/hourly/2019_Q1.png",
+        "sha256": "ae6702d7c71baae6d0527fcc70950a67c296d6f690d820e75d9b8f91680fb8e7"
+      },
+      {
+        "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/preview/ppe2_native/selected_top5/ABBY/diurnal_cycles.png",
+        "sha256": "045c67a4d65fdcfe47cebf929b75f12119d1db00b966d46fb8703b286dfe9cf8"
+      },
+      {
+        "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/preview/ppe2_native/full_ensemble/ABBY/annual_stocks.png",
+        "sha256": "cc74b8b542dc5d2560b3601c53689699d24ff1522e37e56167765bfce3583c7e"
+      },
+      {
+        "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/preview/ppe2_comparison/process/ABBY/rank_01/SM_theta_res_Y_esm/GPP_observed_layers_6_10.png",
+        "sha256": "42631cdbfc9a99dedcf12df2f2df51fb4862320792685c8d22595857165aab6c"
+      },
+      {
+        "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/preview/ppe2_comparison/annual_flux/ABBY_selected_top5.png",
+        "sha256": "d6c63e9aa248a8417b08d10b2d56001b8e5005f1dfafe95ecf1c35a9bc0d5a7d"
+      },
+      {
+        "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/preview/ppe2_efc_l3s3/selected_top5/OSBS/metrics_daily.png",
+        "sha256": "216f8cc500757252dddc9cb61b2c9b7609f981a961396862c4a81e0554846493"
+      },
+      {
+        "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/preview/ppe2_comparison/process/OSBS/rank_05/H2OSOI/RR_full_layers_1_5.png",
+        "sha256": "93426ce1d2637a06324dc0db474dca3d8ad61754a024a800062935c97cdf0b0a"
+      }
+    ],
+    "notes": [
+      "All required figure categories inspected before full rendering",
+      "Hourly month panels preserve all actual hours",
+      "Selected rank colours/IDs and median summaries remain distinct",
+      "Member-first cycle and member-IQR labels explicit",
+      "2x3 process layout: five layers plus shared annotation cell",
+      "Observation conditioning and minimum-bin counts labelled",
+      "Tiny negative derived RR retained without clipping"
+    ],
+    "preview_job": 63681662,
+    "status": "passed"
+  },
+  "publication_workspace": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2",
+  "r1_annual_precision_note": "r2 uses complete annual h0 mean-rate integration; r1 selected hourly integrals and original data remain identifiable; audited float32-scale differences retained",
+  "result": "ppe2_native_publication_r2",
+  "scientific_definitions": "methods.md",
+  "scripts": [
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/common_r2.py",
+      "sha256": "29abbcd40244a9578e38e46ae5b8315e55a62d615c1ae5a7eac28e0862a56327",
+      "size": 6715
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/extract_r2.py",
+      "sha256": "6717245631198fb6fa5b19853eeff0cbcc6a83c61214c7f3534a2e9a99e61466",
+      "size": 15456
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/extract_r2.slurm",
+      "sha256": "af5828b67d181aae16fcea1d6360063cd85b46da8544c3a60a516ec276a10d70",
+      "size": 739
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/finalize_r2.py",
+      "sha256": "95dddf878328eb1a106a6bc4b414ef2a8ef7c90d1b045ada550aba50ba258eae",
+      "size": 39032
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/finalize_r2_before_table_order.py",
+      "sha256": "03509fe327d28f751896097836f885c9ca7fdc81102ef25db42b104c1c599357",
+      "size": 38972
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/full_r2.slurm",
+      "sha256": "a79f5accd8a764fb1f59c4db2cd39bdaf58bdba768f114e72d5c2a3fad833b90",
+      "size": 1136
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/order_selected_tables_r2.py",
+      "sha256": "c3b733f091981071aa0da953a1ae6155ec5ed6364b06abcb1a4120700b692555",
+      "size": 1444
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/package_r2.py",
+      "sha256": "734227a982b2d7939bbae3645212e23dc9b0ad2779580872b2b43145bab88f97",
+      "size": 15928
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/preview_r2.slurm",
+      "sha256": "3ef857180521f3c3c06f51f0b377170d49a65d0a492ca415c75dd4482262b76d",
+      "size": 863
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/preview_r2b.slurm",
+      "sha256": "52b15206705203da8f7dd7a80ea6a04b77ebc4273c8699a78fec9bd128c9fdce",
+      "size": 666
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/process_r2.py",
+      "sha256": "363d58fcee643cb69c5086499f7cd04358549c7a85ec377a2e4fd4683f542bde",
+      "size": 4394
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/render_r2.py",
+      "sha256": "937c09db76a1c6810d06cb2acaf4750443d0bb16738b9d725c7c027db7dddf1d",
+      "size": 18669
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/render_r2_preview_63681460.py",
+      "sha256": "ea2836cbda195f76c9d6d1d6ff486106fd3803ab23ede7a59eec2fa0f0e076ca",
+      "size": 18224
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/render_r2_preview_63681548.py",
+      "sha256": "0a4685e1d4fb2b24f8fea71157acc41dc5dd08c263f29c5e5a97e1baea80c11f",
+      "size": 18255
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/verify_r2.py",
+      "sha256": "708b4e8bcc29cecbfede37140f7c5cc6295e4ef8747219449776d2d2250b02b9",
+      "size": 9880
+    }
+  ],
+  "scripts_require_HPC_access": true,
+  "selection_reference": "data/<SITE>/selected.csv and selected_parameters.csv; exact rows unchanged",
+  "source_identity": "data/r2/<SITE>/source_inputs.jsonl.gz; each record has path/size/full byte SHA-256 or explicitly labelled selected h1 consumed-payload hash",
+  "standard_revision": "49798741b405e16e60c6e38ce20f106571f33f07",
+  "standard_sha256": "f5d12b4797e74646f607aa09721a2f64e2fabcc5cb3746efe3f8fa35ca04e65d"
+}

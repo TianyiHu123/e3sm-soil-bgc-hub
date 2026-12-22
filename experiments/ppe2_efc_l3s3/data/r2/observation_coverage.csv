@@ -1,0 +1,17 @@
+family,site,resolution,variable,n_valid,period,calendar,units,mask
+efc_l3s3,ABBY,daily,GPP,329,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 GPP_eligible
+efc_l3s3,ABBY,daily,SR,1083,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 SR_eligible
+efc_l3s3,ABBY,hourly,GPP,17186,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 GPP_valid
+efc_l3s3,ABBY,hourly,SR,26264,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 SR_valid
+efc_l3s3,JERC,daily,GPP,448,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 GPP_eligible
+efc_l3s3,JERC,daily,SR,1715,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 SR_eligible
+efc_l3s3,JERC,hourly,GPP,21443,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 GPP_valid
+efc_l3s3,JERC,hourly,SR,43126,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 SR_valid
+efc_l3s3,OSBS,daily,GPP,414,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 GPP_eligible
+efc_l3s3,OSBS,daily,SR,952,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 SR_eligible
+efc_l3s3,OSBS,hourly,GPP,18541,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 GPP_valid
+efc_l3s3,OSBS,hourly,SR,26051,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 SR_valid
+efc_l3s3,SOAP,daily,GPP,183,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 GPP_eligible
+efc_l3s3,SOAP,daily,SR,1068,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 SR_eligible
+efc_l3s3,SOAP,hourly,GPP,20276,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 GPP_valid
+efc_l3s3,SOAP,hourly,SR,26191,2019-01-01/2025-01-01 exclusive,noleap,g C m-2 day-1,release_0003 SR_valid

@@ -1,75 +1,68 @@
-# Native PPE2 — original four-site campaign, publication r1
+# Native PPE2 — complete four-site publication r2
 
-**Question:** What observation performance and soil-stock behavior were attained by the existing native PPE2 ensemble, and which sampled joint performers should benchmark later optimized full ELM?
+**Question:** What performance, seasonal/hourly behavior, soil stocks and carbon fluxes are attained by this existing 1,024-member PPE, and which unchanged joint performers should benchmark later actual optimized full ELM?
 
-**Finding:** The retained joint-rank selection supplies five identifiable members at each site, but it does not guarantee good flux fits. The [physical native/EFC comparison](comparison/best_performance.md) shows trade-offs: the independently selected EFC top-five mean GPP RMSE is higher at all four sites, while mean SR RMSE is lower at JERC, OSBS and SOAP and higher at ABBY. SOAP rank-1 GPP predictive R² is −80.29 (RMSE 6.889 g C m−2 day−1), despite Pearson r = 0.529: joint ranking does not remove severe absolute bias. These are in-sample selected-subset results, not full-ensemble treatment effects or optimized ELM outcomes.
+**Result revision:** r2 completes the [PPE standard](../PPE_PUBLICATION.md) for this family: independently usable full-ensemble and selected-five packages, daily/hourly metrics and dated trajectories, member-first cycles, and annual historical stocks for every member. It links a separate native/EFC comparison. All runs are reused; no selection, parameter vector, observation value or model input changed. The preceding [r1 baseline](https://github.com/TianyiHu123/e3sm-soil-bgc-hub/tree/fc1366ab3a839f3d5b27cc96fa04d7d45d3aecbf/experiments) and exact r1 scripts remain identifiable.
 
-| Identity | Retained evidence |
+**Availability:** r2 scientific preparation and verification completed locally on Perlmutter December 22, 2026; Tianyi owns the push and subsequent publication review. This local revision is distinct from published r1.
+
+| Package | Complete inventory in this family |
 | --- | --- |
-| Campaign / purpose | `NEON_ppe2_vertc`; native ELM perturbed-parameter ensemble (PPE) |
-| Result revision | December 22, 2026 publication r1 of existing runs and December 10 top-five baseline; no reruns or reselection |
-| Coverage | ABBY, JERC, OSBS, SOAP; 1,024 members/site, 4,096 member-site records; 2018–2024 historical runs |
-| Parent surrogate | [Native family-local release_0001, frozen Iter024](../../surrogates/ppe2_native/release_0001/README.md) |
-| Related results | [Fixed-EFC PPE2](../ppe2_efc_l3s3/README.md); [native calibration candidates](../../calibration/ppe2_native_four_site/README.md); [observation release_0003](../../observations/calibration_releases/README.md) |
-| Earlier analysis | [Campaign `91a54a9`](https://github.com/TianyiHu123/E3SM_Soil_EFC/tree/91a54a9fa7423bb7753602b31bbcace4aba9b6a2/analysis/ppe2_top5_hydrothermal); original ranks and members retained byte-for-byte |
+| [Full ensemble](full_ensemble/README.md) | 1,024 individual scores/output/resolution, full-median scores, distribution plots, daily chronology, 24 hourly pages/site, seasonal/diurnal cycles, annual C/N/C:N median/IQR |
+| [Selected five](selected_top5/README.md) | Original five IDs/ranks and individual scores/curves, selected-median scores, metric plots, same hourly/seasonal inventory and five annual stock curves with median/IQR |
+| [Metrics](metrics.md), [selection](selection.md), [annual data](annual.md) | All values, valid/undefined counts, original component ranks/vectors, complete member/year tables; terminal selection stocks stay separate |
+| [Native/EFC comparison](../ppe2_comparison/README.md) | All five rank pairs, five predictors, twelve responses and all ten layers; full/selected annual flux and stock comparisons |
 
-## Executed setup and usable coverage
+There are **248 family-specific figures** here: 124 for each population, covering all four sites. A comparison figure does not replace any of these products.
 
-The model is [E3SM_Hu](https://github.com/TianyiHu123/E3SM_Hu), branch `v3.1.0-alpha-masterconfig/soil_decomp`, revision `c5c57db25b68d8bc87e28f1ff60e6e849939af67`, corroborated by selected raw history `source_id`/`git_version` tags. Native case SourceMods comprise `CNStateType.F90`, `ColumnDataType.F90` and `DecompCascadeCNMod.F90`; their identities and site case paths are retained in [execution provenance](provenance/execution_identity.json). Model source stays in `/global/homes/t/tianyihu/E3SM_Hu`. The pre-existing untracked `components/gcam/` was left untouched.
+## Executed source, setup and coverage
 
-Original OLMT ran from `/pscratch/sd/t/tianyihu/elm-olmt`, owning repository [elm-olmt](https://github.com/TianyiHu123/elm-olmt), branch `pmcpu`. Its current clean checkout `813321128e897db139593c517b4975d83036172d` is a reference, **not a proven original execution revision**. This missing historical identity remains a reproducibility limitation. Executed output-root configurations, effective input identities, case SourceMods and raw source tags provide the retained execution evidence; no current HEAD is substituted for missing provenance.
+Native ELM uses E3SM_Hu branch `v3.1.0-alpha-masterconfig/soil_decomp`, exact revision `c5c57db25b68d8bc87e28f1ff60e6e849939af67`, with native case SourceMods `CNStateType.F90`, `ColumnDataType.F90` and `DecompCascadeCNMod.F90`. The native OLMT owner is `elm-olmt`, branch `pmcpu`, at `/pscratch/sd/t/tianyihu/elm-olmt`; its clean current reference `813321128e897db139593c517b4975d83036172d` is **not a proven original execution commit**. That historical source limitation remains. The recorded design is 200-year AD plus 200-year final spinup, terminal final state 0201, then historical startup 2018–2024. Duration does not establish equilibrium.
 
-Configurations use CNP / relative-demand nutrient competition / CTC decomposition, vertical soil carbon, no fire, no crop/FATES and no hydraulic stress. The native design is 200-year accelerated-decomposition spinup plus 200-year final spinup, with terminal final state 0201-01-01. Spinup cycles the five meteorological years 2018–2022. Historical startup uses each member's 0201 land state and 2018–2024 meteorology, on a noleap calendar with hourly model steps. Neither duration nor terminal stocks demonstrate equilibrium.
+The owning model repository is [E3SM_Hu](https://github.com/TianyiHu123/E3SM_Hu) at `/global/homes/t/tianyihu/E3SM_Hu`; reusable workflow code stays in [elm-olmt](https://github.com/TianyiHu123/elm-olmt). Campaign analysis/provenance is [E3SM_Soil_EFC](https://github.com/TianyiHu123/E3SM_Soil_EFC), branch `feature/efc-lignin`, original ranking/plotting revision `91a54a9fa7423bb7753602b31bbcace4aba9b6a2`. Raw source tags and retained execution manifests corroborate these identities. The publication script revision is separate and pinned by path/content checksum in [provenance_r2.json](provenance_r2.json).
 
-The common [1,024 × 18 physical matrix](../../surrogates/ppe2_native/release_0001/inputs/sobol18_1024.txt), [column order](../../surrogates/ppe2_native/release_0001/inputs/sobol18_1024_names.txt) and [bounds](../../surrogates/ppe2_native/release_0001/inputs/parameter_bounds.txt) are the existing scrambled Sobol design, seed 2026. Decomposition/fragmentation rates are logarithmic coordinates; other coordinates are linear, with the original dependent k_s4 and root/leaf C:N constraints. Parameter indices and PFT assignments remain in the retained configurations/provenance. No design was regenerated. Selected executed parameter files match their exact physical rows.
+Configurations use CNP/RD/CTC, vertical soil carbon, no fire/crop/FATES/hydraulic stress. The existing 1,024 × 18 scrambled Sobol design (seed 2026), original dependent k_s4/root–leaf C:N constraints and effective selected parameter files are preserved. [Full matrix, names and bounds](../../surrogates/ppe2_native/release_0001/inputs/) and own `data/<SITE>/selected_parameters.csv` identify the exact physical vectors; row numbers in original selection/execution manifests are 1-based.
 
-Atmospheric inputs are site NEON/CTSM 84 monthly files per site, January 2018–December 2024, under `/pscratch/sd/t/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/<SITE>/1x1pt_<SITE>/CLM1PT_data`. Generated surfaces are `surfdata_1x1_NEON_<SITE>_hist_2000_c260408.nc`, with `domain.lnd.1x1pt_<SITE>.nc` in the site root. Paths, byte checksums and effective stream identities are in provenance. ABBY/JERC/OSBS use `clm_params_c211124.nc`; **SOAP uses the separate `parampft1/clm_params_c211124_0.nc` template**. This site distinction also persists in EFC production.
+Atmospheric inputs are the same site NEON/CTSM 84 monthly files (2018–2024), under `/pscratch/sd/t/tianyihu/E3SM_out/PTCLM/NEON/CTSM_NEON/<SITE>/1x1pt_<SITE>/CLM1PT_data`. Surface/domain are the retained `surfdata_1x1_NEON_<SITE>_hist_2000_c260408.nc` / `domain.lnd.1x1pt_<SITE>.nc`. ABBY/JERC/OSBS use `clm_params_c211124.nc`; SOAP retains `parampft1/clm_params_c211124_0.nc`. Native spinup cycles meteorological 2018–2022; historical model/DATM years match 2018–2024. Exact case/input/SourceMods identities are in this family’s provenance.
 
-| Site | Planned / present historical members | Usable GPP/SR + terminal stocks | Historical physical period | Exclusions / limits |
-| --- | ---: | ---: | --- | --- |
-| ABBY | 1,024 / 1,024 | 1,024 | 2018–2024 | Native compact final hour absent; no eligible observation affected |
-| JERC | 1,024 / 1,024 | 1,024 | 2018–2024 | Same compact-file limit |
-| OSBS | 1,024 / 1,024 | 1,024 | 2018–2024 | Same compact-file limit |
-| SOAP | 1,024 / 1,024 | 1,024 | 2018–2024 | Same compact-file limit; site-specific parameter template |
+| Site | Usable original members | Physical r2 coverage/member | Annual member-years | Depth (m) |
+| --- | ---: | --- | ---: | ---: |
+| ABBY | 1,024 / 1,024 | 2,190 days / 52,560 hours, 2019–2024 | 6,144 | 2.00 |
+| JERC | 1,024 / 1,024 | 2,190 days / 52,560 hours, 2019–2024 | 6,144 | 2.00 |
+| OSBS | 1,024 / 1,024 | 2,190 days / 52,560 hours, 2019–2024 | 6,144 | 2.00 |
+| SOAP | 1,024 / 1,024 | 2,190 days / 52,560 hours, 2019–2024 | 6,144 | 2.13 |
 
-The current focused check confirms native member-directory sets, all 4,096 dated terminal restart paths, all-member GPP/SR values on eligible dates and paired stock products. The earlier 06C1 native inventory independently records complete component checkpoints. It is retained as [historical inventory](provenance/native_06c1_source_inventory.json), not relabelled as a new exhaustive raw-history audit. The configured 37 historical variables are preserved in snapshots; publication extracts GPP/SR for the full ensemble and selected flux/state/stock fields for the top five. The selected raw histories supply complete physical 2019–2024 years.
+Original histories span 2018–2024; 2018 is retained as process warm-up, while the agreed evaluation/annual plots cover 2019–2024. All 24,576 member-year annual stock/flux records in this family are present. No eligible observation sample is lost to model coverage. All native final hours are recovered from actual retained raw rollover files.
 
-## Observation evaluation, selection and scientific results
+## Observation fit and scientific findings
 
-The [shared methods](methods.md) define observation identity, physical intervals, units, calendars, masks, uncertainty and depth matching. They also distinguish this raw-ELM evaluation from the existing surrogate-based calibration. The benchmark uses release_0003 GPP/SR eligible counts of ABBY 329/1083, JERC 448/1715, OSBS 414/952 and SOAP 183/1068 for 2019–2024. All eligible dates are covered. Selected stock depths are 2.00 m at ABBY/JERC/OSBS and 2.13 m at SOAP.
+[Methods](methods.md) specify release_0003, physical interval-aware matching, units/calendars, separate daily/hourly masks, member-first cycles, annual operators and uncertainty limits. The original daily results are reproduced; hourly masks include valid samples from otherwise ineligible full days and therefore answer a different resolution/sample-population question.
 
-| Site | Native ranks 1–5, first member is rank 1 |
-| --- | --- |
-| ABBY | **g00637**, g00454, g00506, g00187, g00673 |
-| JERC | **g00641**, g00756, g00805, g00375, g00616 |
-| OSBS | **g00331**, g00805, g00641, g00375, g00579 |
-| SOAP | **g00734**, g00334, g00618, g00448, g00609 |
+| Site / original rank 1 | GPP R² daily | GPP R² hourly | SR R² daily | SR R² hourly |
+| --- | ---: | ---: | ---: | ---: |
+| ABBY / **g00637** | -6.1386 | -2.1376 | -1.7333 | -1.7039 |
+| JERC / **g00641** | 0.6825 | 0.7879 | -3.3892 | -2.8089 |
+| OSBS / **g00331** | 0.1914 | 0.7110 | -16.8320 | -15.5029 |
+| SOAP / **g00734** | -80.2862 | -34.9753 | -0.5190 | -0.5308 |
 
-[Selection tables](selection.md) retain individual component scores/ranks, rank sums, exact row identities, parameter references, terminal C/N/C:N and original C/N score. [Individual flux metrics](metrics.md) give all five accepted metrics and counts for each selected member, with supplementary original MAE/bias. [Ensemble and selected summaries](summary.md) give readable distributions and **separate ensemble-median-trajectory scores**. The pointwise PPE median is a temporary ensemble reference and may not correspond to a simulated member.
+The original rank-1 members remain joint GPP/SR/C/N compromises. Positive correlation does not remove bias, and all four rank-1 SR predictive R² values remain negative. SOAP retains very poor GPP agreement. Full-ensemble, selected individual and median-trajectory evidence is available without hiding negative scores or silently excluding members. [Complete selected metrics](selected_top5/metrics.md) and [full-median/distribution tables](full_ensemble/metrics.md) give all five metrics, counts and N/A reasons.
 
-[Terminal stock distributions](comparison/spinup_stocks.png) show full-ensemble IQR/P05–P95 context, all five selected members and a rank-1 star. Red dashed lines mark the released observed stock or C:N; no measured stock error bars are implied. Paired raw-model depth integration is retained; it does not use native calibration's fixed site-mean stock fractions. [Annual selected-member tables](annual.md) report GPP/NEE/SR/HR by year and selected population, with the backing daily values. These totals do not establish a closed carbon budget. Annual historical stock curves are separate from terminal selection stocks.
+Annual historical stocks summarize all members only after member/year depth integration. C:N uses paired C/N values; fixed released observations are not six annual measurements. [Annual tables/figures](annual.md) preserve full and selected populations, and original terminal selection stocks remain under `data/<SITE>/`. No native calibration-derived fraction/bias/covariance is assigned to these raw-model or EFC operators.
 
-| Site | Flux trajectories | Historical stocks | Temperature / respiration | Moisture / respiration |
-| --- | --- | --- | --- | --- |
-| ABBY | [GPP/SR](comparison/ABBY_flux.png) | [C/N/C:N](comparison/ABBY_annual_stocks.png) | [TSOI](comparison/ABBY_TSOI_process.png) | [H2OSOI](comparison/ABBY_H2OSOI_process.png) |
-| JERC | [GPP/SR](comparison/JERC_flux.png) | [C/N/C:N](comparison/JERC_annual_stocks.png) | [TSOI](comparison/JERC_TSOI_process.png) | [H2OSOI](comparison/JERC_H2OSOI_process.png) |
-| OSBS | [GPP/SR](comparison/OSBS_flux.png) | [C/N/C:N](comparison/OSBS_annual_stocks.png) | [TSOI](comparison/OSBS_TSOI_process.png) | [H2OSOI](comparison/OSBS_H2OSOI_process.png) |
-| SOAP | [GPP/SR](comparison/SOAP_flux.png) | [C/N/C:N](comparison/SOAP_annual_stocks.png) | [TSOI](comparison/SOAP_TSOI_process.png) | [H2OSOI](comparison/SOAP_H2OSOI_process.png) |
+Numerical verification reproduces r1 daily metrics to a maximum absolute difference of **3.41e-13**. Across all members, annual h0 GPP/SR integrals differ from complete hourly integrals by at most **0.000232 g C m−2 year−1**, consistent with the retained output precision; selected all-five-flux checks also pass. These are documented r2 source-resolution differences, not changed stock definitions.
 
-Flux panels show each selected trajectory, full-PPE median/IQR and released observations; stock panels show annual rank 1 with the top-five IQR. Process panels use the independently selected rank-1 pair, whole-column responses and layer-specific daily model covariates. Median/IQR among days within bins describes associations; it is not formal sensitivity, a confidence interval or a matched-parameter structural effect. Exact daily states, bin edges, statistics and counts are retained.
+## Interpretation and reuse limits
 
-The [rank-1 process summary](comparison/process_summary.md) gives numerical low/high temperature-bin SR medians and counts, alongside the complete curves and daily backing. The [annual contrast table](comparison/best_performance.md#selected-annual-contrast) compares independently selected top-five annual means.
+Selection and evaluation use the same released observations: this is an in-sample PPE benchmark. Five ranks and physical parameter vectors are frozen; added descriptors do not rerank. Independently selected native/EFC contrasts combine parameters, formulation, prescribed input and adjustment state and are not pure structure effects. Day-bin IQR in process comparisons is different from the member IQR here.
 
-## Interpretation, controls and reuse limits
+The [matching surrogate](../../surrogates/ppe2_native/release_0001/README.md) assesses fidelity to its parent ELM, not observation fit. The reviewed [native calibration candidates](../../calibration/ppe2_native_four_site/README.md) remain surrogate-evaluated exports; they do not establish optimized full-ELM simulations and use a different evaluation window/operator. Later actual optimized runs should match family, observations, physical dates/masks, forcing/state and stocks and compare with rank 1, the top five, full ensemble and suitable controls.
 
-The original native PPE2 is the parent in this comparison. `NEON_ctrlvertc_efc/06c2_native` is a different 10+7-year native-extension lineage, used upstream to predict fixed EFC inputs; it is not substituted for original PPE2 output. EFC additionally adjusts each native 0201 state for 50 years, then starts its historical simulation from 0251. Separately selected parameters, prescribed member-specific input and different states preclude attributing the best-performance differences to structure alone.
+Related ABBY 06B2 true controls use separate control parameters/2019 initialization and are not a four-site PPE-matched baseline; the PPE median is a temporary ensemble reference. Historical native OLMT execution-source uncertainty, soil-observation provenance, SOAP uncertainty and equilibrium limitations remain. No ELM simulation, surrogate refit, EFC inference/normalization, observation regeneration or MCMC is part of r2. EFC MCMC remains deferred to Session 1 workflow improvements and Session 2 extraction.
 
-Related true control output exists at ABBY in the campaign's 06B2 OFF/ON cases, identified in [provenance](provenance/related_controls.json). It uses a separate 2019 initialization and control parameters; it is not the four-site PPE-matched control baseline here. No compatible four-site true-control evaluation or selected calibration-vector full-ELM run is established by this package. The native calibration's twelve exports remain surrogate-evaluated candidates. No new ELM runs, refits or MCMC were launched; EFC MCMC remains deferred to Session 1/2 dependencies.
+## Accessible evidence and exact reproduction
 
-The retained top five are a reusable **in-sample** benchmark, including poor absolute fits where present. Later optimized full ELM should be compared against its matching family's best PPE member and top-five distribution, alongside controls and full-ensemble context, using compatible 2019–2024 observations/masks, forcing/state and stocks. The existing calibration metrics use a different window and cannot be copied directly.
+Own figures and compact data are indexed in [full_ensemble](full_ensemble/README.md), [selected_top5](selected_top5/README.md), [metrics](metrics.md), [selection](selection.md) and [annual products](annual.md). `data/r2/<SITE>/` retains aligned observations/masks, hourly/daily quantiles and selected values, all-member metrics/check statistics, member-cycle curves/counts, complete annual member values and all-layer selected process inputs. [Methods](methods.md#compact-numerical-schema) document shapes and units.
 
-## Evidence and reproduction
+**Exact scripts require HPC access** and remain at `/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r2/scripts/`. [Provenance](provenance_r2.json) records script paths/SHA-256, environment, commands, source/output identities, original source limitations and verification. Full member-by-hour matrices remain in that workspace’s `cache/`; raw histories, cases, builds and restarts remain under `/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc`. An HPC path alone does not make those large artifacts accessible in ChatGPT.
 
-[Provenance and commands](provenance.md) identify exact publication scripts, environment, bounded jobs, source inputs and outputs. Publication scripts are retained on **Perlmutter and require HPC access**, at `/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/scripts/`. Their content checksums and execution provenance are in [provenance.json](provenance.json); no reusable model/workflow code was moved.
-
-The hub contains readable reports, 40 selected member-treatment records across the two entries, 80 selected GPP/SR metric rows, complete original ranking tables, all-member scores, compact selected daily/stock/state arrays and principal figures with backing data. [Methods](methods.md#compact-evidence-and-reuse) document the NPZ schema. [Verification](verification.json) records numerical and identity checks. Raw histories, restart files, cases and builds remain external on Perlmutter under the original output root and `/global/homes/t/tianyihu/E3SM_Hu/case_run/SOIL_project/NEON_ppe2_vertc/<SITE>`. A path alone does not make that external evidence accessible in ChatGPT.
+The exact r1 record remains at hub commit `fc1366ab3a839f3d5b27cc96fa04d7d45d3aecbf` and its preserved r1 publication workspace. Earlier shared comparison files move to [the sibling r1 archive](../ppe2_comparison/r1/README.md); the current comparison is [r2](../ppe2_comparison/README.md). Original numerical data under `data/<SITE>/` are unchanged.

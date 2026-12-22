@@ -2,20 +2,21 @@
 
 This area retains scientific records for coherent ELM campaigns, grouping their sites and ensemble members. Native and EFC treatments keep identifiable records and links for comparison. Use the [common experiment template](../templates/experiment_result.md) plus its applicable purpose-specific section. **All PPE campaigns follow the [PPE publication standard](PPE_PUBLICATION.md)**; each campaign records its own scientific settings and actual coverage.
 
-**Availability (December 22, 2026):** native and fixed-EFC publication r1 is published at [fc1366a](https://github.com/TianyiHu123/e3sm-soil-bgc-hub/commit/fc1366ab3a839f3d5b27cc96fa04d7d45d3aecbf). Scope review identified missing family-specific, hourly, full-ensemble annual and complete process products. Tianyi has agreed a [publication standard for all PPEs](PPE_PUBLICATION.md), with the PPE2 r2 application below. Its implementation and final publication review remain pending. Raw histories, restarts, cases and builds remain on Perlmutter.
+**Availability (December 22, 2026):** native and fixed-EFC publication r1 is published at [fc1366a](https://github.com/TianyiHu123/e3sm-soil-bgc-hub/commit/fc1366ab3a839f3d5b27cc96fa04d7d45d3aecbf). The complete r2 application of the [PPE publication standard](PPE_PUBLICATION.md) is now prepared and verified locally on Perlmutter: two independently usable family packages plus a sibling comparison. It contains 3,312 r2 figures, 32,768 individual-member daily/hourly GPP/SR metric rows, separately evaluated median trajectories, and 49,152 complete annual member-year stock/flux records. Tianyi owns the push and subsequent publication review. Raw histories, restarts, cases and builds remain on Perlmutter.
 
 | Campaign | Purpose / treatment | Sites and coverage | Record | Availability |
 | --- | --- | --- | --- | --- |
-| Original native PPE2 | PPE / native ELM | ABBY/JERC/OSBS/SOAP; 1,024 usable members/site, 2018–2024 histories | [Native campaign](ppe2_native/README.md) | Published r1; expanded r2 package agreed, pending implementation |
-| Fixed-EFC LITR3+SOIL3 PPE2 | PPE / prescribed EFC | Same four sites and original 1,024-member design; 50-year adjustment then 2018–2024 | [EFC campaign](ppe2_efc_l3s3/README.md) | Published r1; expanded r2 package agreed, pending implementation |
+| Original native PPE2 | PPE / native ELM | ABBY/JERC/OSBS/SOAP; 1,024 usable members/site, 2018–2024 histories | [Native campaign](ppe2_native/README.md) | Published r1; complete r2 prepared/verified locally, awaiting Tianyi’s push/review |
+| Fixed-EFC LITR3+SOIL3 PPE2 | PPE / prescribed EFC | Same four sites and original 1,024-member design; 50-year adjustment then 2018–2024 | [EFC campaign](ppe2_efc_l3s3/README.md) | Published r1; complete r2 prepared/verified locally, awaiting Tianyi’s push/review |
+| Native–EFC PPE2 comparison | Independently selected rank pairs / annual population contrasts | Four sites; all five pairs, five predictors, twelve responses, ten layers; both annual populations | [Comparison](ppe2_comparison/README.md) | Complete r2 prepared/verified locally; [r1 retained](ppe2_comparison/r1/README.md) |
 
-The published r1 [best-performance table](ppe2_native/comparison/best_performance.md) compares independently selected members on physical 2019–2024 release_0003 dates. It retains 40 member-treatment records and 80 individual GPP/SR metric rows, with full-ensemble context. Top-five mean EFC GPP RMSE is higher at all four sites; mean SR RMSE is lower at JERC/OSBS/SOAP and higher at ABBY. Poor absolute fits remain visible. Original native OLMT execution-source uncertainty, changed EFC initial states and other limitations are explicit in the records.
+The [daily/hourly best-performance table](ppe2_comparison/best_performance.md) retains 40 unchanged member-treatment identities and 160 individual GPP/SR metric rows across the two resolutions, plus full-ensemble context and separately labelled median scores. The [original r1 table](ppe2_comparison/r1/best_performance.md) remains intact. Top-five mean EFC daily GPP RMSE is higher at all four sites; mean SR RMSE is lower at JERC/OSBS/SOAP and higher at ABBY. Poor absolute fits and undefined scores remain visible. Original native OLMT execution-source uncertainty, changed EFC initial states and other limitations remain explicit.
 
 ## Current publication scope
 
 ### Current PPE2 application of the standard
 
-PPE2 r2 is the first application of the [universal PPE publication standard](PPE_PUBLICATION.md). The [published r1 baseline](https://github.com/TianyiHu123/e3sm-soil-bgc-hub/tree/fc1366ab3a839f3d5b27cc96fa04d7d45d3aecbf/experiments) remains identifiable. r2 implementation is pending; the general standard does not imply completion.
+PPE2 r2 is the first application of the [universal PPE publication standard](PPE_PUBLICATION.md). The [published r1 baseline](https://github.com/TianyiHu123/e3sm-soil-bgc-hub/tree/fc1366ab3a839f3d5b27cc96fa04d7d45d3aecbf/experiments) remains identifiable. The complete r2 inventory has passed numerical, coverage and representative visual checks locally; final publication review remains pending after Tianyi’s push. The general standard does not imply completion of other campaigns.
 
 | Campaign setting | Current PPE2 requirement |
 | --- | --- |
@@ -26,12 +27,12 @@ PPE2 r2 is the first application of the [universal PPE publication standard](PPE
 | Predictors and context | H2OSOI, TSOI, SM_theta_res_Y_esm, SM_tau_Y_esm and A_Y_T; original own-member-state implementation, preceding 365 days excluding the current day; retain 2018 warm-up for 2019 |
 | Predictor layers and layout | All ten active layers; compact 2×3 figures for groups 1–5 and 6–10, five panels plus a shared legend/annotation cell |
 | Process responses and HR mapping | SR, GPP, whole-column HR, RR; pool fields `CWDC_HR`, `LITR1_HR`, `LITR2_HR`, `LITR3_HR`, `SOIL1_HR`, `SOIL2_HR`, `SOIL3_HR`, `SOIL4_HR`; use compatible direct RR or member/time SR−HR |
-| Package locations | Own full-ensemble and selected-five packages in `experiments/ppe2_native/` and `experiments/ppe2_efc_l3s3/`; move shared comparisons into sibling `experiments/ppe2_comparison/` with updated links/manifests |
+| Package locations | Own full-ensemble and selected-five packages in `experiments/ppe2_native/` and `experiments/ppe2_efc_l3s3/`; shared comparisons now reside in sibling `experiments/ppe2_comparison/` with updated links/manifests |
 | Comparison population | Five original native/EFC rank pairs per site; annual NEE/GPP/SR/HR/RR comparisons for both full ensembles and selected five in separate panels |
 | Stock comparison presentation | Preserve the useful r1 comparison layout with labelled rank-1 lines/top-five IQR; family-specific annual stock packages separately show full/selected median and IQR |
 | Working clone and code | `/pscratch/sd/t/tianyihu/e3sm-soil-bgc-hub`; exact publication scripts stay under the experiment output folder with preserved revisions and execution provenance |
 
-The full standard applies: both daily and hourly median-trajectory metrics and member-score distribution plots; chronological series and seasonal/diurnal GPP/SR cycles; annual historical stocks for all members and selected five; all rank/predictor/response/layer process plots; and both annual flux populations. A representative subset does not complete r2.
+The full standard is implemented here: daily/hourly metrics and member-score plots; dated hourly/daily series and member-first cycles; complete annual historical stocks for all members and selected five; all 2,800 rank/predictor/response/layer process figures; and both annual flux populations. The two families each retain 248 own figures (24 hourly pages per site/population), with another 16 annual comparison figures. [Verification](ppe2_comparison/verification_r2.json) records the exact 3,312-figure inventory and independent numerical checks. No requested product is replaced by a representative subset.
 
 Preserve release_0003 measurement values, masks, uncertainty definitions, calendar matching and effective depths. Its native surrogate-error and depth-conversion terms retain their original calibration provenance; they do not automatically define EFC operators. Link the [native](../surrogates/ppe2_native/release_0001/README.md) and [fixed-EFC](../surrogates/ppe2_efc_l3s3/release_0001/README.md) surrogate parents and the reviewed [native calibration](../calibration/README.md#publication-review). Parameter exports alone do not establish optimized full-ELM runs.
 
@@ -91,6 +92,6 @@ Tianyi confirmed the following storage arrangement on December 21, 2026 for the 
 | System | Retained model evidence and planned use |
 | --- | --- |
 | UA-Puma | Transferred pickle (`pkl`) files and `spinup_preprocessing` products provide the model data needed for surrogate and calibration package computations. |
-| Perlmutter | Raw model outputs, cases and run folders are retained here. The native/fixed-EFC four-site r1 packages are published; the agreed r2 expansion will be prepared from the existing raw outputs here. |
+| Perlmutter | Raw model outputs, cases and run folders are retained here. The native/fixed-EFC four-site r1 packages are published; the complete r2 expansion has now been prepared and verified locally from the existing outputs here, awaiting Tianyi’s push/review. |
 
 This records Tianyi's availability confirmation. The December 22 campaign records now identify consumed paths, variables, member/time/depth coverage and sources from focused Perlmutter inspection; no exhaustive archive audit or general cross-system byte-equivalence claim is implied. The Puma products retain their role as processed/transferred model evidence, while Perlmutter holds the raw execution evidence.

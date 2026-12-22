@@ -11,7 +11,7 @@
 | Original scientific assessment | [Completed summary](https://github.com/TianyiHu123/elm-olmt/blob/b12308822574510f58a534e90975b0abc892c6b4/development/mcmc_optimization/summaries/iter015/summary.md) and [full report](https://github.com/TianyiHu123/elm-olmt/blob/b12308822574510f58a534e90975b0abc892c6b4/development/mcmc_optimization/iterations/iter015.md); Iter014 supplies [integration context](https://github.com/TianyiHu123/elm-olmt/blob/b12308822574510f58a534e90975b0abc892c6b4/development/mcmc_optimization/summaries/iter014/PPE2_INTEGRATION_VALIDATION.md), not the production result |
 | Frozen configuration | [production_config.json](production_config.json), original bytes; no historical setting revised |
 | Reporting source | [`ada25ba9dd6995d9936c3a4c368a863108de5e50`](https://github.com/TianyiHu123/elm-olmt/tree/ada25ba9dd6995d9936c3a4c368a863108de5e50/development/mcmc_optimization/tools/hub_publication), same owning branch; **published on GitHub**, with remote source and executed-source reconstruction verified December 21 |
-| Full ELM follow-up | No selected-vector ELM rerun in this result. The [existing PPE benchmark](../../experiments/ppe2_native/comparison/best_performance.md) uses physical 2019–2024 dates and its original raw-model stock operator; later optimized full ELM requires compatible evaluation |
+| Full ELM follow-up | No selected-vector ELM rerun in this result. The [existing PPE benchmark](../../experiments/ppe2_comparison/best_performance.md) uses physical 2019–2024 dates and its original raw-model stock operator; later optimized full ELM requires compatible evaluation |
 
 ## Question, evidence and use
 

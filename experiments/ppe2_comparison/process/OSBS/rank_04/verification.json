@@ -1,0 +1,49 @@
+{
+  "degenerate_predictor_layers": [],
+  "member_ids": [
+    "g00375",
+    "g00805"
+  ],
+  "observation_x": "mean of the two members own model predictor on the released eligible day",
+  "original_bin_count_curves_checked": 800,
+  "original_provenance_path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/figures/ppe2_top5_hydrothermal/OSBS/rank_04/provenance.json",
+  "original_provenance_sha256": "26e14e79eaf652206f0c510a32dfd4a6ad276f68decc56e1b35786a82ef04e62",
+  "predictor_layers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "predictors": [
+    "H2OSOI",
+    "TSOI",
+    "SM_theta_res_Y_esm",
+    "SM_tau_Y_esm",
+    "A_Y_T"
+  ],
+  "rank_pair": 4,
+  "required_figures": 140,
+  "required_responses": [
+    "SR",
+    "GPP",
+    "HR",
+    "RR",
+    "CWDC_HR",
+    "LITR1_HR",
+    "LITR2_HR",
+    "LITR3_HR",
+    "SOIL1_HR",
+    "SOIL2_HR",
+    "SOIL3_HR",
+    "SOIL4_HR"
+  ],
+  "site": "OSBS",
+  "spread": "median/Q25/Q75 among days within each shared bin; n>=8",
+  "status": "passed"
+}

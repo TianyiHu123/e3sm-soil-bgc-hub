@@ -1,5 +1,7 @@
 # Publication r1 provenance and reproduction
 
+**Historical r1 recipe.** Current r2 definitions and provenance are in [methods.md](methods.md) and [provenance_r2.json](provenance_r2.json). The original shared comparison files now live in [the sibling r1 archive](../ppe2_comparison/r1/README.md), with unchanged bytes and updated current file manifests. Historical source/output paths in r1 JSON intentionally describe the pinned r1 revision.
+
 The ordinary shared campaign provenance is [provenance.json](provenance.json), with [execution identities/configurations](provenance/execution_identity.json) and per-site `data/<SITE>/extraction.json`. The EFC entry links the same provenance instead of duplicating it. Original top-five analysis remains at campaign commit `91a54a9fa7423bb7753602b31bbcace4aba9b6a2`, branch `feature/efc-lignin`. The complete ranking CSV/JSON bytes and original selected-pair/provenance records are retained. CSV files preserve their CRLF line endings; the experiment-area Git attributes prevent normalization and recognize those endings during whitespace checks. This is a new reporting analysis of those existing runs, without changing the selection or overwriting earlier products.
 
 ## Exact scripts and environment
