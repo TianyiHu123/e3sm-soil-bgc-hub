@@ -1,0 +1,479 @@
+{
+  "accepted": true,
+  "annual_h0": {
+    "end_exclusive": "0251-01-01",
+    "files": 50,
+    "intervals": 50,
+    "start": "0201-01-01",
+    "zero_initialization_records": []
+  },
+  "final_terminal": {
+    "cpl.r": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.cpl.r.0251-01-01-00000.nc",
+    "datm.rs1": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.datm.rs1.0251-01-01-00000.bin",
+    "elm.r": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.elm.r.0251-01-01-00000.nc",
+    "elm.r_sha256": "afba5958abe2ca99daaa1c2080c88e475bfb47be888df7935e7cd03688eeb75f"
+  },
+  "five_year_checkpoints": {
+    "0206": [
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.elm.r.0206-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.cpl.r.0206-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.datm.rs1.0206-01-01-00000.bin"
+    ],
+    "0211": [
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.elm.r.0211-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.cpl.r.0211-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.datm.rs1.0211-01-01-00000.bin"
+    ],
+    "0216": [
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.elm.r.0216-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.cpl.r.0216-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.datm.rs1.0216-01-01-00000.bin"
+    ],
+    "0221": [
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.elm.r.0221-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.cpl.r.0221-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.datm.rs1.0221-01-01-00000.bin"
+    ],
+    "0226": [
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.elm.r.0226-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.cpl.r.0226-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.datm.rs1.0226-01-01-00000.bin"
+    ],
+    "0231": [
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.elm.r.0231-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.cpl.r.0231-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.datm.rs1.0231-01-01-00000.bin"
+    ],
+    "0236": [
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.elm.r.0236-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.cpl.r.0236-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.datm.rs1.0236-01-01-00000.bin"
+    ],
+    "0241": [
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.elm.r.0241-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.cpl.r.0241-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.datm.rs1.0241-01-01-00000.bin"
+    ],
+    "0246": [
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.elm.r.0246-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.cpl.r.0246-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.datm.rs1.0246-01-01-00000.bin"
+    ],
+    "0251": [
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.elm.r.0251-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.cpl.r.0251-01-01-00000.nc",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.datm.rs1.0251-01-01-00000.bin"
+    ]
+  },
+  "forcing_historical": {
+    "historical_efc_lignin_file": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/efc-prediction/ensemble/06c3c_joint_v1/operational/attempt1/ABBY/members/g00637/efc_lignin_historical_2018_2024.nc",
+    "historical_sha256": "b8c7715121e80399f771631c2af116516d8b2d2404330c255b39337dadf14fa5",
+    "reference_sha256": "3916b45e0957d908a3549e5770f0c42c50bfeb4156a17924045409ff7c39292c"
+  },
+  "forcing_spinup": {
+    "reference_sha256": "3916b45e0957d908a3549e5770f0c42c50bfeb4156a17924045409ff7c39292c",
+    "spinup_efc_lignin_file": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/efc-prediction/ensemble/06c3c_joint_v1/operational/attempt1/ABBY/members/g00637/efc_lignin_spinup_0201_0250.nc",
+    "spinup_sha256": "2a05796854a0e5fd5637f6fdd1b6218b37bcd06acf382c69cd745f3df8e2ce0f"
+  },
+  "historical_products": {
+    "CWDC": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/CWDC.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2"
+    },
+    "CWDC_HR": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/CWDC_HR.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2/s"
+    },
+    "ER": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/ER.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2/s"
+    },
+    "FPI": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/FPI.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "proportion"
+    },
+    "FPI_P": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/FPI_P.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "proportion"
+    },
+    "GPP": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/GPP.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2/s"
+    },
+    "H2OSOI": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/H2OSOI.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        15,
+        1
+      ],
+      "units": "mm3/mm3"
+    },
+    "K_CWD": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/K_CWD.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        15,
+        1
+      ],
+      "units": "1/s"
+    },
+    "K_LITR1": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/K_LITR1.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        15,
+        1
+      ],
+      "units": "1/s"
+    },
+    "K_LITR2": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/K_LITR2.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        15,
+        1
+      ],
+      "units": "1/s"
+    },
+    "K_LITR3": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/K_LITR3.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        15,
+        1
+      ],
+      "units": "1/s"
+    },
+    "K_SOIL1": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/K_SOIL1.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        15,
+        1
+      ],
+      "units": "1/s"
+    },
+    "K_SOIL2": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/K_SOIL2.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        15,
+        1
+      ],
+      "units": "1/s"
+    },
+    "K_SOIL3": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/K_SOIL3.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        15,
+        1
+      ],
+      "units": "1/s"
+    },
+    "K_SOIL4": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/K_SOIL4.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        15,
+        1
+      ],
+      "units": "1/s"
+    },
+    "LITR1C": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/LITR1C.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2"
+    },
+    "LITR1_HR": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/LITR1_HR.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2/s"
+    },
+    "LITR2C": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/LITR2C.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2"
+    },
+    "LITR2_HR": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/LITR2_HR.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2/s"
+    },
+    "LITR3C": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/LITR3C.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2"
+    },
+    "LITR3_HR": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/LITR3_HR.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2/s"
+    },
+    "NEE": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/NEE.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2/s"
+    },
+    "NPP": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/NPP.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2/s"
+    },
+    "O_SCALAR": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/O_SCALAR.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        15,
+        1
+      ],
+      "units": "1"
+    },
+    "SMP": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/SMP.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        15,
+        1
+      ],
+      "units": "mm"
+    },
+    "SOIL1C": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/SOIL1C.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2"
+    },
+    "SOIL1_HR": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/SOIL1_HR.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2/s"
+    },
+    "SOIL2C": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/SOIL2C.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2"
+    },
+    "SOIL2_HR": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/SOIL2_HR.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2/s"
+    },
+    "SOIL3C": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/SOIL3C.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2"
+    },
+    "SOIL3_HR": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/SOIL3_HR.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2/s"
+    },
+    "SOIL4C": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/SOIL4C.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2"
+    },
+    "SOIL4_HR": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/SOIL4_HR.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2/s"
+    },
+    "SR": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/SR.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        1
+      ],
+      "units": "gC/m^2/s"
+    },
+    "TSOI": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/TSOI.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        15,
+        1
+      ],
+      "units": "K"
+    },
+    "T_SCALAR": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/T_SCALAR.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        15,
+        1
+      ],
+      "units": "1"
+    },
+    "W_SCALAR": {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/W_SCALAR.nc",
+      "physical_hours": 61320,
+      "shape": [
+        61320,
+        15,
+        1
+      ],
+      "units": "1"
+    }
+  },
+  "historical_run_dir": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637",
+  "historical_terminal": {
+    "cpl.r": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC.cpl.r.2025-01-01-00000.nc",
+    "datm.rs1": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC.datm.rs1.2025-01-01-00000.bin",
+    "elm.r": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC.elm.r.2025-01-01-00000.nc",
+    "elm.r_sha256": "f4f951db879fe2b0e3a2766541557d67ec063f36481a82b2f1875de77aa8d5e3"
+  },
+  "member_id": "g00637",
+  "parameters_historical": {
+    "parameter_count": 18,
+    "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/g00637/clm_params_00637.nc",
+    "row": 637,
+    "sha256": "eff483e3bbb429ad5d4f950b71295482e14b3089d233c6a7bd4c77a0bf4f0c16"
+  },
+  "parameters_spinup": {
+    "parameter_count": 18,
+    "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637/clm_params_00637.nc",
+    "row": 637,
+    "sha256": "eff483e3bbb429ad5d4f950b71295482e14b3089d233c6a7bd4c77a0bf4f0c16"
+  },
+  "sample_row": 637,
+  "site": "ABBY",
+  "source_checkpoint": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/ABBY/UQ/ABBY_ppe2_vertc_I1850CNPRDCTCBC/g00637",
+  "source_checkpoint_dir": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/ABBY/UQ/ABBY_ppe2_vertc_I1850CNPRDCTCBC/g00637",
+  "spinup_run_dir": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/UQ/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/g00637",
+  "terminal_cn": {
+    "C_relative_difference": 9.099869487319958e-09,
+    "NEON_C_gC_m2": 28052.29065485657,
+    "NEON_N_gN_m2": 2789.7179308460604,
+    "NEON_effective_depth_m": 2.0,
+    "column": 0,
+    "full_C_gC_m2": 31806.489044418406,
+    "full_N_gN_m2": 3161.900421604814,
+    "levgrnd_m": [
+      0.0071006352081894875,
+      0.027924999594688416,
+      0.06225857511162758,
+      0.11886506527662277,
+      0.21219339966773987,
+      0.3660658001899719,
+      0.6197584867477417,
+      1.038027048110962,
+      1.7276352643966675,
+      2.864607095718384,
+      4.739156723022461,
+      7.829766273498535,
+      12.925320625305176,
+      21.32646942138672,
+      35.17761993408203
+    ],
+    "restart_totsomc_gC_m2": 31806.489333853307
+  }
+}

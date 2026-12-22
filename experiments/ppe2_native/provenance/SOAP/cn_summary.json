@@ -1,0 +1,45 @@
+{
+  "accepted": true,
+  "site": "SOAP",
+  "members": 1024,
+  "output": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/SOAP/SOAP_spinup_preprocessing.nc",
+  "output_sha256": "606ec2929a94d54fa9d0a42790a3469d8cbea4652300de391dcdbd1db14bbd4b",
+  "member_evidence": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/SOAP/terminal_cn_members.jsonl",
+  "member_evidence_sha256": "ab20c904e7297ba2431126ad45bf43dfd62b4d27f173630e8b6814c7b291a13b",
+  "operator_sha256": "0c72828e5b0c0073a0a586603e9023506580320df5b7c0c96d6d701b952d6ad9",
+  "neon_csv_sha256": "1869761ef73ac9b7c7789d29c516523cfd0895d6c0c53031e6bf4a147ac22afa",
+  "neon_depth_m": 2.13,
+  "inventory_sha256": "8be28a841b9565ca0606b24851381d70f05cc49df1170c777cda17aac605f6b1",
+  "schema_matches_original": true,
+  "max_C_relative_difference": 1.4209558747569185e-08,
+  "ranges": {
+    "totsomc": [
+      0.10591681869989172,
+      241718.66379428413
+    ],
+    "totsomn": [
+      0.010588280305901204,
+      24148.980984264796
+    ],
+    "totsomc_neondepth": [
+      0.08795276038371358,
+      171516.2451908061
+    ],
+    "totsomn_neondepth": [
+      0.008792491564260596,
+      17130.87404173363
+    ],
+    "totsomc_restart": [
+      0.1059168197439819,
+      241718.66473394
+    ],
+    "soc_frac": [
+      0.48797478423426444,
+      0.9879884740298119
+    ],
+    "son_frac": [
+      0.47825858987591846,
+      0.9883147787573715
+    ]
+  }
+}

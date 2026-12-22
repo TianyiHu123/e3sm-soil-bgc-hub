@@ -1,0 +1,12 @@
+# Keep retained CSV bytes, including the original campaign's CRLF line endings.
+*.csv -text whitespace=cr-at-eol
+
+# Frozen executed configuration and scheduler evidence retain their source bytes.
+ppe2_native/provenance/*/native.cfg -text -whitespace
+ppe2_native/provenance/accounting.txt -text -whitespace
+
+# Preserve generated table bytes, including their final separating blank line.
+ppe2_native/metrics.md whitespace=-blank-at-eof
+ppe2_native/selection.md whitespace=-blank-at-eof
+ppe2_efc_l3s3/metrics.md whitespace=-blank-at-eof
+ppe2_efc_l3s3/selection.md whitespace=-blank-at-eof

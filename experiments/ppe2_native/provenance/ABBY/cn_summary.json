@@ -1,0 +1,45 @@
+{
+  "accepted": true,
+  "site": "ABBY",
+  "members": 1024,
+  "output": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/ABBY/ABBY_spinup_preprocessing.nc",
+  "output_sha256": "44776e04332a18072f3eb9a201ff2df518dde321064011e3ea793a00d7f3fec2",
+  "member_evidence": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/ABBY/terminal_cn_members.jsonl",
+  "member_evidence_sha256": "45810fffb8350dd3d8c2c96f087596610963ba1c742ad67073b65121e2b60984",
+  "operator_sha256": "0c72828e5b0c0073a0a586603e9023506580320df5b7c0c96d6d701b952d6ad9",
+  "neon_csv_sha256": "1869761ef73ac9b7c7789d29c516523cfd0895d6c0c53031e6bf4a147ac22afa",
+  "neon_depth_m": 2.0,
+  "inventory_sha256": "f022e98313c21e5f9d0775948a9e649dcda55d08f83c3871a06125851497fcc3",
+  "schema_matches_original": true,
+  "max_C_relative_difference": 1.2353260568669343e-08,
+  "ranges": {
+    "totsomc": [
+      1076.7702501630235,
+      196245.06263805783
+    ],
+    "totsomn": [
+      105.82794562404382,
+      19604.135857401823
+    ],
+    "totsomc_neondepth": [
+      930.864392146301,
+      148555.85693210395
+    ],
+    "totsomn_neondepth": [
+      91.70198367082529,
+      14820.533309778506
+    ],
+    "totsomc_restart": [
+      1076.7702607266817,
+      196245.06365644446
+    ],
+    "soc_frac": [
+      0.49811661995016354,
+      0.9875949325293604
+    ],
+    "son_frac": [
+      0.48130264427231345,
+      0.9871396656192768
+    ]
+  }
+}

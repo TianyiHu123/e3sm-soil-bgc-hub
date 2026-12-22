@@ -1,0 +1,45 @@
+{
+  "accepted": true,
+  "site": "OSBS",
+  "members": 1024,
+  "output": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/OSBS/OSBS_spinup_preprocessing.nc",
+  "output_sha256": "5b51d1888f63bb805c4cf048088c41f7654ed0f3800d71a9e4a7610536c91bb1",
+  "member_evidence": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/spinup_preprocessing/OSBS/terminal_cn_members.jsonl",
+  "member_evidence_sha256": "61579186e6a4c3285be9a28091ba2a601921bea9e6199c55b3a6d6d21e40eedf",
+  "operator_sha256": "0c72828e5b0c0073a0a586603e9023506580320df5b7c0c96d6d701b952d6ad9",
+  "neon_csv_sha256": "1869761ef73ac9b7c7789d29c516523cfd0895d6c0c53031e6bf4a147ac22afa",
+  "neon_depth_m": 2.0,
+  "inventory_sha256": "a48adabc2d58537236395900105ecc28ad7233dc8127cfea850cb7e889a77223",
+  "schema_matches_original": true,
+  "max_C_relative_difference": 1.31138537683219e-08,
+  "ranges": {
+    "totsomc": [
+      0.36390301930252555,
+      181868.66389067832
+    ],
+    "totsomn": [
+      0.036384278325623395,
+      18142.336638018838
+    ],
+    "totsomc_neondepth": [
+      0.2505585485080332,
+      153641.39278794496
+    ],
+    "totsomn_neondepth": [
+      0.02505317659167924,
+      15324.460244141173
+    ],
+    "totsomc_restart": [
+      0.36390302270393077,
+      181868.6653536321
+    ],
+    "soc_frac": [
+      0.6885311064147422,
+      0.9902209335753432
+    ],
+    "son_frac": [
+      0.6885714859441283,
+      0.9899678539924612
+    ]
+  }
+}

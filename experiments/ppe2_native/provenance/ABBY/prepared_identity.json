@@ -1,0 +1,58 @@
+{
+  "accepted": true,
+  "site": "ABBY",
+  "authority_preflight": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/manifest/authority_preflight.json",
+  "authority_preflight_sha256": "02c30cb0f6962ac41b15cd49914260cfdc9fc139483dc473f1ae7394ab038cdb",
+  "executed_config": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/config/ABBY_ppe2_vertc_efc_l3s3.cfg",
+  "executed_config_sha256": "d2ebc2a184731901ca9c5c90691eed98c6cef8d5d3a716bbf337c01af22e115d",
+  "source_before": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/manifest/source_before.json",
+  "source_before_sha256": "82dd221625b83418ced1874d76f637029bbb217ea4c7083185dcefbabb96f82e",
+  "command": [
+    "/global/common/software/m4803/conda/envs/OLMT_pm_TianyiPY311/bin/python",
+    "elm_olmt_Tianyi.py",
+    "--config",
+    "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/config/ABBY_ppe2_vertc_efc_l3s3.cfg",
+    "--prepare-only"
+  ],
+  "original_preparation_job_id": 62717185,
+  "original_preparation_failure": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/manifest/preparation_failure.json",
+  "corrected_audit_job_id": 62720018,
+  "olmt_revision": "448cc7f6be3cfc8a75319dd406f54c41f86acb36",
+  "campaign_preparation_helper_commit": "b18464aae786b48f9d65d26bd197a98d723ebf02",
+  "campaign_corrected_audit_commit": "5592affa4822fbe9d66639a569fd5387a92b0e9a",
+  "code_sha256": {
+    "/pscratch/sd/t/tianyihu/elm-olmt-efc/elm_olmt_Tianyi.py": "c96e1527ee3769e38169d0df10f213423ea79561f708645208712ceb308592ea",
+    "/pscratch/sd/t/tianyihu/elm-olmt-efc/model_ELM/ensemble.py": "608397e6e917311db2d1b0f5a91cda589725117c98d39a7d1dc723bf3d240263",
+    "/pscratch/sd/t/tianyihu/elm-olmt-efc/model_ELM/set_histvars.py": "a69eef68f66ff8628820f28c3773e9382d52eca5ae6b2da29c43a02545d61d39",
+    "/pscratch/sd/t/tianyihu/elm-olmt-efc/manage_ensemble.py": "bc1c02d50e1c7bea2053f712eeedd1aa3421a7a860643bf1469ba35224bf1b51"
+  },
+  "retained_scripts": [
+    {
+      "script": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/cases/ABBY/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/case.submit_ensemble",
+      "before_sha256": "2b601c67efe0fdbcd045f7b7781a850a64f0f0682982e482b8edd91eee664795",
+      "submitted_sha256": "928da0f3b4a95c73cea908d6cdd9d261a4d077a445d68ee790e559df8b82d9ba"
+    },
+    {
+      "script": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/cases/ABBY/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/case.submit_ensemble",
+      "before_sha256": "a1829890c0a3bf3e857a270edb9315401d378c0df1ac44dfe61b720c2ac5e800",
+      "submitted_sha256": "c02333ed28d579b9ae75a42ce058d1c40f8b15626c629ddba8a1efd5ab960b28"
+    }
+  ],
+  "full_prepared_pickles": {
+    "ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC": {
+      "case": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/cases/ABBY/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.pkl",
+      "active": "/pscratch/sd/t/tianyihu/elm-olmt-efc/pklfiles/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.pkl",
+      "archive": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/manifest/ABBY_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.full_prepared.pkl",
+      "sha256": "97c98e6180423572259bf6f9b092a267c877be585582df2a848801ce1a43dddc"
+    },
+    "ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC": {
+      "case": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/cases/ABBY/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC.pkl",
+      "active": "/pscratch/sd/t/tianyihu/elm-olmt-efc/pklfiles/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC.pkl",
+      "archive": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/manifest/ABBY_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC.full_prepared.pkl",
+      "sha256": "3b94cf935a74571483de4018ca9232b07893262256837361de9db2b39fd18106"
+    }
+  },
+  "prepared_audit": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/ABBY/manifest/prepared_validation.json",
+  "prepared_audit_sha256": "6ba9704c2a2fcb9a9335b95aeabc8be6d08db4a88dec3771e6bb22cdf78d0905",
+  "executable_sha256": "3a24eea65b9e0999618ad9927a69d6c9fd34da35c4dc8ab0343a17560054d48f"
+}

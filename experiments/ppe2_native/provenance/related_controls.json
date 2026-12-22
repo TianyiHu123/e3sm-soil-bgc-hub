@@ -1,0 +1,24 @@
+[
+  {
+    "basis": "separate 2019 initial state and control parameters; not four-site PPE-matched reference",
+    "case": "ABBY_efc_l3s3_off_06b2_I20TRCNPRDCTCBC",
+    "first_history_path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/ABBY/efc_l3s3_off_06b2/ABBY_efc_l3s3_off_06b2_I20TRCNPRDCTCBC/run/ABBY_efc_l3s3_off_06b2_I20TRCNPRDCTCBC.elm.h1.2022-01-01-00000.nc",
+    "identity": "efc_l3s3_off_06b2",
+    "provenance_revision": "91a54a9fa7423bb7753602b31bbcace4aba9b6a2",
+    "raw_model_tag": "c5c57db25b",
+    "record": "log/06b2_l3s3_transient_validation.md",
+    "recorded_period": "2019-2024",
+    "run_directory": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/ABBY/efc_l3s3_off_06b2/ABBY_efc_l3s3_off_06b2_I20TRCNPRDCTCBC/run"
+  },
+  {
+    "basis": "separate 2019 initial state and control parameters; not four-site PPE-matched reference",
+    "case": "ABBY_efc_l3s3_on_06b2_I20TRCNPRDCTCBC",
+    "first_history_path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/ABBY/efc_l3s3_on_06b2/ABBY_efc_l3s3_on_06b2_I20TRCNPRDCTCBC/run/ABBY_efc_l3s3_on_06b2_I20TRCNPRDCTCBC.elm.h1.2024-01-01-00000.nc",
+    "identity": "efc_l3s3_on_06b2",
+    "provenance_revision": "91a54a9fa7423bb7753602b31bbcace4aba9b6a2",
+    "raw_model_tag": "c5c57db25b",
+    "record": "log/06b2_l3s3_transient_validation.md",
+    "recorded_period": "2019-2024",
+    "run_directory": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/ABBY/efc_l3s3_on_06b2/ABBY_efc_l3s3_on_06b2_I20TRCNPRDCTCBC/run"
+  }
+]

@@ -1,0 +1,1268 @@
+{
+  "availability": "Prepared in Perlmutter output workspace; hub copy is a local contribution until Tianyi pushes. Raw runs and exact scripts require HPC access.",
+  "changes": "Added four standard descriptive metrics, full-ensemble context, selected annual tables and focused figures/compact arrays; original selection/method unchanged. Active-EFC binned relationship is a new descriptor.",
+  "commands": [
+    "/global/common/software/m4803/conda/envs/OLMT_pm_TianyiPY311/bin/python /pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/scripts/metadata_r1.py",
+    "/global/common/software/m4803/conda/envs/OLMT_pm_TianyiPY311/bin/python /pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/scripts/efc_input_r1.py",
+    "sbatch /pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/scripts/extract_r1.slurm",
+    "sbatch --qos=debug --time=00:05:00 /pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/scripts/render_r1b.slurm",
+    "/global/common/software/m4803/conda/envs/OLMT_pm_TianyiPY311/bin/python /pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/scripts/finalize_r1.py"
+  ],
+  "date": "2026-12-22",
+  "environment_reference": "provenance/execution_identity.json:environment",
+  "jobs": {
+    "cancelled_pending_shared_renderer": 63670120,
+    "compact_verification_render": 63672047,
+    "extraction": 63669624,
+    "failed_renderer": 63671837
+  },
+  "machine": "Perlmutter",
+  "model_OLMT_campaign_reference": "provenance/execution_identity.json",
+  "observation_manifest_sha256": "599b3151e07e8904d3dcdeed698be559186011d97d005772b2f7e5f979474f60",
+  "outputs": [
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/annual.md",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/annual.md",
+      "sha256": "0458d76378ff65f52ca261d7253a40731c3919d2ec3c23c2a98c309376161bac",
+      "size": 5537
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/ABBY/NEON_ppe2_vertc_efc_l3s3.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/ABBY/NEON_ppe2_vertc_efc_l3s3.csv",
+      "sha256": "021b65c3ca4a7b9c3a3d9bc8caa2406b4bd6b87813a7e46eb096631f76669ee1",
+      "size": 90629
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/ABBY/NEON_ppe2_vertc_efc_l3s3.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/ABBY/NEON_ppe2_vertc_efc_l3s3.json",
+      "sha256": "bdc541911c196cb6b94bb95e82579e61f9bc5f789723b7a753a2cbf3b3557d20",
+      "size": 3702
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/ABBY/annual_selected.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/ABBY/annual_selected.csv",
+      "sha256": "a7af3b635b89759a884d1f944d7965bc162a3b778a066fbe737c7d4852a9cbe6",
+      "size": 6627
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/ABBY/benchmark.npz",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/ABBY/benchmark.npz",
+      "sha256": "2c5daf01a811c2210a3bc6a979e727d4e40bab8a98cd5165377b8923b79f0147",
+      "size": 9931645
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/ABBY/extraction.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/ABBY/extraction.json",
+      "sha256": "ba055e77b013f7ca9d2f680941c3d21842e9bfd173825c9663870ac7d6bf327a",
+      "size": 609551
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/ABBY/g00287_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/ABBY/g00287_execution.json",
+      "sha256": "75e4623d053b52243388e408719d11064f1b1c403619744cf7fdb607f06c7211",
+      "size": 21586
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/ABBY/g00454_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/ABBY/g00454_execution.json",
+      "sha256": "cdbd192bb9fe09033288f5089a62ba2f39752f1d848748916a2f7a6be34a92ab",
+      "size": 21583
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/ABBY/g00506_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/ABBY/g00506_execution.json",
+      "sha256": "14c42f44364ebad3481dc2273f9200baeacf018ba05142b0a627484e4079d4e6",
+      "size": 21583
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/ABBY/g00637_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/ABBY/g00637_execution.json",
+      "sha256": "f7be82cd6cd7d22d684f872a4628ccdc2815d5cb786a372a42bacd7dbba546f1",
+      "size": 21585
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/ABBY/g00673_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/ABBY/g00673_execution.json",
+      "sha256": "5629bb2c80af3d21f08026db90287eb11bed25c1026c8377883089b7e403fe8a",
+      "size": 21585
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/ABBY/member_metrics.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/ABBY/member_metrics.csv",
+      "sha256": "8b7f93f39a7970116a2ea692d0736a11c1fcac595c7c6745562d03b17272f4fc",
+      "size": 365022
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/ABBY/prescribed_efc.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/ABBY/prescribed_efc.json",
+      "sha256": "fc02c3554d11a5113b8b6704fe7a4542e4831a8bce794f5a48fd0b94c57e47e3",
+      "size": 4728
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/ABBY/prescribed_efc.npz",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/ABBY/prescribed_efc.npz",
+      "sha256": "2508a046b6ac882aa25ba3f67b11d03c64e23a69b8014a63a1dbf06ce6632a11",
+      "size": 593217
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/ABBY/selected.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/ABBY/selected.csv",
+      "sha256": "06ad20cf51926e85141d701994caf4e2c7a5b3b5bdeb3e304ddc0425bc1919c9",
+      "size": 1816
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/ABBY/selected_metrics.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/ABBY/selected_metrics.csv",
+      "sha256": "734a66a611ea464aea0d7b959c14333c92813f8592231466c9a560963728149f",
+      "size": 1914
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/ABBY/selected_parameters.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/ABBY/selected_parameters.csv",
+      "sha256": "91a1a4f9a68990a42c40ee6f4679ca5257948777e2983357985ee363e48a95c7",
+      "size": 3106
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/ABBY/spinup_stocks.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/ABBY/spinup_stocks.csv",
+      "sha256": "e3b3b92ecfc4ea5e0d1b67c971c9b0551687c8da2c7f8483db2eae67f2e0dc30",
+      "size": 115008
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/JERC/NEON_ppe2_vertc_efc_l3s3.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/JERC/NEON_ppe2_vertc_efc_l3s3.csv",
+      "sha256": "2e8fe34c54ba7225108d19b6d7910d05c8003289d3418e76a66e0405eb961b59",
+      "size": 90507
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/JERC/NEON_ppe2_vertc_efc_l3s3.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/JERC/NEON_ppe2_vertc_efc_l3s3.json",
+      "sha256": "49859f098eda90bcdd3dce09bcfa8a06196d3e0181cbd636394e498957aeef5d",
+      "size": 3691
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/JERC/annual_selected.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/JERC/annual_selected.csv",
+      "sha256": "af2bd7a9d592514fcd4b50cd51eea10cb858e497f546572e477ff1237e37ce05",
+      "size": 6571
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/JERC/benchmark.npz",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/JERC/benchmark.npz",
+      "sha256": "33de87fd12d714beef9299f6618501dda85e75afeb9623e36f8d598985183c12",
+      "size": 14128529
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/JERC/extraction.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/JERC/extraction.json",
+      "sha256": "7388567865b87b52a0aefb7c059f8c35fee6ed3971fade58de16638c9d1fe814",
+      "size": 609551
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/JERC/g00324_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/JERC/g00324_execution.json",
+      "sha256": "de61d960f89ade4a40ed8fffe2ff2ddd855a9c0f359e5b5e76b7192f91ac7703",
+      "size": 21581
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/JERC/g00331_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/JERC/g00331_execution.json",
+      "sha256": "3d40199021dddf384512ce761b542d06881aaee1bc8703cf8f23572336052e12",
+      "size": 23388
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/JERC/g00641_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/JERC/g00641_execution.json",
+      "sha256": "15100e78c51f1a365ea42a6085d01610b621871a8719c4c954142943b8b1fcd8",
+      "size": 21581
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/JERC/g00756_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/JERC/g00756_execution.json",
+      "sha256": "d4e91c160f35f230733dcbb4caf457727c408657e6146fe9be40262831d5b982",
+      "size": 21581
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/JERC/g00805_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/JERC/g00805_execution.json",
+      "sha256": "e94daf90428faedc44f702e9effefc2df825e685a455c3b18f70090868e9624e",
+      "size": 21582
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/JERC/member_metrics.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/JERC/member_metrics.csv",
+      "sha256": "4e0dd526db5d7b52137faa9a3d97d7bd3844caba4247fc5dbbf1d110031639c3",
+      "size": 363611
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/JERC/prescribed_efc.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/JERC/prescribed_efc.json",
+      "sha256": "43366e706b371d5bed9813c61a2c13485e3595765347066f461dd90c33a8a01d",
+      "size": 4728
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/JERC/prescribed_efc.npz",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/JERC/prescribed_efc.npz",
+      "sha256": "a5da69924cfcb3f0175ad9507e4efe3d763c8e14de540a68015696ff016abe7d",
+      "size": 416896
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/JERC/selected.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/JERC/selected.csv",
+      "sha256": "36b3f764984906af82db0caa65e20d5ea84339b0c46743a3492ea0b9a8afeebd",
+      "size": 1805
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/JERC/selected_metrics.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/JERC/selected_metrics.csv",
+      "sha256": "9312eb5cc59e43754fce717e842d9c82a8c96288139c7edc2fab2a36c36ce385",
+      "size": 1915
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/JERC/selected_parameters.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/JERC/selected_parameters.csv",
+      "sha256": "611fb7a9ad460267871ff39b6b832ee6177f35d7f128695dadec2bbf0c27cd0a",
+      "size": 3109
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/JERC/spinup_stocks.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/JERC/spinup_stocks.csv",
+      "sha256": "e4c316867cebe9384a720056210185ce084adeac94fcdcf2965cfc074da55cfe",
+      "size": 115082
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/OSBS/NEON_ppe2_vertc_efc_l3s3.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/OSBS/NEON_ppe2_vertc_efc_l3s3.csv",
+      "sha256": "f5ae36269d024df66a7a78907da63828f99524b7cb65ec1705edf0b82156f145",
+      "size": 90460
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/OSBS/NEON_ppe2_vertc_efc_l3s3.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/OSBS/NEON_ppe2_vertc_efc_l3s3.json",
+      "sha256": "a27dbb2598765305d0bed9e671c1f38f98f9e0c474717ec5ac20bf0b1f9a57f2",
+      "size": 3690
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/OSBS/annual_selected.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/OSBS/annual_selected.csv",
+      "sha256": "82917244d5f253780683ca6570c53cfb6cc33229c915fc41a444a01fcdcb551b",
+      "size": 6505
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/OSBS/benchmark.npz",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/OSBS/benchmark.npz",
+      "sha256": "e93742f2130842fd6bf8f379ceb978229fd142d125d183d68c07982b8bcbd36e",
+      "size": 9394963
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/OSBS/extraction.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/OSBS/extraction.json",
+      "sha256": "6f960fe200a4fc9ae4878ba963907e4244e549dd0132559453569ef5c864f689",
+      "size": 609549
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/OSBS/g00210_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/OSBS/g00210_execution.json",
+      "sha256": "e21115a24d28121543835209393ce4b8b5202991d77ed03340a8cd70972ffc57",
+      "size": 21585
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/OSBS/g00331_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/OSBS/g00331_execution.json",
+      "sha256": "86bec54ca8ca5c9765669e2c9bc9c86412091be8a0acaf8fcc11aed143d5a60d",
+      "size": 21584
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/OSBS/g00375_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/OSBS/g00375_execution.json",
+      "sha256": "3acd6386456e88a0d9fd11f4e4009e5f625bf7054eff95fa9b0e05448ed82df9",
+      "size": 21582
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/OSBS/g00641_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/OSBS/g00641_execution.json",
+      "sha256": "ac3dd6a7cb54011add1422e996cec6ff37719f74aad8b00760a5ef490aa24e3f",
+      "size": 21585
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/OSBS/g00805_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/OSBS/g00805_execution.json",
+      "sha256": "929ea12ba219057ce8014cdacbdc1db07a77f25948531c099756b000bd58050e",
+      "size": 21584
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/OSBS/member_metrics.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/OSBS/member_metrics.csv",
+      "sha256": "cc1d0e41f811cc4dd0a6274d530d643a2b63fbf30cb0e363a513c121db9c076b",
+      "size": 360849
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/OSBS/prescribed_efc.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/OSBS/prescribed_efc.json",
+      "sha256": "c09ed47511c6dd64e2a549bbd9e7d1a748e87d8253605ecc8aae7dae34b3cf8c",
+      "size": 4728
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/OSBS/prescribed_efc.npz",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/OSBS/prescribed_efc.npz",
+      "sha256": "e84c9f0a01491b9436ec221a04fd4f9016659a98369fc799d9dcac7c85b97d5a",
+      "size": 434530
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/OSBS/selected.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/OSBS/selected.csv",
+      "sha256": "da34d134bc8ba435913ca298f894d00c5936242cf2efc8e5265ec06bea094927",
+      "size": 1804
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/OSBS/selected_metrics.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/OSBS/selected_metrics.csv",
+      "sha256": "db2f7fe79e359b675611951df49bc9b3cee3874351167182650da8d2e233c24d",
+      "size": 1876
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/OSBS/selected_parameters.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/OSBS/selected_parameters.csv",
+      "sha256": "54322b7d6e867bfe633465bde10a0b024bbca6e1dffca14f93a260fa908650c0",
+      "size": 3124
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/OSBS/spinup_stocks.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/OSBS/spinup_stocks.csv",
+      "sha256": "513f76c41f56760bb747b77021f0827960c3df1a7a129cd01b3c768fe1f2f8f4",
+      "size": 115025
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/SOAP/NEON_ppe2_vertc_efc_l3s3.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/SOAP/NEON_ppe2_vertc_efc_l3s3.csv",
+      "sha256": "2285971c68e1f4572f893d791ce52ec3dc238271298907fb1fb48dcf5e4e1770",
+      "size": 90436
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/SOAP/NEON_ppe2_vertc_efc_l3s3.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/SOAP/NEON_ppe2_vertc_efc_l3s3.json",
+      "sha256": "eba29706dab7f7594066d527b8c781998b7bcb02c23b249cf5c9b0c68c70a5d9",
+      "size": 3711
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/SOAP/annual_selected.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/SOAP/annual_selected.csv",
+      "sha256": "4fee1d13419ce3974e5f0bda7bc81caa9b61e8643efd150c23d8c33f25295be3",
+      "size": 6596
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/SOAP/benchmark.npz",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/SOAP/benchmark.npz",
+      "sha256": "4cfad13af2a288d8e06cf52f36e32a1272770c2e4e37628b88a2e0b4af1e2547",
+      "size": 8772808
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/SOAP/extraction.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/SOAP/extraction.json",
+      "sha256": "3030210a40b52e5a9cec138b427a0966bd7c542a9af39eafcd0b563fbf57cd64",
+      "size": 609554
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/SOAP/g00314_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/SOAP/g00314_execution.json",
+      "sha256": "7e77ad18575b1aa2a1156d1fe663c62fd97e10711fb5eca9923e204b3469e49d",
+      "size": 21586
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/SOAP/g00334_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/SOAP/g00334_execution.json",
+      "sha256": "cdfe57eb24ca39b179d675d8c19b362b6cc6f6643a801965be36829a4798e2b7",
+      "size": 21588
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/SOAP/g00403_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/SOAP/g00403_execution.json",
+      "sha256": "c9ac8ec3db876b503bdcc4a8013c58497064de877b496a3838c26c695407f5a7",
+      "size": 21587
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/SOAP/g00524_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/SOAP/g00524_execution.json",
+      "sha256": "8d99b883019dc80844d62348c3b32e8276ce434dd54f639a1d98480ebfd745b9",
+      "size": 21586
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/SOAP/g00598_execution.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/SOAP/g00598_execution.json",
+      "sha256": "378d8f7554e6e5e40f134afe93d47733e8100abb9bc6126b2fe5229df7cc103e",
+      "size": 21584
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/SOAP/member_metrics.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/SOAP/member_metrics.csv",
+      "sha256": "82f902eb333b6c08d279e62a42bf2f978842acfa7074d397e5db17e4042bbc17",
+      "size": 362994
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/SOAP/prescribed_efc.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/SOAP/prescribed_efc.json",
+      "sha256": "cede691bd83f2780e4bae1072a6634fb77d60627c65eaee69cb0a409956bc0ba",
+      "size": 4728
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/SOAP/prescribed_efc.npz",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/SOAP/prescribed_efc.npz",
+      "sha256": "a2002975706ae62aa01fd9d7c99736d4d67e6a75547e66802975d7a6ee998586",
+      "size": 391568
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/SOAP/selected.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/SOAP/selected.csv",
+      "sha256": "2d49cf7ffa2772c7a64867a8d11324e6a8a8deb0179bbbf0fc47d2c18389cebd",
+      "size": 1829
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/SOAP/selected_metrics.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/SOAP/selected_metrics.csv",
+      "sha256": "29156985b4046e1cac6550b9e0912f419382dd436d423b55686de76e84742ad6",
+      "size": 1906
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/SOAP/selected_parameters.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/SOAP/selected_parameters.csv",
+      "sha256": "a0caf6bd1ff9f21907cfacffaf2b8891ca772db3bf20aa92d923cf7c7f888752",
+      "size": 3116
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/data/SOAP/spinup_stocks.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/data/SOAP/spinup_stocks.csv",
+      "sha256": "24f48907f7d306ee3ccaea009f148830568ff34e6ccebdcf4003e1922ba8fe40",
+      "size": 115978
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/metrics.md",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/metrics.md",
+      "sha256": "daa2a88cad85ab6e03c9a317a59722b6623c94f613324584ba1d24f321416e24",
+      "size": 5288
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/selection.md",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/selection.md",
+      "sha256": "88cf7582b27931444ec4c11e61da32ce2df22b6eb06ed1a91505f93031de29e8",
+      "size": 3991
+    },
+    {
+      "package_relative": "experiments/ppe2_efc_l3s3/summary.md",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_efc_l3s3/summary.md",
+      "sha256": "6c4e3a8e36d6e819a29091e3df8ef53869dcf43931aabe1d521eaf4da433f253",
+      "size": 5878
+    },
+    {
+      "package_relative": "experiments/ppe2_native/annual.md",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/annual.md",
+      "sha256": "d18882dfa1dce0f62142554292bfc993bf5abfbceaabf0214de40bbd0f3cb923",
+      "size": 5552
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/ABBY_H2OSOI_process.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/ABBY_H2OSOI_process.png",
+      "sha256": "05b8fbb6f66ceedcb5161bf051f8e25e6d0576fe0b9e1517fc822706b6597db9",
+      "size": 188967
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/ABBY_TSOI_process.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/ABBY_TSOI_process.png",
+      "sha256": "0890058941a0f74ac6cac48da8b3df6c169b0f4a4127da3504c3200c6bdf2780",
+      "size": 187346
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/ABBY_annual_stocks.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/ABBY_annual_stocks.png",
+      "sha256": "9ffeee8cd7bee47d7282c593d3b204bb4336dff48f4ba0feee47722db420960b",
+      "size": 82941
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/ABBY_efc_process.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/ABBY_efc_process.png",
+      "sha256": "ae1457356855596e5f7571ef3fb6fbfc6592531bfef403bece0d376b79a350f7",
+      "size": 82553
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/ABBY_flux.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/ABBY_flux.png",
+      "sha256": "62bbee2c2e5ebb3cc54401c4455fc247fb3855a482e990b9d0406ca473e3bd55",
+      "size": 693679
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/JERC_H2OSOI_process.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/JERC_H2OSOI_process.png",
+      "sha256": "6653add399b7133a0702c71ba9f72f3b292bf840486552b69829ec55925bf00d",
+      "size": 163114
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/JERC_TSOI_process.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/JERC_TSOI_process.png",
+      "sha256": "56305de6f5a30f97a4ae2ed5c6d09a760855bb23f41862033ce5d5b0fdc49bd1",
+      "size": 164857
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/JERC_annual_stocks.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/JERC_annual_stocks.png",
+      "sha256": "e56105dcefb8ecbb09a1fc905417d5a79b351e024538772bbe89e589bf63ffc1",
+      "size": 89527
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/JERC_efc_process.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/JERC_efc_process.png",
+      "sha256": "e770b6c470344e74459ce0b03e27c06539061bdf6bfe3b768214ed0bfde2768f",
+      "size": 93236
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/JERC_flux.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/JERC_flux.png",
+      "sha256": "3365212f1f79ebcd8f280dbde4503575e2b070458685c63115ddfc0bd2595d21",
+      "size": 784090
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/OSBS_H2OSOI_process.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/OSBS_H2OSOI_process.png",
+      "sha256": "28aadf95ea25b34f64096dcb95b60cc71dfa07138e8b8665a724de98b322360c",
+      "size": 171503
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/OSBS_TSOI_process.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/OSBS_TSOI_process.png",
+      "sha256": "f8703f2e63c0368c17ea8661f1d48cb08d03f3bb705e1289b31c244f6e7b5343",
+      "size": 175940
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/OSBS_annual_stocks.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/OSBS_annual_stocks.png",
+      "sha256": "dd9cb642bd433a4a15a500d3a6d3f827620190bab0363074d1586686b7e4ba0e",
+      "size": 84786
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/OSBS_efc_process.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/OSBS_efc_process.png",
+      "sha256": "ddd6b9547453c656bfe7671baf6887f88ba97038439c9fc872b7d35bcfdce9ee",
+      "size": 80517
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/OSBS_flux.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/OSBS_flux.png",
+      "sha256": "18bdd280cff31c4147e29932b6f01e92dd0d6cf4782ff8734fd8234b9542f434",
+      "size": 829801
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/SOAP_H2OSOI_process.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/SOAP_H2OSOI_process.png",
+      "sha256": "e673ebe3690dbc2890e30733615b5ec425a7f2c7315381c9d0592a41ad261d63",
+      "size": 163229
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/SOAP_TSOI_process.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/SOAP_TSOI_process.png",
+      "sha256": "29420c444f0996be4d5b8963afd44e1029ec8b3e28b09d970767aaf38b183c14",
+      "size": 160595
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/SOAP_annual_stocks.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/SOAP_annual_stocks.png",
+      "sha256": "de0adc2f9865d48e2215bf51c0088971b6185c8b943d38faafb2f5dbb50547a3",
+      "size": 85715
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/SOAP_efc_process.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/SOAP_efc_process.png",
+      "sha256": "c471f5f3cb48f9e6bb1f2c93290c819ce5ede69650a8ed43fe2009d2a1eea93a",
+      "size": 89051
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/SOAP_flux.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/SOAP_flux.png",
+      "sha256": "1faed6e92c682d60d6ce8345f7e76b73345e2bdb30fcb50a2b43822c471d85b4",
+      "size": 466362
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/annual_summary.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/annual_summary.csv",
+      "sha256": "d5bd68ea26ac901ada31a35b3ce80ae195e3b98ba3dc8faa76b33d282dc592b7",
+      "size": 26576
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/best_performance.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/best_performance.csv",
+      "sha256": "f5e846e261e98c9e9440e857dab74face1fdafff2d6c23d6e5548c14d15fc8c4",
+      "size": 883
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/best_performance.md",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/best_performance.md",
+      "sha256": "cc5f800c82e9110909608de911af938712ae0c9286914f4ba9a5a3dfe12971e1",
+      "size": 1682
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/distribution_summary.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/distribution_summary.csv",
+      "sha256": "54b8343dec5a1790fb82df83a300000f11693aca8913e48c6e0425db3dd7dc3b",
+      "size": 33486
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/process_bins.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/process_bins.csv",
+      "sha256": "36157d39b77b41fc35fd5ebcb0336e1f1d726a0c19530239f5be18be9d3929d9",
+      "size": 115126
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/process_summary.md",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/process_summary.md",
+      "sha256": "b2e4395312a7f2a4db81f928044284d48fb7f7275106e9d7400dd5034ed8bb64",
+      "size": 1347
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/selected_annual_contrast.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/selected_annual_contrast.csv",
+      "sha256": "844335eaa347bbef9a1baf1b03316e290df42ccd37ac7a9fee7442717b0b5eef",
+      "size": 765
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/spinup_stocks.png",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/spinup_stocks.png",
+      "sha256": "4238788f2468974d06ac1419bb3bdc34abc9019108d763552b92c01cb5537ef0",
+      "size": 248232
+    },
+    {
+      "package_relative": "experiments/ppe2_native/comparison/undefined_metrics.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/comparison/undefined_metrics.csv",
+      "sha256": "7e088377348d73ccad6b6b04352784915b844219f1770c78b18b9ce502aed0a1",
+      "size": 9343
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/ABBY/NEON_ppe2_vertc.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/ABBY/NEON_ppe2_vertc.csv",
+      "sha256": "7ed4947afcc3b64aadcf80994149e31f79e22d039f86fb26ba93e1b15856ca74",
+      "size": 90627
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/ABBY/NEON_ppe2_vertc.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/ABBY/NEON_ppe2_vertc.json",
+      "sha256": "7bc389587c1d7c993d190957d5c17bdec8a6932f8b99a2d695d5a659cd360e40",
+      "size": 3674
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/ABBY/annual_selected.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/ABBY/annual_selected.csv",
+      "sha256": "ed05beb5dde256fcd7c1a332c3a018f439582b278c929ca20b1fd931c35da170",
+      "size": 6571
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/ABBY/benchmark.npz",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/ABBY/benchmark.npz",
+      "sha256": "c34a8cf8a4b74185ecbbbee5be02660e559b2b7d4c136a70adf5cc79d2e455b2",
+      "size": 9918164
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/ABBY/extraction.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/ABBY/extraction.json",
+      "sha256": "ae4c4549358442af8830973a5db87b2dd4075f6cbebbf6bf33a18c510cc1b38d",
+      "size": 570388
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/ABBY/member_metrics.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/ABBY/member_metrics.csv",
+      "sha256": "e08d2d14b21514ce8ece268f19c5a5e9c19950db0f6643d60f06c022cdd1670d",
+      "size": 361107
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/ABBY/selected.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/ABBY/selected.csv",
+      "sha256": "8e1761c93737324ce7f836256af789995208728e3a7f0d831af0adbb1a6d35cb",
+      "size": 1805
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/ABBY/selected_metrics.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/ABBY/selected_metrics.csv",
+      "sha256": "d4b4be35fdb6268edca33da133c4bb22234014330fc03ce1a7e6274ee0aa5cd4",
+      "size": 1896
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/ABBY/selected_parameters.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/ABBY/selected_parameters.csv",
+      "sha256": "381a42d667dd8b13260fc14f1864223ab394e45585b49f0f45d7d199d83baf1f",
+      "size": 3109
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/ABBY/spinup_stocks.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/ABBY/spinup_stocks.csv",
+      "sha256": "7dc991a69779efd2f6536c4a10566ea39353ad2fd426c689e87b97c4744b1f7b",
+      "size": 114954
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/JERC/NEON_ppe2_vertc.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/JERC/NEON_ppe2_vertc.csv",
+      "sha256": "279c887834155dfdcb6a09554fe53b3a9316f0bba7bf807fdd5a5f59ec49a66d",
+      "size": 90412
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/JERC/NEON_ppe2_vertc.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/JERC/NEON_ppe2_vertc.json",
+      "sha256": "af81917eaecbd7e7e90e8a1ead0d507dfa8b5f09745ce1c98106017292be705d",
+      "size": 3669
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/JERC/annual_selected.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/JERC/annual_selected.csv",
+      "sha256": "b6707482e9e8982f974aa688cbcb0436c15f60b05c5ce372773a33601dace00a",
+      "size": 6542
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/JERC/benchmark.npz",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/JERC/benchmark.npz",
+      "sha256": "33daa737aadde092fb1f47154a8f5f4e5126f95154392e4e8ed1c35532a61d9f",
+      "size": 14104947
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/JERC/extraction.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/JERC/extraction.json",
+      "sha256": "d315b950529024b319c026f501916246a30e8ded435260c547094e449a864b42",
+      "size": 570388
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/JERC/member_metrics.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/JERC/member_metrics.csv",
+      "sha256": "0265ca97a7148c294c48c44c1b70f8a76c14887a9cac6314fc01f527b267ef61",
+      "size": 359202
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/JERC/selected.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/JERC/selected.csv",
+      "sha256": "64018b0d90538285e81e696be06d980cd51197c4625e4a15b3cd2c8d104e7c15",
+      "size": 1802
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/JERC/selected_metrics.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/JERC/selected_metrics.csv",
+      "sha256": "a972e2fc8882e7efa9e6d21b0720f253e19d6c8fd95b0f475bcdee6277be6785",
+      "size": 1893
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/JERC/selected_parameters.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/JERC/selected_parameters.csv",
+      "sha256": "8e6756e6ec96b59e3302155de3db84ac34d809e41ab675cd437cb3697fe6e1a1",
+      "size": 3116
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/JERC/spinup_stocks.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/JERC/spinup_stocks.csv",
+      "sha256": "46207a53443278d06a8edb7c435e71e61de05523a3c27f81d3fc3cecd3ecb296",
+      "size": 115002
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/OSBS/NEON_ppe2_vertc.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/OSBS/NEON_ppe2_vertc.csv",
+      "sha256": "353b5ea72e9046434e1744baab4039d3f05123a378acf4e2fb03a064826d2343",
+      "size": 90324
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/OSBS/NEON_ppe2_vertc.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/OSBS/NEON_ppe2_vertc.json",
+      "sha256": "cff59c9e62dfc59c22a242f7660ad93a01bc50bd68e10645d894ed779782e91f",
+      "size": 3661
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/OSBS/annual_selected.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/OSBS/annual_selected.csv",
+      "sha256": "5d7d3b5ee805c5cf53b107b101c6a8a09b45f21855448e4f4fe157c9d842151c",
+      "size": 6533
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/OSBS/benchmark.npz",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/OSBS/benchmark.npz",
+      "sha256": "1303ebea7483703713168bb767029ff33f9b553e0f84e635a7e7f5776e57132c",
+      "size": 9393879
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/OSBS/extraction.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/OSBS/extraction.json",
+      "sha256": "cd095a7dd9435e8c17fd828a896c3e726bf6910e12cee0aa5f25ad2aefb2b548",
+      "size": 570386
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/OSBS/member_metrics.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/OSBS/member_metrics.csv",
+      "sha256": "247cef674407a0bb1442dc2f200edc06740589aa4848991a3fc55b0f2e4bf9d6",
+      "size": 356705
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/OSBS/selected.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/OSBS/selected.csv",
+      "sha256": "490523514a677390a3e544e2955680540a7cab50ff08a01b0424db01e2d6a8f2",
+      "size": 1796
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/OSBS/selected_metrics.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/OSBS/selected_metrics.csv",
+      "sha256": "2bda1c954ed60555221a79a68f8c0ae3f4f5a53a164fe504ec13b4474c95ad5f",
+      "size": 1891
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/OSBS/selected_parameters.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/OSBS/selected_parameters.csv",
+      "sha256": "076fa50bdbf1c6ce74cae2af0eacd12fbd504cbb826b8365c5c582aa53224eac",
+      "size": 3117
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/OSBS/spinup_stocks.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/OSBS/spinup_stocks.csv",
+      "sha256": "4e89e4a831d1a67e07197e1457049f4054ecf983369de0f7a8c28c2e90bb3b12",
+      "size": 115078
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/SOAP/NEON_ppe2_vertc.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/SOAP/NEON_ppe2_vertc.csv",
+      "sha256": "7cdada474c901eea2fd4aa052590c755f3fac132ec1a065e6f69af9346d7aa7d",
+      "size": 90502
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/SOAP/NEON_ppe2_vertc.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/SOAP/NEON_ppe2_vertc.json",
+      "sha256": "1834e8270a1481420ec06c0000c9d72879069e6b409d5d2d2be122485c3d2fca",
+      "size": 3685
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/SOAP/annual_selected.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/SOAP/annual_selected.csv",
+      "sha256": "5e35f5fba80f1655896f3ba99abbf71f16b78d6a640753ef32ec37f049cdaa65",
+      "size": 6530
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/SOAP/benchmark.npz",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/SOAP/benchmark.npz",
+      "sha256": "66ddda6c12f3b8bffb9a561d854d8eba7b99872d4b11f48d41ec9f118fbd3c30",
+      "size": 8749233
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/SOAP/extraction.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/SOAP/extraction.json",
+      "sha256": "02eccdd9fd852e1c51d32a6c99a05843da201a1a7c92524ca432f1305061facf",
+      "size": 570391
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/SOAP/member_metrics.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/SOAP/member_metrics.csv",
+      "sha256": "ab0415101e6cb0da816eb5d7c2058ec96d12995d2481f8435e95378213543c47",
+      "size": 358750
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/SOAP/selected.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/SOAP/selected.csv",
+      "sha256": "7ec492765c8c9791b19e7d999cd2529531434e7595509c46c6f93642aa8081f7",
+      "size": 1820
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/SOAP/selected_metrics.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/SOAP/selected_metrics.csv",
+      "sha256": "afd7c224a1141454c85ab98b7ddbfdc7a89714f0fb9a871b5ca4c077d5fe0612",
+      "size": 1877
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/SOAP/selected_parameters.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/SOAP/selected_parameters.csv",
+      "sha256": "c9760ceae5d0e03bc263be4f6827b2852e081a18fe338d36eb52a580f85a87c1",
+      "size": 3106
+    },
+    {
+      "package_relative": "experiments/ppe2_native/data/SOAP/spinup_stocks.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/data/SOAP/spinup_stocks.csv",
+      "sha256": "5697adf59f5bfa5cafcf236c3b4376709fe9aa19468649160bb161cacaf4a0d2",
+      "size": 116032
+    },
+    {
+      "package_relative": "experiments/ppe2_native/metrics.md",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/metrics.md",
+      "sha256": "5568f7e6335045bab9ee9e3cda02174bbc98c246543314b35634a1f3d2953967",
+      "size": 5289
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/ABBY/cn_summary.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/ABBY/cn_summary.json",
+      "sha256": "6c32a1d203931e9dd9549c57a61b9d20a79ed15c7e8b0626f3b1686036c7bddc",
+      "size": 1484
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/ABBY/efc_l3s3.cfg",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/ABBY/efc_l3s3.cfg",
+      "sha256": "d2ebc2a184731901ca9c5c90691eed98c6cef8d5d3a716bbf337c01af22e115d",
+      "size": 4101
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/ABBY/native.cfg",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/ABBY/native.cfg",
+      "sha256": "1e8310556dd8482ab7fc5552ce7d18fcbc4f3b0ae107ea57ca43a7318e9266b9",
+      "size": 3412
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/ABBY/prepared_identity.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/ABBY/prepared_identity.json",
+      "sha256": "fe25e64cb0044fccaf3f080e1dc1cca5107f9ad01abcb189a27a5764acdf356a",
+      "size": 4318
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/ABBY/prepared_validation.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/ABBY/prepared_validation.json",
+      "sha256": "6ba9704c2a2fcb9a9335b95aeabc8be6d08db4a88dec3771e6bb22cdf78d0905",
+      "size": 5019
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/JERC/cn_summary.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/JERC/cn_summary.json",
+      "sha256": "56cb46a792f81e161f541c83ba2076cc8884c0c10bdd72d940f986b40e5d0e5d",
+      "size": 1485
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/JERC/efc_l3s3.cfg",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/JERC/efc_l3s3.cfg",
+      "sha256": "3a880cb9b7f200e23739b41a435bda546b34e964b64f3b19780859d2dc371def",
+      "size": 4101
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/JERC/native.cfg",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/JERC/native.cfg",
+      "sha256": "b1bc377a3f159288ba166b5f7e7ebab9624d4a2082a96c36a5eef15317f24068",
+      "size": 3157
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/JERC/prepared_identity.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/JERC/prepared_identity.json",
+      "sha256": "3e58d7b17bfb5d4b2b3ebe6919262a317f22ffa243e8f20b7a7830a118ed6fae",
+      "size": 3992
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/JERC/prepared_validation.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/JERC/prepared_validation.json",
+      "sha256": "f3583ffb111396e7c25fbd12f46708c1496b0700dfd8beaeb96d2d8a3a558d0e",
+      "size": 5019
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/OSBS/cn_summary.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/OSBS/cn_summary.json",
+      "sha256": "f32d4f280f92810415ecbd774d2f9c7beb3a576c1fb143e50fad7bcf1a70c9d0",
+      "size": 1487
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/OSBS/efc_l3s3.cfg",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/OSBS/efc_l3s3.cfg",
+      "sha256": "4432868aa0f30c1996075c6a544244b00c2f9da9311add1bd05774d5ad27119b",
+      "size": 4101
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/OSBS/native.cfg",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/OSBS/native.cfg",
+      "sha256": "bf803d18abdf468def6cdec7b88722d86495cd18049471fe7bf3630fbcb86b11",
+      "size": 3511
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/OSBS/prepared_identity.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/OSBS/prepared_identity.json",
+      "sha256": "bade81d9934b33e29d40bfccaa5f865b4079708e0d8974a681083a82d55dac92",
+      "size": 3992
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/OSBS/prepared_validation.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/OSBS/prepared_validation.json",
+      "sha256": "399a57d24c84f8be9f65333b068e8579614fba3a36fa618979adff96024db7af",
+      "size": 5019
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/SOAP/cn_summary.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/SOAP/cn_summary.json",
+      "sha256": "7080773991b1f85209e30426173b8ab148ea2398df6784931042a8c3c7ed2727",
+      "size": 1489
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/SOAP/efc_l3s3.cfg",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/SOAP/efc_l3s3.cfg",
+      "sha256": "a91519eb2d40c037612124d1e2b05eff9362eba97cfab4d781cea18f754fd054",
+      "size": 4134
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/SOAP/native.cfg",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/SOAP/native.cfg",
+      "sha256": "22523c94d9c9994c2dab0a32fa8a9361775f208770005d7f5fc40a6be7c17c50",
+      "size": 3544
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/SOAP/prepared_identity.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/SOAP/prepared_identity.json",
+      "sha256": "b8e06368b962feb1cd68d8662f40bde7a57def73a68a6878b1da9de529f1e085",
+      "size": 3992
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/SOAP/prepared_validation.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/SOAP/prepared_validation.json",
+      "sha256": "8373131b7650088e7369abf5c5b1c0c1327e103de4ae156916e5a5cdfe5dc41b",
+      "size": 5053
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/accounting.txt",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/accounting.txt",
+      "sha256": "e85708ab65ef0434efb3f5c2321fc4c52f02d7f1881227130572552a39e142b8",
+      "size": 804
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/efc_production_summary.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/efc_production_summary.json",
+      "sha256": "006bf17a7c171e47b8f13842eaa0815389ca68513e57b06f550b0a8e7e069c5e",
+      "size": 7243
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/execution_identity.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/execution_identity.json",
+      "sha256": "2ff58e701508b2bc82c6be590c428b32730e34241b5d25eeca6babbe5b95d503",
+      "size": 231559
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/native_06c1_source_inventory.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/native_06c1_source_inventory.json",
+      "sha256": "2e2b7ba26a4909d1363872cba18979f420e1a0fac1673fa8dfb6117925c4550e",
+      "size": 15132
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_audit.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_audit.json",
+      "sha256": "556a062f64ec8aad64692182767ff2084ab233280060e87c9ff3e96fba6b0cfd",
+      "size": 288
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/ABBY/rank_01.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/ABBY/rank_01.json",
+      "sha256": "7552c6e1997ca3886977cc33236da85fc80490cb010ec1b0ec87bd2741c4aaaa",
+      "size": 145240
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/ABBY/rank_02.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/ABBY/rank_02.json",
+      "sha256": "7afb5e8fe1ce7b99085fde95c95bf1da30298b94fcf465892543d60af2d3ca75",
+      "size": 145014
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/ABBY/rank_03.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/ABBY/rank_03.json",
+      "sha256": "006c062c10ec8d920922aaaf4f13939333432942c44851cf75dcd052701e5955",
+      "size": 144983
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/ABBY/rank_04.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/ABBY/rank_04.json",
+      "sha256": "5956ee58961af801e1cff4686954db6a1018ae246ed937f77bfb6fe616790a68",
+      "size": 145239
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/ABBY/rank_05.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/ABBY/rank_05.json",
+      "sha256": "2b7c621b60a8156a7125d5c7ea0141ae248bbfd88e7c58101cdd23127fbb92a0",
+      "size": 145155
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/JERC/rank_01.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/JERC/rank_01.json",
+      "sha256": "7e5a66afa059aa5481adc7e5cd3f1f14638d2df569dfb92d6863dd7b2e4a7c72",
+      "size": 144948
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/JERC/rank_02.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/JERC/rank_02.json",
+      "sha256": "ba478e5564736430b557bc981cf01406184db14ae682fdbb9c79a89077a121f9",
+      "size": 145034
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/JERC/rank_03.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/JERC/rank_03.json",
+      "sha256": "1d2967f478213ffae39edae11429ca99322ef9e528ab6092a8f15399d04776b6",
+      "size": 144184
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/JERC/rank_04.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/JERC/rank_04.json",
+      "sha256": "28bba71f7adfee02dd8c2b058571130a5ac5f91d21902d70fc7a5b0250ea5ae0",
+      "size": 145004
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/JERC/rank_05.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/JERC/rank_05.json",
+      "sha256": "b5c4a1919e8ed9df6f6c74d81fa9744d5417a13e5583cfb82dace874a6e53eef",
+      "size": 145358
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/OSBS/rank_01.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/OSBS/rank_01.json",
+      "sha256": "6f6ce54afec1fa50584df9f7c07fc2bb592a6f9254b3b641e6be317574661685",
+      "size": 144498
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/OSBS/rank_02.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/OSBS/rank_02.json",
+      "sha256": "6bd9b89a79b54c94ae80932b35a3ca66fd3c0435aa30abc4119bee6fa6de8ba6",
+      "size": 143355
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/OSBS/rank_03.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/OSBS/rank_03.json",
+      "sha256": "f96db14db9c8183ae4ab6c16e9e202188faec9b8218247700e4308399c0098ac",
+      "size": 144485
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/OSBS/rank_04.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/OSBS/rank_04.json",
+      "sha256": "26e14e79eaf652206f0c510a32dfd4a6ad276f68decc56e1b35786a82ef04e62",
+      "size": 143621
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/OSBS/rank_05.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/OSBS/rank_05.json",
+      "sha256": "8cf7e0c81814c003c0be4c89819af87ccdbdedbab007e87b717f06c25428f6f2",
+      "size": 141214
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/SOAP/rank_01.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/SOAP/rank_01.json",
+      "sha256": "d6e4251075db91f6b6c8987d9f46f15f6aa5eb0c38504488908a44617e0314e8",
+      "size": 142904
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/SOAP/rank_02.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/SOAP/rank_02.json",
+      "sha256": "671f50ed904644a3240de725666988f3ab612adf94b6a49209465b20c0b613ca",
+      "size": 144091
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/SOAP/rank_03.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/SOAP/rank_03.json",
+      "sha256": "37cc3a4955ecdc163e40fe9095cfd7ba5d66d9310ac413c6a77e2f00340d1089",
+      "size": 142756
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/SOAP/rank_04.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/SOAP/rank_04.json",
+      "sha256": "29013a226b5b5dee69a4096e1301cc4e0c34a4d8a84f7073e48294ddbbc083e5",
+      "size": 143075
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_pairs/SOAP/rank_05.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_pairs/SOAP/rank_05.json",
+      "sha256": "81c3ec3ea80364c4ca847f01a86a6fe48650696720e3ba8b848bd6843b65db0e",
+      "size": 143542
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/original_selected_pairs.csv",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/original_selected_pairs.csv",
+      "sha256": "11c06422f25519ce2b651293dacce773c395e905863a905ca7a7a76ce816f3cd",
+      "size": 5155
+    },
+    {
+      "package_relative": "experiments/ppe2_native/provenance/related_controls.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/provenance/related_controls.json",
+      "sha256": "d5170c9221a3a86808346d611ee85c6130aa1603fc1727022009e2f534a02a0f",
+      "size": 1558
+    },
+    {
+      "package_relative": "experiments/ppe2_native/selection.md",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/selection.md",
+      "sha256": "5641868a2cb30a2fadd5d7af54127f6ca3909cac64c3f73508c46d84cd45dad1",
+      "size": 3955
+    },
+    {
+      "package_relative": "experiments/ppe2_native/summary.md",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/summary.md",
+      "sha256": "18dc5e9a9b74a41de7aae3bd2bce9ea827b29be2bad353fb734f178b2ec841a3",
+      "size": 5879
+    },
+    {
+      "package_relative": "experiments/ppe2_native/verification.json",
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/package/experiments/ppe2_native/verification.json",
+      "sha256": "1ec4c7fc8734c4360cad646c7b7cc0a6b23b1f3c1a543e1764727960e6895f76",
+      "size": 4773
+    }
+  ],
+  "publication_workspace": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1",
+  "raw_h1_identity_note": "Decoded consumed variable payload SHA-256 with time bounds, field names and shapes; file paths and sizes retained. Not a full raw NetCDF byte checksum. Annual h0 and all compact GPP/SR inputs have byte SHA-256.",
+  "result": "ppe2_native_efc_four_site_publication_r1",
+  "scheduler_transition": {
+    "cancelled_pending_job": 63670120,
+    "command": [
+      "sbatch",
+      "--qos=debug",
+      "--time=00:05:00",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/scripts/render_r1.slurm"
+    ],
+    "confirmed_state_before_cancel": "PENDING",
+    "failed_renderer_job": 63671837,
+    "final_command": [
+      "sbatch",
+      "--qos=debug",
+      "--time=00:05:00",
+      "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/scripts/render_r1b.slurm"
+    ],
+    "final_renderer_job": 63672047,
+    "limits": "one CPU node, five minutes, one numerical worker; original script requests one CPU / 4 GB; debug allocation policy applies",
+    "reason": "Shared renderer queued about fifteen minutes; bounded debug allocation, unchanged script and numerical inputs.",
+    "replacement_job": 63671837,
+    "verification_amendment": "OSBS EFC selected g00210 has constant GPP: Pearson r and KGE correctly N/A. Original selected-row verifier lacked equal_nan=True. render_r1b.py fixes comparison only, with no input/selection/formula changes; original script retained."
+  },
+  "scripts": [
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/scripts/baseline_91a54a9/plot_ppe2_top5_hydrothermal.py",
+      "sha256": "d54c3a672758b8ae677d4a96aa79cb7186758b343f7ce4234076119f6673914e",
+      "size": 16807
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/scripts/baseline_91a54a9/rank_ppe2_hydrothermal.py",
+      "sha256": "e2898beb5e3d0922399e61094baa081aa614146fb203cd98c5f4718fe3b547c5",
+      "size": 12912
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/scripts/efc_input_r1.py",
+      "sha256": "c13f11515c4f0d62e673597a9cdb8d3f078b5297b4a3dadf72192c88cd0d8db3",
+      "size": 1599
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/scripts/extract_r1.py",
+      "sha256": "53650222c633cc9ac7842ec85087940f167dc2084a14d6deb3ae883ef2217947",
+      "size": 13344
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/scripts/extract_r1.slurm",
+      "sha256": "37bbbadb03530d718f91d50990b24a153cc4de3c410ebcd7f3745241ee4a179e",
+      "size": 735
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/scripts/finalize_r1.py",
+      "sha256": "affca4298461489745579183d707f7f6c4c85952f3d7b765f759f24c484bb975",
+      "size": 16890
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/scripts/metadata_r1.py",
+      "sha256": "07556094e5639ac6a4ec5c5da9520ebccbcd0febd763749b1b281b8b60356077",
+      "size": 7520
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/scripts/render_r1.py",
+      "sha256": "6fe43a1229bd2af015eb57ed62e4096075f88f4576bb4f786b4e33c56d725253",
+      "size": 15485
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/scripts/render_r1.slurm",
+      "sha256": "4d86be034b2594e640e8ac6ab70b91a0c7b7b6c75fa142c1d01abb4ceea6d89c",
+      "size": 656
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/scripts/render_r1b.py",
+      "sha256": "d9ac14ac8177cc7ae1fc685bc0458ff677179097f901c412ab3f214c40892863",
+      "size": 15628
+    },
+    {
+      "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc/publication/ppe2_native_efc_four_site_r1/scripts/render_r1b.slurm",
+      "sha256": "90e5e80bf4b8467d0571053bc8c4b758288e031da0ac123310b34162977c8a5e",
+      "size": 657
+    }
+  ],
+  "scripts_require_HPC_access": true,
+  "selection_baseline": "91a54a9fa7423bb7753602b31bbcace4aba9b6a2",
+  "source_inputs": "Per-site data/SITE/extraction.json and prescribed_efc.json plus provenance/execution_identity.json",
+  "thread_policy": "OMP/OPENBLAS/MKL/NUMEXPR=1 per worker; extraction <=4 processes; render 1 process"
+}

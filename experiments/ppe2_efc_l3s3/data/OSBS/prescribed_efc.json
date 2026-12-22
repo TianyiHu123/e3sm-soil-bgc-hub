@@ -1,0 +1,67 @@
+[
+  {
+    "attributes": {
+      "native_historical_run_dir": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/06c2_native/OSBS/runs/UQ/OSBS_06c2_native10x7_I20TRCNPRDCTCBC/g00331",
+      "normalization_period": "2013-01-01/2024-12-31",
+      "raw_producer_revision": "e05aca349428582e3016a314726a9c0dc882a5a3",
+      "reference_sha256": "2d91304987be4b5b6d0a0c9620a939ac8d6c6986d3d7519c20f15bdb5b37447a",
+      "source_config": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/configs/OSBS_native_06c2.cfg",
+      "source_sha256": "6c3158badaac814a09668a8e4440b1bef7a2b107e3282590ec01cbacef4ee877"
+    },
+    "member_id": "g00331",
+    "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/efc-prediction/ensemble/06c3c_joint_v1/operational/attempt1/OSBS/members/g00331/efc_lignin_historical_2018_2024.nc",
+    "sha256": "18b61823bcc31bc83025bc4d8a04cd5681d0906c90abd2cbb7cbcc6f60ed57db"
+  },
+  {
+    "attributes": {
+      "native_historical_run_dir": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/06c2_native/OSBS/runs/UQ/OSBS_06c2_native10x7_I20TRCNPRDCTCBC/g00375",
+      "normalization_period": "2013-01-01/2024-12-31",
+      "raw_producer_revision": "e05aca349428582e3016a314726a9c0dc882a5a3",
+      "reference_sha256": "2d91304987be4b5b6d0a0c9620a939ac8d6c6986d3d7519c20f15bdb5b37447a",
+      "source_config": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/configs/OSBS_native_06c2.cfg",
+      "source_sha256": "2336acc42e3c56bd14f8f8f4ff7883f1858726ec29753c6a783b9624ff8819cb"
+    },
+    "member_id": "g00375",
+    "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/efc-prediction/ensemble/06c3c_joint_v1/operational/attempt1/OSBS/members/g00375/efc_lignin_historical_2018_2024.nc",
+    "sha256": "fcb7091ae7626eb2c8d024263b325ea8ea7653dabb23dd64fe63b01e9f4e3d56"
+  },
+  {
+    "attributes": {
+      "native_historical_run_dir": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/06c2_native/OSBS/runs/UQ/OSBS_06c2_native10x7_I20TRCNPRDCTCBC/g00641",
+      "normalization_period": "2013-01-01/2024-12-31",
+      "raw_producer_revision": "e05aca349428582e3016a314726a9c0dc882a5a3",
+      "reference_sha256": "2d91304987be4b5b6d0a0c9620a939ac8d6c6986d3d7519c20f15bdb5b37447a",
+      "source_config": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/configs/OSBS_native_06c2.cfg",
+      "source_sha256": "39f76f3587aa00e45912b2c20d6877dac2b60e3993a29043d54f69866c6e03f4"
+    },
+    "member_id": "g00641",
+    "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/efc-prediction/ensemble/06c3c_joint_v1/operational/attempt1/OSBS/members/g00641/efc_lignin_historical_2018_2024.nc",
+    "sha256": "108bb56f83bee16bd68b9c3b73fc6bb3e6bc1429b3602da85b0134b897cf5179"
+  },
+  {
+    "attributes": {
+      "native_historical_run_dir": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/06c2_native/OSBS/runs/UQ/OSBS_06c2_native10x7_I20TRCNPRDCTCBC/g00805",
+      "normalization_period": "2013-01-01/2024-12-31",
+      "raw_producer_revision": "e05aca349428582e3016a314726a9c0dc882a5a3",
+      "reference_sha256": "2d91304987be4b5b6d0a0c9620a939ac8d6c6986d3d7519c20f15bdb5b37447a",
+      "source_config": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/configs/OSBS_native_06c2.cfg",
+      "source_sha256": "8a789751b2ebc4017283871cb5655bef1ae9b76523f5a30f201ef7d5f339ad10"
+    },
+    "member_id": "g00805",
+    "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/efc-prediction/ensemble/06c3c_joint_v1/operational/attempt1/OSBS/members/g00805/efc_lignin_historical_2018_2024.nc",
+    "sha256": "f2932a0e015d34f01185b0fa767b4086f55b90a29aa7ff105ffcc9174401e5c0"
+  },
+  {
+    "attributes": {
+      "native_historical_run_dir": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/06c2_native/OSBS/runs/UQ/OSBS_06c2_native10x7_I20TRCNPRDCTCBC/g00210",
+      "normalization_period": "2013-01-01/2024-12-31",
+      "raw_producer_revision": "e05aca349428582e3016a314726a9c0dc882a5a3",
+      "reference_sha256": "2d91304987be4b5b6d0a0c9620a939ac8d6c6986d3d7519c20f15bdb5b37447a",
+      "source_config": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/configs/OSBS_native_06c2.cfg",
+      "source_sha256": "2a7e05882570042725a3c5fa3ecc1752a9e7ac67686ce60764af9776a314fd66"
+    },
+    "member_id": "g00210",
+    "path": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ctrlvertc_efc/efc-prediction/ensemble/06c3c_joint_v1/operational/attempt1/OSBS/members/g00210/efc_lignin_historical_2018_2024.nc",
+    "sha256": "bae6b56e618ebf7598a0d8e4557124194238b1230bdc06eeb71559906b6460ec"
+  }
+]

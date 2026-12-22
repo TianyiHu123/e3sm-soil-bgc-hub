@@ -1,0 +1,193 @@
+{
+  "all_member_flux_rows_independently_checked": 16384,
+  "annual_selected_rows": 240,
+  "definitions": "Shared hub metrics; independently calculated from compact arrays. No reranking.",
+  "observation_manifest": "599b3151e07e8904d3dcdeed698be559186011d97d005772b2f7e5f979474f60",
+  "observation_source_membership": [
+    {
+      "family": "native",
+      "n_days": 329,
+      "site": "ABBY",
+      "source_hour_membership_checked": true,
+      "variable": "GPP"
+    },
+    {
+      "family": "native",
+      "n_days": 1083,
+      "site": "ABBY",
+      "source_hour_membership_checked": true,
+      "variable": "SR"
+    },
+    {
+      "family": "native",
+      "n_days": 448,
+      "site": "JERC",
+      "source_hour_membership_checked": true,
+      "variable": "GPP"
+    },
+    {
+      "family": "native",
+      "n_days": 1715,
+      "site": "JERC",
+      "source_hour_membership_checked": true,
+      "variable": "SR"
+    },
+    {
+      "family": "native",
+      "n_days": 414,
+      "site": "OSBS",
+      "source_hour_membership_checked": true,
+      "variable": "GPP"
+    },
+    {
+      "family": "native",
+      "n_days": 952,
+      "site": "OSBS",
+      "source_hour_membership_checked": true,
+      "variable": "SR"
+    },
+    {
+      "family": "native",
+      "n_days": 183,
+      "site": "SOAP",
+      "source_hour_membership_checked": true,
+      "variable": "GPP"
+    },
+    {
+      "family": "native",
+      "n_days": 1068,
+      "site": "SOAP",
+      "source_hour_membership_checked": true,
+      "variable": "SR"
+    },
+    {
+      "family": "efc_l3s3",
+      "n_days": 329,
+      "site": "ABBY",
+      "source_hour_membership_checked": true,
+      "variable": "GPP"
+    },
+    {
+      "family": "efc_l3s3",
+      "n_days": 1083,
+      "site": "ABBY",
+      "source_hour_membership_checked": true,
+      "variable": "SR"
+    },
+    {
+      "family": "efc_l3s3",
+      "n_days": 448,
+      "site": "JERC",
+      "source_hour_membership_checked": true,
+      "variable": "GPP"
+    },
+    {
+      "family": "efc_l3s3",
+      "n_days": 1715,
+      "site": "JERC",
+      "source_hour_membership_checked": true,
+      "variable": "SR"
+    },
+    {
+      "family": "efc_l3s3",
+      "n_days": 414,
+      "site": "OSBS",
+      "source_hour_membership_checked": true,
+      "variable": "GPP"
+    },
+    {
+      "family": "efc_l3s3",
+      "n_days": 952,
+      "site": "OSBS",
+      "source_hour_membership_checked": true,
+      "variable": "SR"
+    },
+    {
+      "family": "efc_l3s3",
+      "n_days": 183,
+      "site": "SOAP",
+      "source_hour_membership_checked": true,
+      "variable": "GPP"
+    },
+    {
+      "family": "efc_l3s3",
+      "n_days": 1068,
+      "site": "SOAP",
+      "source_hour_membership_checked": true,
+      "variable": "SR"
+    }
+  ],
+  "original_CN_score_max_absolute_difference": 4.547473508864641e-13,
+  "original_process_count_curves_verified": 64,
+  "physical_representatives": [
+    {
+      "NEE_equals_ER_minus_GPP": true,
+      "compact_full_grid_checked": true,
+      "family": "native",
+      "member_id": "g00637",
+      "raw_2019_full_grid_checked": true,
+      "site": "ABBY"
+    },
+    {
+      "NEE_equals_ER_minus_GPP": true,
+      "compact_full_grid_checked": true,
+      "family": "native",
+      "member_id": "g00641",
+      "raw_2019_full_grid_checked": true,
+      "site": "JERC"
+    },
+    {
+      "NEE_equals_ER_minus_GPP": true,
+      "compact_full_grid_checked": true,
+      "family": "native",
+      "member_id": "g00331",
+      "raw_2019_full_grid_checked": true,
+      "site": "OSBS"
+    },
+    {
+      "NEE_equals_ER_minus_GPP": true,
+      "compact_full_grid_checked": true,
+      "family": "native",
+      "member_id": "g00734",
+      "raw_2019_full_grid_checked": true,
+      "site": "SOAP"
+    },
+    {
+      "NEE_equals_ER_minus_GPP": true,
+      "compact_full_grid_checked": true,
+      "family": "efc_l3s3",
+      "member_id": "g00637",
+      "raw_2019_full_grid_checked": true,
+      "site": "ABBY"
+    },
+    {
+      "NEE_equals_ER_minus_GPP": true,
+      "compact_full_grid_checked": true,
+      "family": "efc_l3s3",
+      "member_id": "g00805",
+      "raw_2019_full_grid_checked": true,
+      "site": "JERC"
+    },
+    {
+      "NEE_equals_ER_minus_GPP": true,
+      "compact_full_grid_checked": true,
+      "family": "efc_l3s3",
+      "member_id": "g00331",
+      "raw_2019_full_grid_checked": true,
+      "site": "OSBS"
+    },
+    {
+      "NEE_equals_ER_minus_GPP": true,
+      "compact_full_grid_checked": true,
+      "family": "efc_l3s3",
+      "member_id": "g00598",
+      "raw_2019_full_grid_checked": true,
+      "site": "SOAP"
+    }
+  ],
+  "script_input_checksums": true,
+  "selected_flux_rows_checked": 80,
+  "selected_records": 40,
+  "status": "passed",
+  "undefined_metric_entries": 130
+}

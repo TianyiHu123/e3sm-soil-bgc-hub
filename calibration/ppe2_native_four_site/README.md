@@ -4,14 +4,14 @@
 
 | Identity | Bound source |
 | --- | --- |
-| Parent | Native `NEON_ppe2_vertc`, all 1,024 members/site; transferred Puma snapshot and `spinup_preprocessing` provenance in the [native surrogate package](../../surrogates/ppe2_native/release_0001/README.md) |
+| Parent | [Native experiment and retained PPE benchmark](../../experiments/ppe2_native/README.md), `NEON_ppe2_vertc`, all 1,024 members/site; transferred Puma snapshot and `spinup_preprocessing` provenance in the [native surrogate package](../../surrogates/ppe2_native/release_0001/README.md) |
 | Surrogate | Native four-site `release_0001`, frozen Iter024; Iter023 development-only surrogate-error products |
 | Observations | [Calibration release_0003](../../observations/calibration_releases/README.md), including its existing uncertainty, bias and depth operator; stock CV 0.30 |
 | Production source | `TianyiHu123/elm-olmt`, branch `feature/mcmc-optimization`; approved launch base `792ea611185d9e680625df09f63ac9c8c193d34c` plus frozen submitted source. Closeout [`b12308822574510f58a534e90975b0abc892c6b4`](https://github.com/TianyiHu123/elm-olmt/commit/b12308822574510f58a534e90975b0abc892c6b4); see [source identity](source_identity.json) for execution-package differences |
 | Original scientific assessment | [Completed summary](https://github.com/TianyiHu123/elm-olmt/blob/b12308822574510f58a534e90975b0abc892c6b4/development/mcmc_optimization/summaries/iter015/summary.md) and [full report](https://github.com/TianyiHu123/elm-olmt/blob/b12308822574510f58a534e90975b0abc892c6b4/development/mcmc_optimization/iterations/iter015.md); Iter014 supplies [integration context](https://github.com/TianyiHu123/elm-olmt/blob/b12308822574510f58a534e90975b0abc892c6b4/development/mcmc_optimization/summaries/iter014/PPE2_INTEGRATION_VALIDATION.md), not the production result |
 | Frozen configuration | [production_config.json](production_config.json), original bytes; no historical setting revised |
 | Reporting source | [`ada25ba9dd6995d9936c3a4c368a863108de5e50`](https://github.com/TianyiHu123/elm-olmt/tree/ada25ba9dd6995d9936c3a4c368a863108de5e50/development/mcmc_optimization/tools/hub_publication), same owning branch; **published on GitHub**, with remote source and executed-source reconstruction verified December 21 |
-| Full ELM follow-up | No selected-vector ELM rerun in this result. Later model-experiment publication belongs on Perlmutter |
+| Full ELM follow-up | No selected-vector ELM rerun in this result. The [existing PPE benchmark](../../experiments/ppe2_native/comparison/best_performance.md) uses physical 2019–2024 dates and its original raw-model stock operator; later optimized full ELM requires compatible evaluation |
 
 ## Question, evidence and use
 

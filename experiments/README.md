@@ -2,11 +2,18 @@
 
 This area retains scientific records for coherent ELM campaigns, grouping their sites and ensemble members. Native and EFC treatments keep identifiable records and links for comparison. Use the [common experiment template](../templates/experiment_result.md) plus its applicable purpose-specific section.
 
-**Availability:** no campaign report, case directory or model-output data has been imported. The campaign directions below are the agreed organization and scientific scope, not claims that all runs are finished.
+**Availability (December 22, 2026):** two campaign packages are prepared locally in the Perlmutter hub checkout for Tianyi’s push and subsequent publication review. Reports, selected figures and compact data are in the hub; raw histories, restarts, cases and builds remain on Perlmutter. This is not yet a published shared-branch result.
+
+| Campaign | Purpose / treatment | Sites and coverage | Record | Availability |
+| --- | --- | --- | --- | --- |
+| Original native PPE2 | PPE / native ELM | ABBY/JERC/OSBS/SOAP; 1,024 usable members/site, 2018–2024 histories | [Native campaign](ppe2_native/README.md) | Local package; exact original top five and compact evidence retained |
+| Fixed-EFC LITR3+SOIL3 PPE2 | PPE / prescribed EFC | Same four sites and original 1,024-member design; 50-year adjustment then 2018–2024 | [EFC campaign](ppe2_efc_l3s3/README.md) | Local package; accepted production manifests and original top five retained |
+
+The shared [best-performance table](ppe2_native/comparison/best_performance.md) compares independently selected members on physical 2019–2024 release_0003 dates. It retains 40 member-treatment records and 80 individual GPP/SR metric rows, with full-ensemble context. Top-five mean EFC GPP RMSE is higher at all four sites; mean SR RMSE is lower at JERC/OSBS/SOAP and higher at ABBY. Poor absolute fits remain visible. Original native OLMT execution-source uncertainty, changed EFC initial states and other limitations are explicit in the records.
 
 ## Current publication scope
 
-Coordination's December 21 review of the [native four-site PPE2 calibration package](../calibration/README.md#publication-review) passed. The next contribution is the existing native and fixed-EFC LITR3+SOIL3 PPE2 model experiments on Perlmutter, initially ABBY, JERC, OSBS and SOAP. Identify the two parent campaigns and their actual member/time coverage, link the [native](../surrogates/ppe2_native/release_0001/README.md) and [fixed-EFC](../surrogates/ppe2_efc_l3s3/release_0001/README.md) surrogate releases, and retain compatible model-observation and native/EFC comparisons. These packages do not establish that the calibration's selected parameter vectors have been run in full ELM.
+Coordination's December 21 review of the [native four-site PPE2 calibration package](../calibration/README.md#publication-review) passed. The current contribution packages the existing native and fixed-EFC LITR3+SOIL3 PPE2 model experiments on Perlmutter, initially ABBY, JERC, OSBS and SOAP; the two local records above implement this scope. Identify the two parent campaigns and their actual member/time coverage, link the [native](../surrogates/ppe2_native/release_0001/README.md) and [fixed-EFC](../surrogates/ppe2_efc_l3s3/release_0001/README.md) surrogate releases, and retain compatible model-observation and native/EFC comparisons. These packages do not establish that the calibration's selected parameter vectors have been run in full ELM.
 
 **Agreed observation authority:** use [release_0003](../observations/calibration_releases/README.md) for this four-site publication. Preserve its measurement values, eligibility masks, uncertainty definitions, calendar matching and effective observation depths. Its native surrogate-error and depth-conversion terms retain their original calibration provenance; they do not automatically define an EFC likelihood or EFC stock operator. Record the model-side stock integration used for each experiment and identify any difference from the earlier calibration analysis. A later observation release does not replace this authority automatically.
 
@@ -68,6 +75,6 @@ Tianyi confirmed the following storage arrangement on December 21, 2026 for the 
 | System | Retained model evidence and planned use |
 | --- | --- |
 | UA-Puma | Transferred pickle (`pkl`) files and `spinup_preprocessing` products provide the model data needed for surrogate and calibration package computations. |
-| Perlmutter | Raw model outputs, cases and run folders are retained here. Preparation of the full PPE2 model-experiment packages is now the next publication stage, after the completed observation, surrogate and native MCMC publications. |
+| Perlmutter | Raw model outputs, cases and run folders are retained here. The native/fixed-EFC four-site publication packages were prepared locally December 22 after the completed observation, surrogate and native MCMC publications. |
 
-This records Tianyi's availability confirmation. Exact paths, consumed variables, member/time/depth coverage and source identities will be recorded from the files used during each package's preparation; no new filesystem audit or cross-system byte-equivalence claim is implied. The Puma products retain their role as processed/transferred model evidence, while Perlmutter holds the raw execution evidence.
+This records Tianyi's availability confirmation. The December 22 campaign records now identify consumed paths, variables, member/time/depth coverage and sources from focused Perlmutter inspection; no exhaustive archive audit or general cross-system byte-equivalence claim is implied. The Puma products retain their role as processed/transferred model evidence, while Perlmutter holds the raw execution evidence.

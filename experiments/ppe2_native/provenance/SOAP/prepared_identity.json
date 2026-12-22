@@ -1,0 +1,54 @@
+{
+  "accepted": true,
+  "site": "SOAP",
+  "authority_preflight": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/manifest/authority_preflight.json",
+  "authority_preflight_sha256": "02c30cb0f6962ac41b15cd49914260cfdc9fc139483dc473f1ae7394ab038cdb",
+  "executed_config": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/SOAP/config/SOAP_ppe2_vertc_efc_l3s3.cfg",
+  "executed_config_sha256": "a91519eb2d40c037612124d1e2b05eff9362eba97cfab4d781cea18f754fd054",
+  "source_before": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/SOAP/manifest/source_before.json",
+  "source_before_sha256": "15bd315887e07d8036e177b875b584fdd0fa4643810dbcd023d0bee1deece8e6",
+  "command": [
+    "/global/common/software/m4803/conda/envs/OLMT_pm_TianyiPY311/bin/python",
+    "elm_olmt_Tianyi.py",
+    "--config",
+    "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/SOAP/config/SOAP_ppe2_vertc_efc_l3s3.cfg",
+    "--prepare-only"
+  ],
+  "olmt_revision": "448cc7f6be3cfc8a75319dd406f54c41f86acb36",
+  "campaign_revision": "7f528923447f1357e3d9548f7d79c044568e01e0",
+  "code_sha256": {
+    "/pscratch/sd/t/tianyihu/elm-olmt-efc/elm_olmt_Tianyi.py": "c96e1527ee3769e38169d0df10f213423ea79561f708645208712ceb308592ea",
+    "/pscratch/sd/t/tianyihu/elm-olmt-efc/model_ELM/ensemble.py": "608397e6e917311db2d1b0f5a91cda589725117c98d39a7d1dc723bf3d240263",
+    "/pscratch/sd/t/tianyihu/elm-olmt-efc/model_ELM/set_histvars.py": "a69eef68f66ff8628820f28c3773e9382d52eca5ae6b2da29c43a02545d61d39",
+    "/pscratch/sd/t/tianyihu/elm-olmt-efc/manage_ensemble.py": "bc1c02d50e1c7bea2053f712eeedd1aa3421a7a860643bf1469ba35224bf1b51"
+  },
+  "retained_scripts": [
+    {
+      "script": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/cases/SOAP/SOAP_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/case.submit_ensemble",
+      "before_sha256": "cade3373f51418a33d7b50c98620c75453d49d9ec85f5146f45368cd3e5de27a",
+      "submitted_sha256": "7558071014b984ae906b2167cb7377e51ee320c2ff7a6724be43ef7ae061ee19"
+    },
+    {
+      "script": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/cases/SOAP/SOAP_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/case.submit_ensemble",
+      "before_sha256": "9b5ea196020f1a364ecf43b6f4eceffcd3383705b4cbc51ffb4aeb8692680c15",
+      "submitted_sha256": "80509c2ccf0a2a50771e29dec7b903afcbf60a14c9c50272d037ea5f3f1988dd"
+    }
+  ],
+  "full_prepared_pickles": {
+    "SOAP_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC": {
+      "case": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/cases/SOAP/SOAP_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC/SOAP_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.pkl",
+      "active": "/pscratch/sd/t/tianyihu/elm-olmt-efc/pklfiles/SOAP_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.pkl",
+      "archive": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/SOAP/manifest/SOAP_ppe2_vertc_efc_l3s3_I1850CNPRDCTCBC.full_prepared.pkl",
+      "sha256": "33fe66731fc38a61a8d39d93771728a61d31d0f4ea3f00293eff2cfa1f334780"
+    },
+    "SOAP_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC": {
+      "case": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/cases/SOAP/SOAP_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC/SOAP_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC.pkl",
+      "active": "/pscratch/sd/t/tianyihu/elm-olmt-efc/pklfiles/SOAP_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC.pkl",
+      "archive": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/SOAP/manifest/SOAP_ppe2_vertc_efc_l3s3_I20TRCNPRDCTCBC.full_prepared.pkl",
+      "sha256": "1a80a09fae6b6133af3483d874644326b780dd113e7c983b9624de1ccb69784e"
+    }
+  },
+  "prepared_audit": "/pscratch/sd/t/tianyihu/E3SM_out/SOIL_project/NEON_ppe2_vertc_efc_l3s3/SOAP/manifest/prepared_validation.json",
+  "prepared_audit_sha256": "8373131b7650088e7369abf5c5b1c0c1327e103de4ae156916e5a5cdfe5dc41b",
+  "executable_sha256": "df2e89010a51ad6867002788f8ae4428e77117188efa13ee878e5b352dd78227"
+}
